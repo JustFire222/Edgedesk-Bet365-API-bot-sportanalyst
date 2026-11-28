@@ -626,11 +626,15 @@
  "aec86b479e922f437ba228b9a9d74da1|h2h|Torino|None": {
   "close_prob": 0.25696,
   "close_odds": 3.892,
-  "snap_at": "2026-11-28T16:38:20Z"
+  "snap_at": "2026-11-28T16:38:20Z",
+  "clv": -2.36,
+  "status": "closed"
  },
  "aec86b479e922f437ba228b9a9d74da1|h2h|Draw|None": {
   "close_prob": 0.28147,
   "close_odds": 3.553,
-  "snap_at": "2026-11-28T16:38:20Z"
+  "snap_at": "2026-11-28T16:38:20Z",
+  "clv": 3.86,
+  "status": "closed"
  }
 }
