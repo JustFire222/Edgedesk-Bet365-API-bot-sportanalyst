@@ -659,5 +659,20 @@
   "snap_at": "2026-11-29T13:51:28Z",
   "clv": -0.48,
   "status": "closed"
+ },
+ "e9da808e36e1b7475698a57465ad4519|h2h|Indianapolis Colts|None": {
+  "status": "no_close"
+ },
+ "f7d3ae7a8fe2438cef7d7d7bc67e31db|h2h|New Orleans Saints|None": {
+  "status": "no_close"
+ },
+ "5ea0e3ea5944b0ad5169f21c0787b331|h2h|Miami Dolphins|None": {
+  "status": "no_close"
+ },
+ "60d0c074801985c1062795362a24200e|h2h|Baltimore Ravens|None": {
+  "status": "no_close"
+ },
+ "6a05021bdb6bab24b9bb381ffff10f0c|h2h|Atlanta Falcons|None": {
+  "status": "no_close"
  }
 }
