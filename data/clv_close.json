@@ -645,5 +645,10 @@
  },
  "1ef1f5b9c8c88c584772f64a0d9a9435|h2h|Indiana Pacers|None": {
   "status": "no_close"
+ },
+ "d3d47b94324eb7cde85bd93993437d1c|h2h|Draw|None": {
+  "close_prob": 0.27977,
+  "close_odds": 3.574,
+  "snap_at": "2026-11-29T11:05:55Z"
  }
 }
