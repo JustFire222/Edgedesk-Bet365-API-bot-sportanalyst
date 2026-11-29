@@ -1570,5 +1570,29 @@
   "odds_taken": 3.75,
   "taken_at": "2026-11-29T08:00:31Z",
   "commence_time": "2026-11-29T18:00:00Z"
+ },
+ {
+  "id": "f66a6f648547af78d03e6650d6d7ccc6|h2h|Toronto Raptors|None",
+  "event_id": "f66a6f648547af78d03e6650d6d7ccc6",
+  "sport_key": "basketball_nba",
+  "label": "Toronto Raptors – Denver Nuggets",
+  "market": "h2h",
+  "selection": "Toronto Raptors",
+  "point": null,
+  "odds_taken": 2.4,
+  "taken_at": "2026-11-29T15:29:44Z",
+  "commence_time": "2026-11-29T23:10:00Z"
+ },
+ {
+  "id": "5aeadcadff3284becae4c7279bd252ec|h2h|New Orleans Pelicans|None",
+  "event_id": "5aeadcadff3284becae4c7279bd252ec",
+  "sport_key": "basketball_nba",
+  "label": "Portland Trail Blazers – New Orleans Pelicans",
+  "market": "h2h",
+  "selection": "New Orleans Pelicans",
+  "point": null,
+  "odds_taken": 4.7,
+  "taken_at": "2026-11-29T15:29:44Z",
+  "commence_time": "2026-11-29T23:10:00Z"
  }
 ]

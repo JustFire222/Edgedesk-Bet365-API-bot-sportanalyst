@@ -1329,5 +1329,27 @@
   "p": 27.3,
   "conf": 27,
   "time": "2026-11-29T18:00:00Z"
+ },
+ {
+  "id": "f66a6f648547af78d03e6650d6d7ccc6",
+  "ts": "2026-11-29T15:29:43.613552+00:00",
+  "match": "Toronto Raptors – Denver Nuggets",
+  "league": "NBA",
+  "pick": "Toronto Raptors",
+  "odds": 2.4,
+  "p": 42.7,
+  "conf": 39,
+  "time": "2026-11-29T23:10:00Z"
+ },
+ {
+  "id": "5aeadcadff3284becae4c7279bd252ec",
+  "ts": "2026-11-29T15:29:43.613552+00:00",
+  "match": "Portland Trail Blazers – New Orleans Pelicans",
+  "league": "NBA",
+  "pick": "New Orleans Pelicans",
+  "odds": 4.7,
+  "p": 21.8,
+  "conf": 22,
+  "time": "2026-11-29T23:10:00Z"
  }
 ]
