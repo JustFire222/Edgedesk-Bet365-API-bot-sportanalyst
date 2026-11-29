@@ -674,5 +674,28 @@
  },
  "6a05021bdb6bab24b9bb381ffff10f0c|h2h|Atlanta Falcons|None": {
   "status": "no_close"
+ },
+ "7410d74e93358cbc8124db3fb9af2e53|h2h|Orlando Magic|None": {
+  "close_prob": 0.40247,
+  "close_odds": 2.485,
+  "snap_at": "2026-11-29T22:58:21Z"
+ },
+ "9e8c8437d6a8b9db51a082a9005f28a1|h2h|Atlanta Hawks|None": {
+  "close_prob": 0.36667,
+  "close_odds": 2.727,
+  "snap_at": "2026-11-29T22:58:21Z"
+ },
+ "f66a6f648547af78d03e6650d6d7ccc6|h2h|Toronto Raptors|None": {
+  "close_prob": 0.43939,
+  "close_odds": 2.276,
+  "snap_at": "2026-11-29T22:58:21Z"
+ },
+ "5aeadcadff3284becae4c7279bd252ec|h2h|New Orleans Pelicans|None": {
+  "close_prob": 0.18681,
+  "close_odds": 5.353,
+  "snap_at": "2026-11-29T22:58:21Z"
+ },
+ "3876ad367184af2f8fc04a544fc894aa|h2h|Draw|None": {
+  "status": "no_close"
  }
 }
