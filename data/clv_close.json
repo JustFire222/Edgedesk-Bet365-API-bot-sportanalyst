@@ -652,5 +652,10 @@
   "snap_at": "2026-11-29T11:05:55Z",
   "clv": 6.59,
   "status": "closed"
+ },
+ "dc63586a1b1d938a461d71bf5b36d982|h2h|Sassuolo|None": {
+  "close_prob": 0.19514,
+  "close_odds": 5.125,
+  "snap_at": "2026-11-29T13:51:28Z"
  }
 }
