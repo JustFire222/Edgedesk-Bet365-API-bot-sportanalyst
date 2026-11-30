@@ -1384,5 +1384,27 @@
   "p": 27.4,
   "conf": 30,
   "time": "2026-12-01T00:40:00Z"
+ },
+ {
+  "id": "de9f19b83a0f6edafafcecfa5b541362",
+  "ts": "2026-11-30T15:50:02.256575+00:00",
+  "match": "Detroit Pistons – Denver Nuggets",
+  "league": "NBA",
+  "pick": "Denver Nuggets",
+  "odds": 2.15,
+  "p": 47.8,
+  "conf": 44,
+  "time": "2026-12-01T00:10:00Z"
+ },
+ {
+  "id": "162f2ba4faa79fcb40684730850ad756",
+  "ts": "2026-11-30T15:50:02.256575+00:00",
+  "match": "Charlotte Hornets – Washington Wizards",
+  "league": "NBA",
+  "pick": "Washington Wizards",
+  "odds": 2.48,
+  "p": 41.5,
+  "conf": 39,
+  "time": "2026-12-01T00:10:00Z"
  }
 ]

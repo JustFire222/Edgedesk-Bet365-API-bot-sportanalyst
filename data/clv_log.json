@@ -1642,5 +1642,29 @@
   "odds_taken": 4.12,
   "taken_at": "2026-11-30T08:27:26Z",
   "commence_time": "2026-11-30T17:30:00Z"
+ },
+ {
+  "id": "de9f19b83a0f6edafafcecfa5b541362|h2h|Denver Nuggets|None",
+  "event_id": "de9f19b83a0f6edafafcecfa5b541362",
+  "sport_key": "basketball_nba",
+  "label": "Detroit Pistons – Denver Nuggets",
+  "market": "h2h",
+  "selection": "Denver Nuggets",
+  "point": null,
+  "odds_taken": 2.15,
+  "taken_at": "2026-11-30T15:50:03Z",
+  "commence_time": "2026-12-01T00:10:00Z"
+ },
+ {
+  "id": "162f2ba4faa79fcb40684730850ad756|h2h|Washington Wizards|None",
+  "event_id": "162f2ba4faa79fcb40684730850ad756",
+  "sport_key": "basketball_nba",
+  "label": "Charlotte Hornets – Washington Wizards",
+  "market": "h2h",
+  "selection": "Washington Wizards",
+  "point": null,
+  "odds_taken": 2.48,
+  "taken_at": "2026-11-30T15:50:03Z",
+  "commence_time": "2026-12-01T00:10:00Z"
  }
 ]
