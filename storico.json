@@ -1351,5 +1351,38 @@
   "p": 21.8,
   "conf": 22,
   "time": "2026-11-29T23:10:00Z"
+ },
+ {
+  "id": "d9f21ab3a43255f67dd938ca8cb7fed9",
+  "ts": "2026-11-30T08:27:25.687513+00:00",
+  "match": "Houston Rockets – Los Angeles Lakers",
+  "league": "NBA",
+  "pick": "Los Angeles Lakers",
+  "odds": 3.33,
+  "p": 31.8,
+  "conf": 37,
+  "time": "2026-12-01T00:40:00Z"
+ },
+ {
+  "id": "8d7d3f1801bfae92801ef12a01683623",
+  "ts": "2026-11-30T08:27:25.687513+00:00",
+  "match": "Milwaukee Bucks – San Antonio Spurs",
+  "league": "NBA",
+  "pick": "Milwaukee Bucks",
+  "odds": 6.6,
+  "p": 16.1,
+  "conf": 26,
+  "time": "2026-12-01T01:10:00Z"
+ },
+ {
+  "id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+  "ts": "2026-11-30T08:27:25.687513+00:00",
+  "match": "Brooklyn Nets – Oklahoma City Thunder",
+  "league": "NBA",
+  "pick": "Brooklyn Nets",
+  "odds": 3.8,
+  "p": 27.4,
+  "conf": 30,
+  "time": "2026-12-01T00:40:00Z"
  }
 ]

@@ -1594,5 +1594,53 @@
   "odds_taken": 4.7,
   "taken_at": "2026-11-29T15:29:44Z",
   "commence_time": "2026-11-29T23:10:00Z"
+ },
+ {
+  "id": "d9f21ab3a43255f67dd938ca8cb7fed9|h2h|Los Angeles Lakers|None",
+  "event_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
+  "sport_key": "basketball_nba",
+  "label": "Houston Rockets – Los Angeles Lakers",
+  "market": "h2h",
+  "selection": "Los Angeles Lakers",
+  "point": null,
+  "odds_taken": 3.33,
+  "taken_at": "2026-11-30T08:27:26Z",
+  "commence_time": "2026-12-01T00:40:00Z"
+ },
+ {
+  "id": "8d7d3f1801bfae92801ef12a01683623|h2h|Milwaukee Bucks|None",
+  "event_id": "8d7d3f1801bfae92801ef12a01683623",
+  "sport_key": "basketball_nba",
+  "label": "Milwaukee Bucks – San Antonio Spurs",
+  "market": "h2h",
+  "selection": "Milwaukee Bucks",
+  "point": null,
+  "odds_taken": 6.6,
+  "taken_at": "2026-11-30T08:27:26Z",
+  "commence_time": "2026-12-01T01:10:00Z"
+ },
+ {
+  "id": "c0731b6c03ea0b01b78ee4293d1f0b9c|h2h|Brooklyn Nets|None",
+  "event_id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+  "sport_key": "basketball_nba",
+  "label": "Brooklyn Nets – Oklahoma City Thunder",
+  "market": "h2h",
+  "selection": "Brooklyn Nets",
+  "point": null,
+  "odds_taken": 3.8,
+  "taken_at": "2026-11-30T08:27:26Z",
+  "commence_time": "2026-12-01T00:40:00Z"
+ },
+ {
+  "id": "f1d2a6064d1452074570bbc656d36a20|h2h|Draw|None",
+  "event_id": "f1d2a6064d1452074570bbc656d36a20",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Lecce – Atalanta BC",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 4.12,
+  "taken_at": "2026-11-30T08:27:26Z",
+  "commence_time": "2026-11-30T17:30:00Z"
  }
 ]
