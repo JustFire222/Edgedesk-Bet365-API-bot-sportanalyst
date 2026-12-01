@@ -1406,5 +1406,16 @@
   "p": 41.5,
   "conf": 39,
   "time": "2026-12-01T00:10:00Z"
+ },
+ {
+  "id": "0afc051c7af2551d2155356da71536b6",
+  "ts": "2026-12-01T09:21:16.388171+00:00",
+  "match": "Chicago Bulls – New York Knicks",
+  "league": "NBA",
+  "pick": "Chicago Bulls",
+  "odds": 3.9,
+  "p": 26.9,
+  "conf": 31,
+  "time": "2026-12-02T01:10:00Z"
  }
 ]

@@ -1666,5 +1666,17 @@
   "odds_taken": 2.48,
   "taken_at": "2026-11-30T15:50:03Z",
   "commence_time": "2026-12-01T00:10:00Z"
+ },
+ {
+  "id": "0afc051c7af2551d2155356da71536b6|h2h|Chicago Bulls|None",
+  "event_id": "0afc051c7af2551d2155356da71536b6",
+  "sport_key": "basketball_nba",
+  "label": "Chicago Bulls – New York Knicks",
+  "market": "h2h",
+  "selection": "Chicago Bulls",
+  "point": null,
+  "odds_taken": 3.9,
+  "taken_at": "2026-12-01T09:21:17Z",
+  "commence_time": "2026-12-02T01:10:00Z"
  }
 ]
