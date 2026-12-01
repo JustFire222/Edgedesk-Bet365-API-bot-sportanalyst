@@ -720,5 +720,15 @@
  },
  "3d57da6bdb20b65145bc2479ee5f2ae7|h2h|Cagliari|None": {
   "status": "no_close"
+ },
+ "d9f21ab3a43255f67dd938ca8cb7fed9|h2h|Los Angeles Lakers|None": {
+  "close_prob": 0.36,
+  "close_odds": 2.778,
+  "snap_at": "2026-12-01T00:17:06Z"
+ },
+ "c0731b6c03ea0b01b78ee4293d1f0b9c|h2h|Brooklyn Nets|None": {
+  "close_prob": 0.2619,
+  "close_odds": 3.818,
+  "snap_at": "2026-12-01T00:17:06Z"
  }
 }
