@@ -734,5 +734,11 @@
   "snap_at": "2026-12-01T00:17:06Z",
   "clv": -0.48,
   "status": "closed"
+ },
+ "de9f19b83a0f6edafafcecfa5b541362|h2h|Denver Nuggets|None": {
+  "status": "no_close"
+ },
+ "162f2ba4faa79fcb40684730850ad756|h2h|Washington Wizards|None": {
+  "status": "no_close"
  }
 }
