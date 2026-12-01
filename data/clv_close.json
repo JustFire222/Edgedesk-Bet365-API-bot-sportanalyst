@@ -724,11 +724,15 @@
  "d9f21ab3a43255f67dd938ca8cb7fed9|h2h|Los Angeles Lakers|None": {
   "close_prob": 0.36,
   "close_odds": 2.778,
-  "snap_at": "2026-12-01T00:17:06Z"
+  "snap_at": "2026-12-01T00:17:06Z",
+  "clv": 19.88,
+  "status": "closed"
  },
  "c0731b6c03ea0b01b78ee4293d1f0b9c|h2h|Brooklyn Nets|None": {
   "close_prob": 0.2619,
   "close_odds": 3.818,
-  "snap_at": "2026-12-01T00:17:06Z"
+  "snap_at": "2026-12-01T00:17:06Z",
+  "clv": -0.48,
+  "status": "closed"
  }
 }
