@@ -1678,5 +1678,41 @@
   "odds_taken": 3.9,
   "taken_at": "2026-12-01T09:21:17Z",
   "commence_time": "2026-12-02T01:10:00Z"
+ },
+ {
+  "id": "91ed2dba95756398ec7febd3bf857aab|h2h|Utah Jazz|None",
+  "event_id": "91ed2dba95756398ec7febd3bf857aab",
+  "sport_key": "basketball_nba",
+  "label": "Golden State Warriors – Utah Jazz",
+  "market": "h2h",
+  "selection": "Utah Jazz",
+  "point": null,
+  "odds_taken": 2.76,
+  "taken_at": "2026-12-01T16:40:17Z",
+  "commence_time": "2026-12-02T03:10:00Z"
+ },
+ {
+  "id": "53f52d3ce935c2d20ea97b9fa1ee197d|h2h|Toronto Raptors|None",
+  "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
+  "sport_key": "basketball_nba",
+  "label": "Houston Rockets – Toronto Raptors",
+  "market": "h2h",
+  "selection": "Toronto Raptors",
+  "point": null,
+  "odds_taken": 3.0,
+  "taken_at": "2026-12-01T16:40:17Z",
+  "commence_time": "2026-12-02T01:40:00Z"
+ },
+ {
+  "id": "2dbdfa1ac3e7b7800f68b2f5467dfe76|h2h|Los Angeles Clippers|None",
+  "event_id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+  "sport_key": "basketball_nba",
+  "label": "Phoenix Suns – Los Angeles Clippers",
+  "market": "h2h",
+  "selection": "Los Angeles Clippers",
+  "point": null,
+  "odds_taken": 3.3,
+  "taken_at": "2026-12-01T16:40:17Z",
+  "commence_time": "2026-12-02T02:10:00Z"
  }
 ]

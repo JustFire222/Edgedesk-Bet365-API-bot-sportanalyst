@@ -1417,5 +1417,38 @@
   "p": 26.9,
   "conf": 31,
   "time": "2026-12-02T01:10:00Z"
+ },
+ {
+  "id": "91ed2dba95756398ec7febd3bf857aab",
+  "ts": "2026-12-01T16:40:16.100098+00:00",
+  "match": "Golden State Warriors – Utah Jazz",
+  "league": "NBA",
+  "pick": "Utah Jazz",
+  "odds": 2.76,
+  "p": 37.4,
+  "conf": 36,
+  "time": "2026-12-02T03:10:00Z"
+ },
+ {
+  "id": "53f52d3ce935c2d20ea97b9fa1ee197d",
+  "ts": "2026-12-01T16:40:16.100098+00:00",
+  "match": "Houston Rockets – Toronto Raptors",
+  "league": "NBA",
+  "pick": "Toronto Raptors",
+  "odds": 3.0,
+  "p": 34.2,
+  "conf": 32,
+  "time": "2026-12-02T01:40:00Z"
+ },
+ {
+  "id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+  "ts": "2026-12-01T16:40:16.100098+00:00",
+  "match": "Phoenix Suns – Los Angeles Clippers",
+  "league": "NBA",
+  "pick": "Los Angeles Clippers",
+  "odds": 3.3,
+  "p": 30.9,
+  "conf": 29,
+  "time": "2026-12-02T02:10:00Z"
  }
 ]
