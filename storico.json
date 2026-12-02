@@ -1450,5 +1450,82 @@
   "p": 30.9,
   "conf": 29,
   "time": "2026-12-02T02:10:00Z"
+ },
+ {
+  "id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+  "ts": "2026-12-02T09:19:03.581491+00:00",
+  "match": "Phoenix Suns – Sacramento Kings",
+  "league": "NBA",
+  "pick": "Sacramento Kings",
+  "odds": 4.7,
+  "p": 22.9,
+  "conf": 34,
+  "time": "2026-12-03T02:10:00Z"
+ },
+ {
+  "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+  "ts": "2026-12-02T09:19:03.581491+00:00",
+  "match": "Dallas Mavericks – San Antonio Spurs",
+  "league": "NBA",
+  "pick": "Dallas Mavericks",
+  "odds": 3.65,
+  "p": 29.1,
+  "conf": 36,
+  "time": "2026-12-05T02:40:00Z"
+ },
+ {
+  "id": "f25c768a00d5a173b1e5e22a7176427c",
+  "ts": "2026-12-02T09:19:03.581491+00:00",
+  "match": "San Antonio Spurs – Toronto Raptors",
+  "league": "NBA",
+  "pick": "Toronto Raptors",
+  "odds": 6.0,
+  "p": 17.5,
+  "conf": 24,
+  "time": "2026-12-03T01:10:00Z"
+ },
+ {
+  "id": "f329f72e7960849140f1eff6f520faec",
+  "ts": "2026-12-02T09:19:03.581491+00:00",
+  "match": "Dallas Mavericks – Orlando Magic",
+  "league": "NBA",
+  "pick": "Orlando Magic",
+  "odds": 2.1,
+  "p": 48.7,
+  "conf": 44,
+  "time": "2026-12-03T01:10:00Z"
+ },
+ {
+  "id": "5facc89070f97fbf6de9a946d1560265",
+  "ts": "2026-12-02T09:19:03.581491+00:00",
+  "match": "Boston Celtics – Charlotte Hornets",
+  "league": "NBA",
+  "pick": "Charlotte Hornets",
+  "odds": 5.8,
+  "p": 17.9,
+  "conf": 23,
+  "time": "2026-12-03T00:40:00Z"
+ },
+ {
+  "id": "d89cd439ff435e1db83d44923cf86a8b",
+  "ts": "2026-12-02T09:19:03.581491+00:00",
+  "match": "Atlanta Hawks – Indiana Pacers",
+  "league": "NBA",
+  "pick": "Indiana Pacers",
+  "odds": 3.13,
+  "p": 32.8,
+  "conf": 32,
+  "time": "2026-12-03T01:10:00Z"
+ },
+ {
+  "id": "3b94066b7b4f0aebb4edf86db90eedfe",
+  "ts": "2026-12-02T09:19:03.581491+00:00",
+  "match": "Detroit Pistons – Memphis Grizzlies",
+  "league": "NBA",
+  "pick": "Memphis Grizzlies",
+  "odds": 3.4,
+  "p": 30.1,
+  "conf": 28,
+  "time": "2026-12-03T00:10:00Z"
  }
 ]

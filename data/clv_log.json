@@ -1714,5 +1714,89 @@
   "odds_taken": 3.3,
   "taken_at": "2026-12-01T16:40:17Z",
   "commence_time": "2026-12-02T02:10:00Z"
+ },
+ {
+  "id": "be2d10da3652e53c2cbb8a42c29a9e3e|h2h|Sacramento Kings|None",
+  "event_id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+  "sport_key": "basketball_nba",
+  "label": "Phoenix Suns – Sacramento Kings",
+  "market": "h2h",
+  "selection": "Sacramento Kings",
+  "point": null,
+  "odds_taken": 4.7,
+  "taken_at": "2026-12-02T09:19:04Z",
+  "commence_time": "2026-12-03T02:10:00Z"
+ },
+ {
+  "id": "efc7c7c4a8de1f77ebb8ecd5d7282038|h2h|Dallas Mavericks|None",
+  "event_id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+  "sport_key": "basketball_nba",
+  "label": "Dallas Mavericks – San Antonio Spurs",
+  "market": "h2h",
+  "selection": "Dallas Mavericks",
+  "point": null,
+  "odds_taken": 3.65,
+  "taken_at": "2026-12-02T09:19:04Z",
+  "commence_time": "2026-12-05T02:40:00Z"
+ },
+ {
+  "id": "f25c768a00d5a173b1e5e22a7176427c|h2h|Toronto Raptors|None",
+  "event_id": "f25c768a00d5a173b1e5e22a7176427c",
+  "sport_key": "basketball_nba",
+  "label": "San Antonio Spurs – Toronto Raptors",
+  "market": "h2h",
+  "selection": "Toronto Raptors",
+  "point": null,
+  "odds_taken": 6.0,
+  "taken_at": "2026-12-02T09:19:04Z",
+  "commence_time": "2026-12-03T01:10:00Z"
+ },
+ {
+  "id": "f329f72e7960849140f1eff6f520faec|h2h|Orlando Magic|None",
+  "event_id": "f329f72e7960849140f1eff6f520faec",
+  "sport_key": "basketball_nba",
+  "label": "Dallas Mavericks – Orlando Magic",
+  "market": "h2h",
+  "selection": "Orlando Magic",
+  "point": null,
+  "odds_taken": 2.1,
+  "taken_at": "2026-12-02T09:19:04Z",
+  "commence_time": "2026-12-03T01:10:00Z"
+ },
+ {
+  "id": "5facc89070f97fbf6de9a946d1560265|h2h|Charlotte Hornets|None",
+  "event_id": "5facc89070f97fbf6de9a946d1560265",
+  "sport_key": "basketball_nba",
+  "label": "Boston Celtics – Charlotte Hornets",
+  "market": "h2h",
+  "selection": "Charlotte Hornets",
+  "point": null,
+  "odds_taken": 5.8,
+  "taken_at": "2026-12-02T09:19:04Z",
+  "commence_time": "2026-12-03T00:40:00Z"
+ },
+ {
+  "id": "d89cd439ff435e1db83d44923cf86a8b|h2h|Indiana Pacers|None",
+  "event_id": "d89cd439ff435e1db83d44923cf86a8b",
+  "sport_key": "basketball_nba",
+  "label": "Atlanta Hawks – Indiana Pacers",
+  "market": "h2h",
+  "selection": "Indiana Pacers",
+  "point": null,
+  "odds_taken": 3.13,
+  "taken_at": "2026-12-02T09:19:04Z",
+  "commence_time": "2026-12-03T01:10:00Z"
+ },
+ {
+  "id": "3b94066b7b4f0aebb4edf86db90eedfe|h2h|Memphis Grizzlies|None",
+  "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+  "sport_key": "basketball_nba",
+  "label": "Detroit Pistons – Memphis Grizzlies",
+  "market": "h2h",
+  "selection": "Memphis Grizzlies",
+  "point": null,
+  "odds_taken": 3.4,
+  "taken_at": "2026-12-02T09:19:04Z",
+  "commence_time": "2026-12-03T00:10:00Z"
  }
 ]
