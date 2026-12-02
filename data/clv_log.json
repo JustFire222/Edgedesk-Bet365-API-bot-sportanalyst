@@ -1798,5 +1798,89 @@
   "odds_taken": 3.4,
   "taken_at": "2026-12-02T09:19:04Z",
   "commence_time": "2026-12-03T00:10:00Z"
+ },
+ {
+  "id": "08eea00093454e2dd82966653810392e|h2h|Brooklyn Nets|None",
+  "event_id": "08eea00093454e2dd82966653810392e",
+  "sport_key": "basketball_nba",
+  "label": "Oklahoma City Thunder – Brooklyn Nets",
+  "market": "h2h",
+  "selection": "Brooklyn Nets",
+  "point": null,
+  "odds_taken": 5.8,
+  "taken_at": "2026-12-02T16:50:57Z",
+  "commence_time": "2026-12-03T01:10:00Z"
+ },
+ {
+  "id": "a57d8cacc423d2a63545b240790dcdba|h2h|Draw|None",
+  "event_id": "a57d8cacc423d2a63545b240790dcdba",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Monza – Como",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 5.2,
+  "taken_at": "2026-12-02T16:50:57Z",
+  "commence_time": "2026-12-05T14:00:00Z"
+ },
+ {
+  "id": "e3a813853d3bc601c54daeac901744ae|h2h|Gabriel Santos|None",
+  "event_id": "e3a813853d3bc601c54daeac901744ae",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Gabriel Santos – Luke Riley",
+  "market": "h2h",
+  "selection": "Gabriel Santos",
+  "point": null,
+  "odds_taken": 2.15,
+  "taken_at": "2026-12-02T16:50:57Z",
+  "commence_time": "2026-12-05T15:00:00Z"
+ },
+ {
+  "id": "553f927b33101f213f02080af0b0aa8f|h2h|Philadelphia 76ers|None",
+  "event_id": "553f927b33101f213f02080af0b0aa8f",
+  "sport_key": "basketball_nba",
+  "label": "Philadelphia 76ers – Denver Nuggets",
+  "market": "h2h",
+  "selection": "Philadelphia 76ers",
+  "point": null,
+  "odds_taken": 3.1,
+  "taken_at": "2026-12-02T16:50:57Z",
+  "commence_time": "2026-12-03T00:10:00Z"
+ },
+ {
+  "id": "7a3763ed676aa657abff78f841bb851c|h2h|Bologna|None",
+  "event_id": "7a3763ed676aa657abff78f841bb851c",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Bologna – AS Roma",
+  "market": "h2h",
+  "selection": "Bologna",
+  "point": null,
+  "odds_taken": 5.3,
+  "taken_at": "2026-12-02T16:50:57Z",
+  "commence_time": "2026-12-04T19:45:00Z"
+ },
+ {
+  "id": "f2b7cc0c36071ee24feaa580d5eb84d5|h2h|New Orleans Pelicans|None",
+  "event_id": "f2b7cc0c36071ee24feaa580d5eb84d5",
+  "sport_key": "basketball_nba",
+  "label": "New Orleans Pelicans – Los Angeles Lakers",
+  "market": "h2h",
+  "selection": "New Orleans Pelicans",
+  "point": null,
+  "odds_taken": 4.3,
+  "taken_at": "2026-12-02T16:50:57Z",
+  "commence_time": "2026-12-03T01:10:00Z"
+ },
+ {
+  "id": "0dcfd414fb7809d77d819533c745f917|h2h|Ion Cutelaba|None",
+  "event_id": "0dcfd414fb7809d77d819533c745f917",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Ion Cutelaba – Magomed Tuchalov",
+  "market": "h2h",
+  "selection": "Ion Cutelaba",
+  "point": null,
+  "odds_taken": 2.6,
+  "taken_at": "2026-12-02T16:50:57Z",
+  "commence_time": "2026-12-05T15:00:00Z"
  }
 ]

@@ -1527,5 +1527,82 @@
   "p": 30.1,
   "conf": 28,
   "time": "2026-12-03T00:10:00Z"
+ },
+ {
+  "id": "08eea00093454e2dd82966653810392e",
+  "ts": "2026-12-02T16:50:56.126361+00:00",
+  "match": "Oklahoma City Thunder – Brooklyn Nets",
+  "league": "NBA",
+  "pick": "Brooklyn Nets",
+  "odds": 5.8,
+  "p": 19.0,
+  "conf": 35,
+  "time": "2026-12-03T01:10:00Z"
+ },
+ {
+  "id": "a57d8cacc423d2a63545b240790dcdba",
+  "ts": "2026-12-02T16:50:56.126361+00:00",
+  "match": "Monza – Como",
+  "league": "Serie A",
+  "pick": "Draw",
+  "odds": 5.2,
+  "p": 20.4,
+  "conf": 29,
+  "time": "2026-12-05T14:00:00Z"
+ },
+ {
+  "id": "e3a813853d3bc601c54daeac901744ae",
+  "ts": "2026-12-02T16:50:56.126361+00:00",
+  "match": "Gabriel Santos – Luke Riley",
+  "league": "UFC",
+  "pick": "Gabriel Santos",
+  "odds": 2.15,
+  "p": 47.7,
+  "conf": 43,
+  "time": "2026-12-05T15:00:00Z"
+ },
+ {
+  "id": "553f927b33101f213f02080af0b0aa8f",
+  "ts": "2026-12-02T16:50:56.126361+00:00",
+  "match": "Philadelphia 76ers – Denver Nuggets",
+  "league": "NBA",
+  "pick": "Philadelphia 76ers",
+  "odds": 3.1,
+  "p": 33.3,
+  "conf": 33,
+  "time": "2026-12-03T00:10:00Z"
+ },
+ {
+  "id": "7a3763ed676aa657abff78f841bb851c",
+  "ts": "2026-12-02T16:50:56.126361+00:00",
+  "match": "Bologna – AS Roma",
+  "league": "Serie A",
+  "pick": "Bologna",
+  "odds": 5.3,
+  "p": 19.7,
+  "conf": 24,
+  "time": "2026-12-04T19:45:00Z"
+ },
+ {
+  "id": "f2b7cc0c36071ee24feaa580d5eb84d5",
+  "ts": "2026-12-02T16:50:56.126361+00:00",
+  "match": "New Orleans Pelicans – Los Angeles Lakers",
+  "league": "NBA",
+  "pick": "New Orleans Pelicans",
+  "odds": 4.3,
+  "p": 24.1,
+  "conf": 26,
+  "time": "2026-12-03T01:10:00Z"
+ },
+ {
+  "id": "0dcfd414fb7809d77d819533c745f917",
+  "ts": "2026-12-02T16:50:56.126361+00:00",
+  "match": "Ion Cutelaba – Magomed Tuchalov",
+  "league": "UFC",
+  "pick": "Ion Cutelaba",
+  "odds": 2.6,
+  "p": 39.4,
+  "conf": 36,
+  "time": "2026-12-05T15:00:00Z"
  }
 ]
