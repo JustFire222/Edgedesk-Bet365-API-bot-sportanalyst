@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:27:51.195452+00:00",
+ "updated": "2026-12-03T16:50:38.464552+00:00",
  "picks": [
   {
    "id": "11e1b8546651036ec5c70eb8e91bb622",
@@ -10,10 +10,10 @@
    "match": "Frosinone – Inter Milan",
    "time": "2026-12-05T17:00:00Z",
    "pick": "Frosinone",
-   "odds": 5.8,
-   "book": "Unibet Se",
-   "p": 18.4,
-   "conf": 29,
+   "odds": 6.0,
+   "book": "Betfair Ex Eu",
+   "p": 18.2,
+   "conf": 33,
    "probs": [
     [
      "Inter Milan",
@@ -25,11 +25,11 @@
     ],
     [
      "Draw",
-     18
+     17
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 5.80 contro probabilità stimata 18.4% (Pinnacle): EV +6.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 6.00 contro probabilità stimata 18.2% (Pinnacle): EV +9.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -54,74 +54,30 @@
    ]
   },
   {
-   "id": "4914872293b1b203fb676485c34930f1",
+   "id": "3e966803f2f56da3392a492149d34e10",
    "market": "h2h",
-   "selection": "Robert Bryczek",
+   "selection": "Israel Adesanya",
    "point": null,
    "league": "UFC",
-   "match": "Anvarbek Daniyalbekov – Robert Bryczek",
-   "time": "2026-12-05T15:00:00Z",
-   "pick": "Robert Bryczek",
-   "odds": 3.25,
-   "book": "Matchbook",
-   "p": 32.3,
-   "conf": 36,
-   "probs": [
-    [
-     "Anvarbek Daniyalbekov",
-     68
-    ],
-    [
-     "Robert Bryczek",
-     32
-    ]
-   ],
-   "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 3.25 contro probabilità stimata 32.3% (Pinnacle): EV +4.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
-   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
-   "sources": [
-    [
-     "The Odds API",
-     "https://the-odds-api.com"
-    ],
-    [
-     "UFCStats",
-     "http://ufcstats.com/"
-    ]
-   ],
-   "home": "Anvarbek Daniyalbekov",
-   "away": "Robert Bryczek",
-   "sport_key": "mma_mixed_martial_arts",
-   "logos": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "e21c50b4bf66587fcd47063550868725",
-   "market": "h2h",
-   "selection": "Shara Magomedov",
-   "point": null,
-   "league": "UFC",
-   "match": "Shara Magomedov – Israel Adesanya",
+   "match": "Israel Adesanya – Roman Kopylov",
    "time": "2026-12-05T20:45:00Z",
-   "pick": "Shara Magomedov",
-   "odds": 2.36,
-   "book": "Coolbet",
-   "p": 44.1,
-   "conf": 43,
+   "pick": "Israel Adesanya",
+   "odds": 1.67,
+   "book": "Onexbet",
+   "p": 62.0,
+   "conf": 57,
    "probs": [
     [
      "Israel Adesanya",
-     56
+     62
     ],
     [
-     "Shara Magomedov",
-     44
+     "Roman Kopylov",
+     38
     ]
    ],
-   "strategy": "Singola a stake ridotto o gamba di combo.",
-   "insight": "Quota migliore 2.36 contro probabilità stimata 44.1% (Pinnacle): EV +4.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "strategy": "Singola, stake Kelly ¼.",
+   "insight": "Quota migliore 1.67 contro probabilità stimata 62.0% (Pinnacle): EV +3.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -133,52 +89,8 @@
      "http://ufcstats.com/"
     ]
    ],
-   "home": "Shara Magomedov",
-   "away": "Israel Adesanya",
-   "sport_key": "mma_mixed_martial_arts",
-   "logos": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "0dcfd414fb7809d77d819533c745f917",
-   "market": "h2h",
-   "selection": "Ion Cutelaba",
-   "point": null,
-   "league": "UFC",
-   "match": "Ion Cutelaba – Magomed Tuchalov",
-   "time": "2026-12-05T18:15:00Z",
-   "pick": "Ion Cutelaba",
-   "odds": 2.6,
-   "book": "Coolbet",
-   "p": 40.1,
-   "conf": 41,
-   "probs": [
-    [
-     "Magomed Tuchalov",
-     60
-    ],
-    [
-     "Ion Cutelaba",
-     40
-    ]
-   ],
-   "strategy": "Singola a stake ridotto o gamba di combo.",
-   "insight": "Quota migliore 2.60 contro probabilità stimata 40.1% (Pinnacle): EV +4.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
-   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
-   "sources": [
-    [
-     "The Odds API",
-     "https://the-odds-api.com"
-    ],
-    [
-     "UFCStats",
-     "http://ufcstats.com/"
-    ]
-   ],
-   "home": "Ion Cutelaba",
-   "away": "Magomed Tuchalov",
+   "home": "Israel Adesanya",
+   "away": "Roman Kopylov",
    "sport_key": "mma_mixed_martial_arts",
    "logos": [
     null,
@@ -196,20 +108,20 @@
    "pick": "Washington Wizards",
    "odds": 4.9,
    "book": "Matchbook",
-   "p": 21.2,
-   "conf": 25,
+   "p": 21.7,
+   "conf": 30,
    "probs": [
     [
      "Miami Heat",
-     79
+     78
     ],
     [
      "Washington Wizards",
-     21
+     22
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 4.90 contro probabilità stimata 21.2% (Pinnacle): EV +4.0%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 4.90 contro probabilità stimata 21.7% (Pinnacle): EV +6.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -234,6 +146,54 @@
    ]
   },
   {
+   "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+   "market": "h2h",
+   "selection": "Dallas Mavericks",
+   "point": null,
+   "league": "NBA",
+   "match": "Dallas Mavericks – San Antonio Spurs",
+   "time": "2026-12-05T02:40:00Z",
+   "pick": "Dallas Mavericks",
+   "odds": 3.96,
+   "book": "Onexbet",
+   "p": 26.6,
+   "conf": 32,
+   "probs": [
+    [
+     "San Antonio Spurs",
+     73
+    ],
+    [
+     "Dallas Mavericks",
+     27
+    ]
+   ],
+   "strategy": "Solo come gamba di combo.",
+   "insight": "Quota migliore 3.96 contro probabilità stimata 26.6% (media di 17 book): EV +5.3%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "NBA Stats",
+     "https://www.nba.com/stats"
+    ],
+    [
+     "ESPN injuries",
+     "https://www.espn.com/nba/injuries"
+    ]
+   ],
+   "home": "Dallas Mavericks",
+   "away": "San Antonio Spurs",
+   "sport_key": "basketball_nba",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
    "id": "a57d8cacc423d2a63545b240790dcdba",
    "market": "h2h",
    "selection": "Draw",
@@ -242,10 +202,10 @@
    "match": "Monza – Como",
    "time": "2026-12-05T14:00:00Z",
    "pick": "Draw",
-   "odds": 5.1,
-   "book": "Unibet Se",
+   "odds": 5.2,
+   "book": "Betfair Ex Eu",
    "p": 20.4,
-   "conf": 24,
+   "conf": 28,
    "probs": [
     [
      "Como",
@@ -261,7 +221,7 @@
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 5.10 contro probabilità stimata 20.4% (Pinnacle): EV +4.0%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 5.20 contro probabilità stimata 20.4% (Pinnacle): EV +6.0%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -286,93 +246,34 @@
    ]
   },
   {
-   "id": "a9bfd20752c6309195c13f973b8871fe",
+   "id": "7a3763ed676aa657abff78f841bb851c",
    "market": "h2h",
-   "selection": "Levan Chokheli",
-   "point": null,
-   "league": "UFC",
-   "match": "Islam Dulatov – Levan Chokheli",
-   "time": "2026-12-05T19:15:00Z",
-   "pick": "Levan Chokheli",
-   "odds": 2.48,
-   "book": "Nordicbet",
-   "p": 41.3,
-   "conf": 38,
-   "probs": [
-    [
-     "Islam Dulatov",
-     59
-    ],
-    [
-     "Levan Chokheli",
-     41
-    ]
-   ],
-   "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 2.48 contro probabilità stimata 41.3% (Pinnacle): EV +2.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
-   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
-   "sources": [
-    [
-     "The Odds API",
-     "https://the-odds-api.com"
-    ],
-    [
-     "UFCStats",
-     "http://ufcstats.com/"
-    ]
-   ],
-   "home": "Islam Dulatov",
-   "away": "Levan Chokheli",
-   "sport_key": "mma_mixed_martial_arts",
-   "logos": [
-    null,
-    null
-   ]
-  }
- ],
- "combos": [
-  {
-   "t": "Doppia a basso rischio",
-   "legs": [
-    "e21c50b4bf66587fcd47063550868725",
-    "0dcfd414fb7809d77d819533c745f917"
-   ],
-   "odds": 6.14,
-   "note": "Le due giocate con confidenza più alta, eventi diversi."
-  }
- ],
- "boosts": [],
- "partite": [],
- "favoriti": [
-  {
-   "id": "7d32e6e9bbd769e7d505467971c4d7ca",
-   "market": "h2h",
-   "selection": "Napoli",
+   "selection": "Bologna",
    "point": null,
    "league": "Serie A",
-   "match": "Napoli – Lecce",
-   "time": "2026-12-05T19:45:00Z",
-   "pick": "Napoli",
-   "odds": 1.36,
-   "book": "Onexbet",
-   "p": 72.7,
-   "conf": 56,
+   "match": "Bologna – AS Roma",
+   "time": "2026-12-04T19:45:00Z",
+   "pick": "Bologna",
+   "odds": 5.4,
+   "book": "Betfair Ex Eu",
+   "p": 19.5,
+   "conf": 26,
    "probs": [
     [
-     "Napoli",
-     73
+     "AS Roma",
+     57
     ],
     [
      "Draw",
-     17
+     24
     ],
     [
-     "Lecce",
-     11
+     "Bologna",
+     19
     ]
    ],
-   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.36 contro probabilità stimata 72.7% (Pinnacle): EV -1.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "strategy": "Solo come gamba di combo.",
+   "insight": "Quota migliore 5.40 contro probabilità stimata 19.5% (Pinnacle): EV +5.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -388,14 +289,115 @@
      "https://understat.com/league/Serie_A"
     ]
    ],
-   "home": "Napoli",
-   "away": "Lecce",
+   "home": "Bologna",
+   "away": "AS Roma",
    "sport_key": "soccer_italy_serie_a",
    "logos": [
     null,
     null
    ]
   },
+  {
+   "id": "456bfad38cecf187ca1851aa801a2d9f",
+   "market": "h2h",
+   "selection": "Yaroslav Amosov",
+   "point": null,
+   "league": "UFC",
+   "match": "Ian Garry – Yaroslav Amosov",
+   "time": "2026-12-05T20:15:00Z",
+   "pick": "Yaroslav Amosov",
+   "odds": 2.5,
+   "book": "Betfair Ex Eu",
+   "p": 41.0,
+   "conf": 38,
+   "probs": [
+    [
+     "Ian Garry",
+     59
+    ],
+    [
+     "Yaroslav Amosov",
+     41
+    ]
+   ],
+   "strategy": "Solo come gamba di combo.",
+   "insight": "Quota migliore 2.50 contro probabilità stimata 41.0% (Pinnacle): EV +2.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "UFCStats",
+     "http://ufcstats.com/"
+    ]
+   ],
+   "home": "Ian Garry",
+   "away": "Yaroslav Amosov",
+   "sport_key": "mma_mixed_martial_arts",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "7b643abf36a551631acaae1f1a8e01f6",
+   "market": "h2h",
+   "selection": "Atalanta BC",
+   "point": null,
+   "league": "Serie A",
+   "match": "Lazio – Atalanta BC",
+   "time": "2026-12-06T14:00:00Z",
+   "pick": "Atalanta BC",
+   "odds": 3.65,
+   "book": "Betfair Ex Eu",
+   "p": 28.2,
+   "conf": 29,
+   "probs": [
+    [
+     "Lazio",
+     48
+    ],
+    [
+     "Atalanta BC",
+     28
+    ],
+    [
+     "Draw",
+     24
+    ]
+   ],
+   "strategy": "Solo come gamba di combo.",
+   "insight": "Quota migliore 3.65 contro probabilità stimata 28.2% (Pinnacle): EV +3.0%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "FBref",
+     "https://fbref.com/en/comps/11/"
+    ],
+    [
+     "Understat",
+     "https://understat.com/league/Serie_A"
+    ]
+   ],
+   "home": "Lazio",
+   "away": "Atalanta BC",
+   "sport_key": "soccer_italy_serie_a",
+   "logos": [
+    null,
+    null
+   ]
+  }
+ ],
+ "combos": [],
+ "boosts": [],
+ "partite": [],
+ "favoriti": [
   {
    "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
    "market": "h2h",
@@ -406,9 +408,9 @@
    "time": "2026-12-05T02:40:00Z",
    "pick": "San Antonio Spurs",
    "odds": 1.32,
-   "book": "Onexbet",
-   "p": 72.5,
-   "conf": 49,
+   "book": "Betfair Ex Eu",
+   "p": 73.4,
+   "conf": 53,
    "probs": [
     [
      "San Antonio Spurs",
@@ -420,7 +422,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.32 contro probabilità stimata 72.5% (media di 17 book): EV -4.3%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.32 contro probabilità stimata 73.4% (media di 17 book): EV -3.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -453,10 +455,10 @@
    "match": "Akbar Abdullaev – Mairon Santos",
    "time": "2026-12-05T18:45:00Z",
    "pick": "Akbar Abdullaev",
-   "odds": 1.34,
+   "odds": 1.33,
    "book": "Betfair Ex Eu",
-   "p": 72.5,
-   "conf": 52,
+   "p": 73.1,
+   "conf": 53,
    "probs": [
     [
      "Akbar Abdullaev",
@@ -468,7 +470,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.34 contro probabilità stimata 72.5% (Pinnacle): EV -2.8%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.33 contro probabilità stimata 73.1% (Pinnacle): EV -2.8%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -489,6 +491,58 @@
    ]
   },
   {
+   "id": "7d32e6e9bbd769e7d505467971c4d7ca",
+   "market": "h2h",
+   "selection": "Napoli",
+   "point": null,
+   "league": "Serie A",
+   "match": "Napoli – Lecce",
+   "time": "2026-12-05T19:45:00Z",
+   "pick": "Napoli",
+   "odds": 1.37,
+   "book": "Betfair Ex Eu",
+   "p": 72.7,
+   "conf": 57,
+   "probs": [
+    [
+     "Napoli",
+     73
+    ],
+    [
+     "Draw",
+     17
+    ],
+    [
+     "Lecce",
+     11
+    ]
+   ],
+   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
+   "insight": "Quota migliore 1.37 contro probabilità stimata 72.7% (Pinnacle): EV -0.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "FBref",
+     "https://fbref.com/en/comps/11/"
+    ],
+    [
+     "Understat",
+     "https://understat.com/league/Serie_A"
+    ]
+   ],
+   "home": "Napoli",
+   "away": "Lecce",
+   "sport_key": "soccer_italy_serie_a",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
    "id": "4914872293b1b203fb676485c34930f1",
    "market": "h2h",
    "selection": "Anvarbek Daniyalbekov",
@@ -499,20 +553,20 @@
    "pick": "Anvarbek Daniyalbekov",
    "odds": 1.42,
    "book": "Coolbet",
-   "p": 67.7,
-   "conf": 47,
+   "p": 71.5,
+   "conf": 60,
    "probs": [
     [
      "Anvarbek Daniyalbekov",
-     68
+     71
     ],
     [
      "Robert Bryczek",
-     32
+     29
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.42 contro probabilità stimata 67.7% (Pinnacle): EV -3.8%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.42 contro probabilità stimata 71.5% (Pinnacle): EV +1.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -595,8 +649,8 @@
    "pick": "Inter Milan",
    "odds": 1.55,
    "book": "Onexbet",
-   "p": 64.0,
-   "conf": 49,
+   "p": 64.4,
+   "conf": 51,
    "probs": [
     [
      "Inter Milan",
@@ -608,11 +662,11 @@
     ],
     [
      "Draw",
-     18
+     17
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.55 contro probabilità stimata 64.0% (Pinnacle): EV -0.8%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.55 contro probabilità stimata 64.4% (Pinnacle): EV -0.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -637,6 +691,94 @@
    ]
   },
   {
+   "id": "1501f5362c3adda915ca14e0f89d1c13",
+   "market": "h2h",
+   "selection": "Marco Tulio Silva",
+   "point": null,
+   "league": "UFC",
+   "match": "Jun Yong Park – Marco Tulio Silva",
+   "time": "2026-12-05T15:30:00Z",
+   "pick": "Marco Tulio Silva",
+   "odds": 1.59,
+   "book": "Betfair Ex Eu",
+   "p": 63.5,
+   "conf": 53,
+   "probs": [
+    [
+     "Marco Tulio Silva",
+     63
+    ],
+    [
+     "Jun Yong Park",
+     37
+    ]
+   ],
+   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
+   "insight": "Quota migliore 1.59 contro probabilità stimata 63.5% (Pinnacle): EV +0.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "UFCStats",
+     "http://ufcstats.com/"
+    ]
+   ],
+   "home": "Jun Yong Park",
+   "away": "Marco Tulio Silva",
+   "sport_key": "mma_mixed_martial_arts",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "b2d17a539f3a97af2d4802d186ebb1ce",
+   "market": "h2h",
+   "selection": "Abdul Hussein",
+   "point": null,
+   "league": "UFC",
+   "match": "Enrique Hecher Sosa – Abdul Hussein",
+   "time": "2026-12-05T17:20:00Z",
+   "pick": "Abdul Hussein",
+   "odds": 1.56,
+   "book": "Betonlineag",
+   "p": 62.6,
+   "conf": 45,
+   "probs": [
+    [
+     "Abdul Hussein",
+     63
+    ],
+    [
+     "Enrique Hecher Sosa",
+     37
+    ]
+   ],
+   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
+   "insight": "Quota migliore 1.56 contro probabilità stimata 62.6% (Pinnacle): EV -2.3%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "UFCStats",
+     "http://ufcstats.com/"
+    ]
+   ],
+   "home": "Enrique Hecher Sosa",
+   "away": "Abdul Hussein",
+   "sport_key": "mma_mixed_martial_arts",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
    "id": "c831f17ecf92e2899770e70dd077daad",
    "market": "h2h",
    "selection": "Portland Trail Blazers",
@@ -647,8 +789,8 @@
    "pick": "Portland Trail Blazers",
    "odds": 1.55,
    "book": "Onexbet",
-   "p": 63.3,
-   "conf": 47,
+   "p": 62.5,
+   "conf": 44,
    "probs": [
     [
      "Portland Trail Blazers",
@@ -660,7 +802,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.55 contro probabilità stimata 63.3% (media di 17 book): EV -1.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.55 contro probabilità stimata 62.5% (media di 17 book): EV -3.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -685,74 +827,30 @@
    ]
   },
   {
-   "id": "b2d17a539f3a97af2d4802d186ebb1ce",
+   "id": "0dcfd414fb7809d77d819533c745f917",
    "market": "h2h",
-   "selection": "Abdul Hussein",
+   "selection": "Magomed Tuchalov",
    "point": null,
    "league": "UFC",
-   "match": "Enrique Hecher Sosa – Abdul Hussein",
-   "time": "2026-12-05T17:20:00Z",
-   "pick": "Abdul Hussein",
-   "odds": 1.57,
-   "book": "Betanysports",
-   "p": 62.6,
-   "conf": 47,
-   "probs": [
-    [
-     "Abdul Hussein",
-     63
-    ],
-    [
-     "Enrique Hecher Sosa",
-     37
-    ]
-   ],
-   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.57 contro probabilità stimata 62.6% (Pinnacle): EV -1.7%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
-   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
-   "sources": [
-    [
-     "The Odds API",
-     "https://the-odds-api.com"
-    ],
-    [
-     "UFCStats",
-     "http://ufcstats.com/"
-    ]
-   ],
-   "home": "Enrique Hecher Sosa",
-   "away": "Abdul Hussein",
-   "sport_key": "mma_mixed_martial_arts",
-   "logos": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "1501f5362c3adda915ca14e0f89d1c13",
-   "market": "h2h",
-   "selection": "Marco Tulio Silva",
-   "point": null,
-   "league": "UFC",
-   "match": "Jun Yong Park – Marco Tulio Silva",
-   "time": "2026-12-05T15:30:00Z",
-   "pick": "Marco Tulio Silva",
-   "odds": 1.59,
+   "match": "Ion Cutelaba – Magomed Tuchalov",
+   "time": "2026-12-05T18:15:00Z",
+   "pick": "Magomed Tuchalov",
+   "odds": 1.62,
    "book": "Betfair Ex Eu",
-   "p": 62.5,
-   "conf": 49,
+   "p": 60.8,
+   "conf": 46,
    "probs": [
     [
-     "Marco Tulio Silva",
-     63
+     "Magomed Tuchalov",
+     61
     ],
     [
-     "Jun Yong Park",
-     37
+     "Ion Cutelaba",
+     39
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.59 contro probabilità stimata 62.5% (Pinnacle): EV -0.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.62 contro probabilità stimata 60.8% (Pinnacle): EV -1.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -764,8 +862,8 @@
      "http://ufcstats.com/"
     ]
    ],
-   "home": "Jun Yong Park",
-   "away": "Marco Tulio Silva",
+   "home": "Ion Cutelaba",
+   "away": "Magomed Tuchalov",
    "sport_key": "mma_mixed_martial_arts",
    "logos": [
     null,

@@ -1659,5 +1659,38 @@
   "p": 41.3,
   "conf": 38,
   "time": "2026-12-05T19:15:00Z"
+ },
+ {
+  "id": "3e966803f2f56da3392a492149d34e10",
+  "ts": "2026-12-03T16:50:38.464552+00:00",
+  "match": "Israel Adesanya – Roman Kopylov",
+  "league": "UFC",
+  "pick": "Israel Adesanya",
+  "odds": 1.67,
+  "p": 62.0,
+  "conf": 57,
+  "time": "2026-12-05T20:45:00Z"
+ },
+ {
+  "id": "456bfad38cecf187ca1851aa801a2d9f",
+  "ts": "2026-12-03T16:50:38.464552+00:00",
+  "match": "Ian Garry – Yaroslav Amosov",
+  "league": "UFC",
+  "pick": "Yaroslav Amosov",
+  "odds": 2.5,
+  "p": 41.0,
+  "conf": 38,
+  "time": "2026-12-05T20:15:00Z"
+ },
+ {
+  "id": "7b643abf36a551631acaae1f1a8e01f6",
+  "ts": "2026-12-03T16:50:38.464552+00:00",
+  "match": "Lazio – Atalanta BC",
+  "league": "Serie A",
+  "pick": "Atalanta BC",
+  "odds": 3.65,
+  "p": 28.2,
+  "conf": 29,
+  "time": "2026-12-06T14:00:00Z"
  }
 ]

@@ -1942,5 +1942,41 @@
   "odds_taken": 2.48,
   "taken_at": "2026-12-03T09:27:52Z",
   "commence_time": "2026-12-05T19:15:00Z"
+ },
+ {
+  "id": "3e966803f2f56da3392a492149d34e10|h2h|Israel Adesanya|None",
+  "event_id": "3e966803f2f56da3392a492149d34e10",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Israel Adesanya – Roman Kopylov",
+  "market": "h2h",
+  "selection": "Israel Adesanya",
+  "point": null,
+  "odds_taken": 1.67,
+  "taken_at": "2026-12-03T16:50:39Z",
+  "commence_time": "2026-12-05T20:45:00Z"
+ },
+ {
+  "id": "456bfad38cecf187ca1851aa801a2d9f|h2h|Yaroslav Amosov|None",
+  "event_id": "456bfad38cecf187ca1851aa801a2d9f",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Ian Garry – Yaroslav Amosov",
+  "market": "h2h",
+  "selection": "Yaroslav Amosov",
+  "point": null,
+  "odds_taken": 2.5,
+  "taken_at": "2026-12-03T16:50:39Z",
+  "commence_time": "2026-12-05T20:15:00Z"
+ },
+ {
+  "id": "7b643abf36a551631acaae1f1a8e01f6|h2h|Atalanta BC|None",
+  "event_id": "7b643abf36a551631acaae1f1a8e01f6",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Lazio – Atalanta BC",
+  "market": "h2h",
+  "selection": "Atalanta BC",
+  "point": null,
+  "odds_taken": 3.65,
+  "taken_at": "2026-12-03T16:50:39Z",
+  "commence_time": "2026-12-06T14:00:00Z"
  }
 ]
