@@ -1882,5 +1882,65 @@
   "odds_taken": 2.6,
   "taken_at": "2026-12-02T16:50:57Z",
   "commence_time": "2026-12-05T15:00:00Z"
+ },
+ {
+  "id": "11e1b8546651036ec5c70eb8e91bb622|h2h|Frosinone|None",
+  "event_id": "11e1b8546651036ec5c70eb8e91bb622",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Frosinone – Inter Milan",
+  "market": "h2h",
+  "selection": "Frosinone",
+  "point": null,
+  "odds_taken": 5.8,
+  "taken_at": "2026-12-03T09:27:52Z",
+  "commence_time": "2026-12-05T17:00:00Z"
+ },
+ {
+  "id": "4914872293b1b203fb676485c34930f1|h2h|Robert Bryczek|None",
+  "event_id": "4914872293b1b203fb676485c34930f1",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Anvarbek Daniyalbekov – Robert Bryczek",
+  "market": "h2h",
+  "selection": "Robert Bryczek",
+  "point": null,
+  "odds_taken": 3.25,
+  "taken_at": "2026-12-03T09:27:52Z",
+  "commence_time": "2026-12-05T15:00:00Z"
+ },
+ {
+  "id": "e21c50b4bf66587fcd47063550868725|h2h|Shara Magomedov|None",
+  "event_id": "e21c50b4bf66587fcd47063550868725",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Shara Magomedov – Israel Adesanya",
+  "market": "h2h",
+  "selection": "Shara Magomedov",
+  "point": null,
+  "odds_taken": 2.36,
+  "taken_at": "2026-12-03T09:27:52Z",
+  "commence_time": "2026-12-05T20:45:00Z"
+ },
+ {
+  "id": "8710b631f69438db26a552b01d05929e|h2h|Washington Wizards|None",
+  "event_id": "8710b631f69438db26a552b01d05929e",
+  "sport_key": "basketball_nba",
+  "label": "Miami Heat – Washington Wizards",
+  "market": "h2h",
+  "selection": "Washington Wizards",
+  "point": null,
+  "odds_taken": 4.9,
+  "taken_at": "2026-12-03T09:27:52Z",
+  "commence_time": "2026-12-04T00:40:00Z"
+ },
+ {
+  "id": "a9bfd20752c6309195c13f973b8871fe|h2h|Levan Chokheli|None",
+  "event_id": "a9bfd20752c6309195c13f973b8871fe",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Islam Dulatov – Levan Chokheli",
+  "market": "h2h",
+  "selection": "Levan Chokheli",
+  "point": null,
+  "odds_taken": 2.48,
+  "taken_at": "2026-12-03T09:27:52Z",
+  "commence_time": "2026-12-05T19:15:00Z"
  }
 ]

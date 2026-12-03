@@ -1604,5 +1604,60 @@
   "p": 39.4,
   "conf": 36,
   "time": "2026-12-05T15:00:00Z"
+ },
+ {
+  "id": "11e1b8546651036ec5c70eb8e91bb622",
+  "ts": "2026-12-03T09:27:51.195452+00:00",
+  "match": "Frosinone – Inter Milan",
+  "league": "Serie A",
+  "pick": "Frosinone",
+  "odds": 5.8,
+  "p": 18.4,
+  "conf": 29,
+  "time": "2026-12-05T17:00:00Z"
+ },
+ {
+  "id": "4914872293b1b203fb676485c34930f1",
+  "ts": "2026-12-03T09:27:51.195452+00:00",
+  "match": "Anvarbek Daniyalbekov – Robert Bryczek",
+  "league": "UFC",
+  "pick": "Robert Bryczek",
+  "odds": 3.25,
+  "p": 32.3,
+  "conf": 36,
+  "time": "2026-12-05T15:00:00Z"
+ },
+ {
+  "id": "e21c50b4bf66587fcd47063550868725",
+  "ts": "2026-12-03T09:27:51.195452+00:00",
+  "match": "Shara Magomedov – Israel Adesanya",
+  "league": "UFC",
+  "pick": "Shara Magomedov",
+  "odds": 2.36,
+  "p": 44.1,
+  "conf": 43,
+  "time": "2026-12-05T20:45:00Z"
+ },
+ {
+  "id": "8710b631f69438db26a552b01d05929e",
+  "ts": "2026-12-03T09:27:51.195452+00:00",
+  "match": "Miami Heat – Washington Wizards",
+  "league": "NBA",
+  "pick": "Washington Wizards",
+  "odds": 4.9,
+  "p": 21.2,
+  "conf": 25,
+  "time": "2026-12-04T00:40:00Z"
+ },
+ {
+  "id": "a9bfd20752c6309195c13f973b8871fe",
+  "ts": "2026-12-03T09:27:51.195452+00:00",
+  "match": "Islam Dulatov – Levan Chokheli",
+  "league": "UFC",
+  "pick": "Levan Chokheli",
+  "odds": 2.48,
+  "p": 41.3,
+  "conf": 38,
+  "time": "2026-12-05T19:15:00Z"
  }
 ]
