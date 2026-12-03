@@ -764,5 +764,23 @@
  },
  "553f927b33101f213f02080af0b0aa8f|h2h|Philadelphia 76ers|None": {
   "status": "no_close"
+ },
+ "be2d10da3652e53c2cbb8a42c29a9e3e|h2h|Sacramento Kings|None": {
+  "status": "no_close"
+ },
+ "f25c768a00d5a173b1e5e22a7176427c|h2h|Toronto Raptors|None": {
+  "status": "no_close"
+ },
+ "f329f72e7960849140f1eff6f520faec|h2h|Orlando Magic|None": {
+  "status": "no_close"
+ },
+ "d89cd439ff435e1db83d44923cf86a8b|h2h|Indiana Pacers|None": {
+  "status": "no_close"
+ },
+ "08eea00093454e2dd82966653810392e|h2h|Brooklyn Nets|None": {
+  "status": "no_close"
+ },
+ "f2b7cc0c36071ee24feaa580d5eb84d5|h2h|New Orleans Pelicans|None": {
+  "status": "no_close"
  }
 }
