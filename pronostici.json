@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:20:04.733279+00:00",
+ "updated": "2026-12-04T15:49:36.459104+00:00",
  "picks": [
   {
    "id": "4116dbff75ab7957b69c2152f204b74d",
@@ -58,10 +58,10 @@
    "match": "Frosinone – Inter Milan",
    "time": "2026-12-05T17:00:00Z",
    "pick": "Frosinone",
-   "odds": 5.9,
+   "odds": 5.8,
    "book": "Betfair Ex Eu",
-   "p": 18.5,
-   "conf": 33,
+   "p": 18.7,
+   "conf": 32,
    "probs": [
     [
      "Inter Milan",
@@ -69,7 +69,7 @@
     ],
     [
      "Frosinone",
-     18
+     19
     ],
     [
      "Draw",
@@ -77,7 +77,7 @@
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 5.90 contro probabilità stimata 18.5% (Pinnacle): EV +9.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 5.80 contro probabilità stimata 18.7% (Pinnacle): EV +8.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -102,34 +102,34 @@
    ]
   },
   {
-   "id": "7a3763ed676aa657abff78f841bb851c",
+   "id": "a57d8cacc423d2a63545b240790dcdba",
    "market": "h2h",
    "selection": "Draw",
    "point": null,
    "league": "Serie A",
-   "match": "Bologna – AS Roma",
-   "time": "2026-12-04T19:45:00Z",
+   "match": "Monza – Como",
+   "time": "2026-12-05T14:00:00Z",
    "pick": "Draw",
-   "odds": 4.0,
-   "book": "Unibet Se",
-   "p": 26.4,
-   "conf": 32,
+   "odds": 5.2,
+   "book": "Betfair Ex Eu",
+   "p": 20.3,
+   "conf": 28,
    "probs": [
     [
-     "AS Roma",
-     53
+     "Como",
+     68
     ],
     [
      "Draw",
-     26
+     20
     ],
     [
-     "Bologna",
-     21
+     "Monza",
+     12
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 4.00 contro probabilità stimata 26.4% (Pinnacle): EV +5.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 5.20 contro probabilità stimata 20.3% (Pinnacle): EV +5.7%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -145,8 +145,8 @@
      "https://understat.com/league/Serie_A"
     ]
    ],
-   "home": "Bologna",
-   "away": "AS Roma",
+   "home": "Monza",
+   "away": "Como",
    "sport_key": "soccer_italy_serie_a",
    "logos": [
     null,
@@ -154,78 +154,30 @@
    ]
   },
   {
-   "id": "b447fab53534af892f98a74eae26c1c6",
+   "id": "a9bfd20752c6309195c13f973b8871fe",
    "market": "h2h",
-   "selection": "Cleveland Browns",
-   "point": null,
-   "league": "NFL",
-   "match": "Cleveland Browns – Cincinnati Bengals",
-   "time": "2026-12-06T18:00:00Z",
-   "pick": "Cleveland Browns",
-   "odds": 4.2,
-   "book": "Matchbook",
-   "p": 25.0,
-   "conf": 30,
-   "probs": [
-    [
-     "Cincinnati Bengals",
-     75
-    ],
-    [
-     "Cleveland Browns",
-     25
-    ]
-   ],
-   "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 4.20 contro probabilità stimata 25.0% (Pinnacle): EV +5.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
-   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
-   "sources": [
-    [
-     "The Odds API",
-     "https://the-odds-api.com"
-    ],
-    [
-     "Pro Football Reference",
-     "https://www.pro-football-reference.com/"
-    ],
-    [
-     "ESPN injuries",
-     "https://www.espn.com/nfl/injuries"
-    ]
-   ],
-   "home": "Cleveland Browns",
-   "away": "Cincinnati Bengals",
-   "sport_key": "americanfootball_nfl",
-   "logos": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "e3a813853d3bc601c54daeac901744ae",
-   "market": "h2h",
-   "selection": "Gabriel Santos",
+   "selection": "Levan Chokheli",
    "point": null,
    "league": "UFC",
-   "match": "Gabriel Santos – Luke Riley",
-   "time": "2026-12-05T19:45:00Z",
-   "pick": "Gabriel Santos",
-   "odds": 2.18,
+   "match": "Islam Dulatov – Levan Chokheli",
+   "time": "2026-12-05T19:15:00Z",
+   "pick": "Levan Chokheli",
+   "odds": 2.48,
    "book": "Nordicbet",
-   "p": 47.3,
-   "conf": 44,
+   "p": 41.7,
+   "conf": 40,
    "probs": [
     [
-     "Luke Riley",
-     53
+     "Islam Dulatov",
+     58
     ],
     [
-     "Gabriel Santos",
-     47
+     "Levan Chokheli",
+     42
     ]
    ],
    "strategy": "Singola a stake ridotto o gamba di combo.",
-   "insight": "Quota migliore 2.18 contro probabilità stimata 47.3% (Pinnacle): EV +3.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 2.48 contro probabilità stimata 41.7% (Pinnacle): EV +3.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -237,8 +189,8 @@
      "http://ufcstats.com/"
     ]
    ],
-   "home": "Gabriel Santos",
-   "away": "Luke Riley",
+   "home": "Islam Dulatov",
+   "away": "Levan Chokheli",
    "sport_key": "mma_mixed_martial_arts",
    "logos": [
     null,
@@ -298,30 +250,30 @@
    ]
   },
   {
-   "id": "c831f17ecf92e2899770e70dd077daad",
+   "id": "c94419ba8fb818fc36a5b21b526aab75",
    "market": "h2h",
-   "selection": "Memphis Grizzlies",
+   "selection": "Atlanta Falcons",
    "point": null,
-   "league": "NBA",
-   "match": "Portland Trail Blazers – Memphis Grizzlies",
-   "time": "2026-12-06T03:10:00Z",
-   "pick": "Memphis Grizzlies",
-   "odds": 2.75,
-   "book": "Gtbets",
-   "p": 37.6,
-   "conf": 37,
+   "league": "NFL",
+   "match": "Atlanta Falcons – Detroit Lions",
+   "time": "2026-12-06T18:00:00Z",
+   "pick": "Atlanta Falcons",
+   "odds": 3.25,
+   "book": "Matchbook",
+   "p": 32.0,
+   "conf": 33,
    "probs": [
     [
-     "Portland Trail Blazers",
-     62
+     "Detroit Lions",
+     68
     ],
     [
-     "Memphis Grizzlies",
-     38
+     "Atlanta Falcons",
+     32
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 2.75 contro probabilità stimata 37.6% (media di 17 book): EV +3.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 3.25 contro probabilità stimata 32.0% (Pinnacle): EV +3.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -329,51 +281,47 @@
      "https://the-odds-api.com"
     ],
     [
-     "NBA Stats",
-     "https://www.nba.com/stats"
+     "Pro Football Reference",
+     "https://www.pro-football-reference.com/"
     ],
     [
      "ESPN injuries",
-     "https://www.espn.com/nba/injuries"
+     "https://www.espn.com/nfl/injuries"
     ]
    ],
-   "home": "Portland Trail Blazers",
-   "away": "Memphis Grizzlies",
-   "sport_key": "basketball_nba",
+   "home": "Atlanta Falcons",
+   "away": "Detroit Lions",
+   "sport_key": "americanfootball_nfl",
    "logos": [
     null,
     null
    ]
   },
   {
-   "id": "a57d8cacc423d2a63545b240790dcdba",
+   "id": "e3a813853d3bc601c54daeac901744ae",
    "market": "h2h",
-   "selection": "Draw",
+   "selection": "Gabriel Santos",
    "point": null,
-   "league": "Serie A",
-   "match": "Monza – Como",
-   "time": "2026-12-05T14:00:00Z",
-   "pick": "Draw",
-   "odds": 5.1,
-   "book": "Unibet Se",
-   "p": 20.4,
-   "conf": 24,
+   "league": "UFC",
+   "match": "Gabriel Santos – Luke Riley",
+   "time": "2026-12-05T19:45:00Z",
+   "pick": "Gabriel Santos",
+   "odds": 2.18,
+   "book": "Nordicbet",
+   "p": 47.2,
+   "conf": 43,
    "probs": [
     [
-     "Como",
-     68
+     "Luke Riley",
+     53
     ],
     [
-     "Draw",
-     20
-    ],
-    [
-     "Monza",
-     12
+     "Gabriel Santos",
+     47
     ]
    ],
-   "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 5.10 contro probabilità stimata 20.4% (Pinnacle): EV +3.8%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "strategy": "Singola a stake ridotto o gamba di combo.",
+   "insight": "Quota migliore 2.18 contro probabilità stimata 47.2% (Pinnacle): EV +2.8%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -381,17 +329,61 @@
      "https://the-odds-api.com"
     ],
     [
-     "FBref",
-     "https://fbref.com/en/comps/11/"
-    ],
-    [
-     "Understat",
-     "https://understat.com/league/Serie_A"
+     "UFCStats",
+     "http://ufcstats.com/"
     ]
    ],
-   "home": "Monza",
-   "away": "Como",
-   "sport_key": "soccer_italy_serie_a",
+   "home": "Gabriel Santos",
+   "away": "Luke Riley",
+   "sport_key": "mma_mixed_martial_arts",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "b447fab53534af892f98a74eae26c1c6",
+   "market": "h2h",
+   "selection": "Cleveland Browns",
+   "point": null,
+   "league": "NFL",
+   "match": "Cleveland Browns – Cincinnati Bengals",
+   "time": "2026-12-06T18:00:00Z",
+   "pick": "Cleveland Browns",
+   "odds": 4.1,
+   "book": "Matchbook",
+   "p": 25.1,
+   "conf": 26,
+   "probs": [
+    [
+     "Cincinnati Bengals",
+     75
+    ],
+    [
+     "Cleveland Browns",
+     25
+    ]
+   ],
+   "strategy": "Solo come gamba di combo.",
+   "insight": "Quota migliore 4.10 contro probabilità stimata 25.1% (Pinnacle): EV +2.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "Pro Football Reference",
+     "https://www.pro-football-reference.com/"
+    ],
+    [
+     "ESPN injuries",
+     "https://www.espn.com/nfl/injuries"
+    ]
+   ],
+   "home": "Cleveland Browns",
+   "away": "Cincinnati Bengals",
+   "sport_key": "americanfootball_nfl",
    "logos": [
     null,
     null
@@ -446,6 +438,54 @@
    ]
   },
   {
+   "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+   "market": "h2h",
+   "selection": "Dallas Mavericks",
+   "point": null,
+   "league": "NBA",
+   "match": "Dallas Mavericks – San Antonio Spurs",
+   "time": "2026-12-05T02:40:00Z",
+   "pick": "Dallas Mavericks",
+   "odds": 3.95,
+   "book": "Betfair Ex Eu",
+   "p": 25.9,
+   "conf": 26,
+   "probs": [
+    [
+     "San Antonio Spurs",
+     74
+    ],
+    [
+     "Dallas Mavericks",
+     26
+    ]
+   ],
+   "strategy": "Solo come gamba di combo.",
+   "insight": "Quota migliore 3.95 contro probabilità stimata 25.9% (Pinnacle): EV +2.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "NBA Stats",
+     "https://www.nba.com/stats"
+    ],
+    [
+     "ESPN injuries",
+     "https://www.espn.com/nba/injuries"
+    ]
+   ],
+   "home": "Dallas Mavericks",
+   "away": "San Antonio Spurs",
+   "sport_key": "basketball_nba",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
    "id": "f8a92363386bd337975650879086cca6",
    "market": "h2h",
    "selection": "Los Angeles Chargers",
@@ -455,7 +495,7 @@
    "time": "2026-12-06T18:00:00Z",
    "pick": "Los Angeles Chargers",
    "odds": 3.65,
-   "book": "Matchbook",
+   "book": "Betfair Ex Eu",
    "p": 28.0,
    "conf": 27,
    "probs": [
@@ -494,82 +534,34 @@
    ]
   },
   {
-   "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+   "id": "7a3763ed676aa657abff78f841bb851c",
    "market": "h2h",
-   "selection": "Dallas Mavericks",
-   "point": null,
-   "league": "NBA",
-   "match": "Dallas Mavericks – San Antonio Spurs",
-   "time": "2026-12-05T02:40:00Z",
-   "pick": "Dallas Mavericks",
-   "odds": 3.95,
-   "book": "Betfair Ex Eu",
-   "p": 25.9,
-   "conf": 25,
-   "probs": [
-    [
-     "San Antonio Spurs",
-     74
-    ],
-    [
-     "Dallas Mavericks",
-     26
-    ]
-   ],
-   "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 3.95 contro probabilità stimata 25.9% (Pinnacle): EV +2.3%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
-   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
-   "sources": [
-    [
-     "The Odds API",
-     "https://the-odds-api.com"
-    ],
-    [
-     "NBA Stats",
-     "https://www.nba.com/stats"
-    ],
-    [
-     "ESPN injuries",
-     "https://www.espn.com/nba/injuries"
-    ]
-   ],
-   "home": "Dallas Mavericks",
-   "away": "San Antonio Spurs",
-   "sport_key": "basketball_nba",
-   "logos": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
-   "market": "h2h",
-   "selection": "Draw",
+   "selection": "Bologna",
    "point": null,
    "league": "Serie A",
-   "match": "Juventus – Udinese",
-   "time": "2026-12-06T17:00:00Z",
-   "pick": "Draw",
-   "odds": 5.0,
-   "book": "Unibet Se",
-   "p": 20.5,
+   "match": "Bologna – AS Roma",
+   "time": "2026-12-04T19:45:00Z",
+   "pick": "Bologna",
+   "odds": 5.3,
+   "book": "Betfair Ex Eu",
+   "p": 19.4,
    "conf": 21,
    "probs": [
     [
-     "Juventus",
-     67
+     "AS Roma",
+     55
     ],
     [
      "Draw",
-     20
+     26
     ],
     [
-     "Udinese",
-     13
+     "Bologna",
+     19
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 5.00 contro probabilità stimata 20.5% (Pinnacle): EV +2.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 5.30 contro probabilità stimata 19.4% (Pinnacle): EV +2.8%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -585,8 +577,60 @@
      "https://understat.com/league/Serie_A"
     ]
    ],
-   "home": "Juventus",
-   "away": "Udinese",
+   "home": "Bologna",
+   "away": "AS Roma",
+   "sport_key": "soccer_italy_serie_a",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "388c70bbc3bc49af4a2245b4caebd730",
+   "market": "h2h",
+   "selection": "Draw",
+   "point": null,
+   "league": "Serie A",
+   "match": "Genoa – Torino",
+   "time": "2026-12-06T11:30:00Z",
+   "pick": "Draw",
+   "odds": 3.35,
+   "book": "Unibet Se",
+   "p": 30.4,
+   "conf": 28,
+   "probs": [
+    [
+     "Genoa",
+     42
+    ],
+    [
+     "Draw",
+     30
+    ],
+    [
+     "Torino",
+     27
+    ]
+   ],
+   "strategy": "Solo come gamba di combo.",
+   "insight": "Quota migliore 3.35 contro probabilità stimata 30.4% (Pinnacle): EV +2.0%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "FBref",
+     "https://fbref.com/en/comps/11/"
+    ],
+    [
+     "Understat",
+     "https://understat.com/league/Serie_A"
+    ]
+   ],
+   "home": "Genoa",
+   "away": "Torino",
    "sport_key": "soccer_italy_serie_a",
    "logos": [
     null,
@@ -594,7 +638,17 @@
    ]
   }
  ],
- "combos": [],
+ "combos": [
+  {
+   "t": "Doppia a basso rischio",
+   "legs": [
+    "a9bfd20752c6309195c13f973b8871fe",
+    "e3a813853d3bc601c54daeac901744ae"
+   ],
+   "odds": 5.41,
+   "note": "Le due giocate con confidenza più alta, eventi diversi."
+  }
+ ],
  "boosts": [],
  "partite": [],
  "favoriti": [
@@ -609,7 +663,7 @@
    "pick": "Cincinnati Bengals",
    "odds": 1.32,
    "book": "Unibet Nl",
-   "p": 75.0,
+   "p": 74.9,
    "conf": 58,
    "probs": [
     [
@@ -622,7 +676,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.32 contro probabilità stimata 75.0% (Pinnacle): EV -1.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.32 contro probabilità stimata 74.9% (Pinnacle): EV -1.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -655,10 +709,10 @@
    "match": "Dallas Mavericks – San Antonio Spurs",
    "time": "2026-12-05T02:40:00Z",
    "pick": "San Antonio Spurs",
-   "odds": 1.31,
-   "book": "Betfair Ex Eu",
+   "odds": 1.33,
+   "book": "Unibet Se",
    "p": 74.1,
-   "conf": 53,
+   "conf": 56,
    "probs": [
     [
      "San Antonio Spurs",
@@ -670,7 +724,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.31 contro probabilità stimata 74.1% (Pinnacle): EV -2.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.33 contro probabilità stimata 74.1% (Pinnacle): EV -1.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -703,10 +757,10 @@
    "match": "Akbar Abdullaev – Mairon Santos",
    "time": "2026-12-05T18:45:00Z",
    "pick": "Akbar Abdullaev",
-   "odds": 1.35,
+   "odds": 1.36,
    "book": "Betfair Ex Eu",
    "p": 73.1,
-   "conf": 56,
+   "conf": 57,
    "probs": [
     [
      "Akbar Abdullaev",
@@ -718,7 +772,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.35 contro probabilità stimata 73.1% (Pinnacle): EV -1.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.36 contro probabilità stimata 73.1% (Pinnacle): EV -0.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -787,58 +841,6 @@
    ]
   },
   {
-   "id": "7d32e6e9bbd769e7d505467971c4d7ca",
-   "market": "h2h",
-   "selection": "Napoli",
-   "point": null,
-   "league": "Serie A",
-   "match": "Napoli – Lecce",
-   "time": "2026-12-05T19:45:00Z",
-   "pick": "Napoli",
-   "odds": 1.36,
-   "book": "Betfair Ex Eu",
-   "p": 72.6,
-   "conf": 56,
-   "probs": [
-    [
-     "Napoli",
-     73
-    ],
-    [
-     "Draw",
-     17
-    ],
-    [
-     "Lecce",
-     11
-    ]
-   ],
-   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.36 contro probabilità stimata 72.6% (Pinnacle): EV -1.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
-   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
-   "sources": [
-    [
-     "The Odds API",
-     "https://the-odds-api.com"
-    ],
-    [
-     "FBref",
-     "https://fbref.com/en/comps/11/"
-    ],
-    [
-     "Understat",
-     "https://understat.com/league/Serie_A"
-    ]
-   ],
-   "home": "Napoli",
-   "away": "Lecce",
-   "sport_key": "soccer_italy_serie_a",
-   "logos": [
-    null,
-    null
-   ]
-  },
-  {
    "id": "a5495c3360b3bb13da76ba23a675c9ef",
    "market": "h2h",
    "selection": "San Francisco 49ers",
@@ -849,20 +851,20 @@
    "pick": "San Francisco 49ers",
    "odds": 1.38,
    "book": "Unibet Nl",
-   "p": 72.1,
-   "conf": 57,
+   "p": 72.8,
+   "conf": 59,
    "probs": [
     [
      "San Francisco 49ers",
-     72
+     73
     ],
     [
      "New York Giants",
-     28
+     27
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.38 contro probabilità stimata 72.1% (Pinnacle): EV -0.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.38 contro probabilità stimata 72.8% (Pinnacle): EV +0.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -935,17 +937,69 @@
    ]
   },
   {
+   "id": "7d32e6e9bbd769e7d505467971c4d7ca",
+   "market": "h2h",
+   "selection": "Napoli",
+   "point": null,
+   "league": "Serie A",
+   "match": "Napoli – Lecce",
+   "time": "2026-12-05T19:45:00Z",
+   "pick": "Napoli",
+   "odds": 1.39,
+   "book": "Betfair Ex Eu",
+   "p": 71.6,
+   "conf": 56,
+   "probs": [
+    [
+     "Napoli",
+     72
+    ],
+    [
+     "Draw",
+     17
+    ],
+    [
+     "Lecce",
+     11
+    ]
+   ],
+   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
+   "insight": "Quota migliore 1.39 contro probabilità stimata 71.6% (Pinnacle): EV -0.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "FBref",
+     "https://fbref.com/en/comps/11/"
+    ],
+    [
+     "Understat",
+     "https://understat.com/league/Serie_A"
+    ]
+   ],
+   "home": "Napoli",
+   "away": "Lecce",
+   "sport_key": "soccer_italy_serie_a",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
    "id": "4914872293b1b203fb676485c34930f1",
    "market": "h2h",
    "selection": "Anvarbek Daniyalbekov",
    "point": null,
    "league": "UFC",
    "match": "Anvarbek Daniyalbekov – Robert Bryczek",
-   "time": "2026-12-05T15:00:00Z",
+   "time": "2026-12-05T15:15:00Z",
    "pick": "Anvarbek Daniyalbekov",
    "odds": 1.42,
    "book": "Coolbet",
-   "p": 71.3,
+   "p": 71.2,
    "conf": 59,
    "probs": [
     [
@@ -958,7 +1012,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.42 contro probabilità stimata 71.3% (Pinnacle): EV +1.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.42 contro probabilità stimata 71.2% (Pinnacle): EV +1.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -988,7 +1042,7 @@
    "time": "2026-12-06T18:00:00Z",
    "pick": "Green Bay Packers",
    "odds": 1.38,
-   "book": "Codere It",
+   "book": "Betfair Ex Eu",
    "p": 71.1,
    "conf": 53,
    "probs": [
@@ -1035,10 +1089,10 @@
    "match": "Atlanta Falcons – Detroit Lions",
    "time": "2026-12-06T18:00:00Z",
    "pick": "Detroit Lions",
-   "odds": 1.45,
-   "book": "Tipico De",
-   "p": 67.9,
-   "conf": 51,
+   "odds": 1.44,
+   "book": "Matchbook",
+   "p": 68.0,
+   "conf": 50,
    "probs": [
     [
      "Detroit Lions",
@@ -1050,7 +1104,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.45 contro probabilità stimata 67.9% (Pinnacle): EV -1.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.44 contro probabilità stimata 68.0% (Pinnacle): EV -2.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -1085,7 +1139,7 @@
    "pick": "Como",
    "odds": 1.49,
    "book": "Onexbet",
-   "p": 67.6,
+   "p": 67.7,
    "conf": 56,
    "probs": [
     [
@@ -1102,7 +1156,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.49 contro probabilità stimata 67.6% (Pinnacle): EV +0.8%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.49 contro probabilità stimata 67.7% (Pinnacle): EV +0.8%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -1135,10 +1189,10 @@
    "match": "Juventus – Udinese",
    "time": "2026-12-06T17:00:00Z",
    "pick": "Juventus",
-   "odds": 1.48,
+   "odds": 1.49,
    "book": "Betfair Ex Eu",
    "p": 66.5,
-   "conf": 50,
+   "conf": 51,
    "probs": [
     [
      "Juventus",
@@ -1154,7 +1208,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.48 contro probabilità stimata 66.5% (Pinnacle): EV -1.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.49 contro probabilità stimata 66.5% (Pinnacle): EV -0.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
