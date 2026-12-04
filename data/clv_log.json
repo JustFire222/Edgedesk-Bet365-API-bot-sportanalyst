@@ -1978,5 +1978,89 @@
   "odds_taken": 3.65,
   "taken_at": "2026-12-03T16:50:39Z",
   "commence_time": "2026-12-06T14:00:00Z"
+ },
+ {
+  "id": "4116dbff75ab7957b69c2152f204b74d|h2h|New England Patriots|None",
+  "event_id": "4116dbff75ab7957b69c2152f204b74d",
+  "sport_key": "americanfootball_nfl",
+  "label": "New England Patriots – Buffalo Bills",
+  "market": "h2h",
+  "selection": "New England Patriots",
+  "point": null,
+  "odds_taken": 5.25,
+  "taken_at": "2026-12-04T08:20:05Z",
+  "commence_time": "2026-12-06T21:25:00Z"
+ },
+ {
+  "id": "7a3763ed676aa657abff78f841bb851c|h2h|Draw|None",
+  "event_id": "7a3763ed676aa657abff78f841bb851c",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Bologna – AS Roma",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 4.0,
+  "taken_at": "2026-12-04T08:20:05Z",
+  "commence_time": "2026-12-04T19:45:00Z"
+ },
+ {
+  "id": "b447fab53534af892f98a74eae26c1c6|h2h|Cleveland Browns|None",
+  "event_id": "b447fab53534af892f98a74eae26c1c6",
+  "sport_key": "americanfootball_nfl",
+  "label": "Cleveland Browns – Cincinnati Bengals",
+  "market": "h2h",
+  "selection": "Cleveland Browns",
+  "point": null,
+  "odds_taken": 4.2,
+  "taken_at": "2026-12-04T08:20:05Z",
+  "commence_time": "2026-12-06T18:00:00Z"
+ },
+ {
+  "id": "c831f17ecf92e2899770e70dd077daad|h2h|Memphis Grizzlies|None",
+  "event_id": "c831f17ecf92e2899770e70dd077daad",
+  "sport_key": "basketball_nba",
+  "label": "Portland Trail Blazers – Memphis Grizzlies",
+  "market": "h2h",
+  "selection": "Memphis Grizzlies",
+  "point": null,
+  "odds_taken": 2.75,
+  "taken_at": "2026-12-04T08:20:05Z",
+  "commence_time": "2026-12-06T03:10:00Z"
+ },
+ {
+  "id": "c186c605febd6370b292469c9151cfb3|h2h|Carolina Panthers|None",
+  "event_id": "c186c605febd6370b292469c9151cfb3",
+  "sport_key": "americanfootball_nfl",
+  "label": "Minnesota Vikings – Carolina Panthers",
+  "market": "h2h",
+  "selection": "Carolina Panthers",
+  "point": null,
+  "odds_taken": 3.8,
+  "taken_at": "2026-12-04T08:20:05Z",
+  "commence_time": "2026-12-06T21:25:00Z"
+ },
+ {
+  "id": "f8a92363386bd337975650879086cca6|h2h|Los Angeles Chargers|None",
+  "event_id": "f8a92363386bd337975650879086cca6",
+  "sport_key": "americanfootball_nfl",
+  "label": "Tampa Bay Buccaneers – Los Angeles Chargers",
+  "market": "h2h",
+  "selection": "Los Angeles Chargers",
+  "point": null,
+  "odds_taken": 3.65,
+  "taken_at": "2026-12-04T08:20:05Z",
+  "commence_time": "2026-12-06T18:00:00Z"
+ },
+ {
+  "id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1|h2h|Draw|None",
+  "event_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Juventus – Udinese",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 5.0,
+  "taken_at": "2026-12-04T08:20:05Z",
+  "commence_time": "2026-12-06T17:00:00Z"
  }
 ]
