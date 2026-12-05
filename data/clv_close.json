@@ -842,6 +842,8 @@
  "3e966803f2f56da3392a492149d34e10|h2h|Israel Adesanya|None": {
   "close_prob": 0.58603,
   "close_odds": 1.706,
-  "snap_at": "2026-12-05T20:30:23Z"
+  "snap_at": "2026-12-05T20:30:23Z",
+  "clv": -2.13,
+  "status": "closed"
  }
 }
