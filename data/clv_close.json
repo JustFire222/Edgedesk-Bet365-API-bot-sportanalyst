@@ -794,5 +794,10 @@
  },
  "efc7c7c4a8de1f77ebb8ecd5d7282038|h2h|Dallas Mavericks|None": {
   "status": "no_close"
+ },
+ "a57d8cacc423d2a63545b240790dcdba|h2h|Draw|None": {
+  "close_prob": 0.20263,
+  "close_odds": 4.935,
+  "snap_at": "2026-12-05T13:34:27Z"
  }
 }
