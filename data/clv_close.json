@@ -831,5 +831,10 @@
  },
  "4914872293b1b203fb676485c34930f1|h2h|Robert Bryczek|None": {
   "status": "no_close"
+ },
+ "a9bfd20752c6309195c13f973b8871fe|h2h|Levan Chokheli|None": {
+  "close_prob": 0.40695,
+  "close_odds": 2.457,
+  "snap_at": "2026-12-05T18:55:29Z"
  }
 }
