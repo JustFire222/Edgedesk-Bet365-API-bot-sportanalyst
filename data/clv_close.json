@@ -812,11 +812,15 @@
  "11e1b8546651036ec5c70eb8e91bb622|h2h|Frosinone|None": {
   "close_prob": 0.15629,
   "close_odds": 6.398,
-  "snap_at": "2026-12-05T16:31:52Z"
+  "snap_at": "2026-12-05T16:31:52Z",
+  "clv": -9.35,
+  "status": "closed"
  },
  "158c893daf73ec4d5242e91852ab660f|h2h|Modestino Rodrigues|None": {
   "close_prob": 0.5,
   "close_odds": 2.0,
-  "snap_at": "2026-12-05T16:31:52Z"
+  "snap_at": "2026-12-05T16:31:52Z",
+  "clv": 7.0,
+  "status": "closed"
  }
 }
