@@ -845,5 +845,8 @@
   "snap_at": "2026-12-05T20:30:23Z",
   "clv": -2.13,
   "status": "closed"
+ },
+ "456bfad38cecf187ca1851aa801a2d9f|h2h|Yaroslav Amosov|None": {
+  "status": "no_close"
  }
 }
