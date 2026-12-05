@@ -1868,5 +1868,16 @@
   "p": 46.4,
   "conf": 41,
   "time": "2026-12-05T15:55:00Z"
+ },
+ {
+  "id": "660e53501179ad96e6e960f9b259529e",
+  "ts": "2026-12-05T15:31:22.895524+00:00",
+  "match": "Detroit Pistons – Boston Celtics",
+  "league": "NBA",
+  "pick": "Detroit Pistons",
+  "odds": 2.94,
+  "p": 34.7,
+  "conf": 32,
+  "time": "2026-12-06T00:40:00Z"
  }
 ]

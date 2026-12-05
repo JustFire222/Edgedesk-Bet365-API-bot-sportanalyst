@@ -2182,5 +2182,17 @@
   "odds_taken": 2.2,
   "taken_at": "2026-12-05T08:05:38Z",
   "commence_time": "2026-12-05T15:55:00Z"
+ },
+ {
+  "id": "660e53501179ad96e6e960f9b259529e|h2h|Detroit Pistons|None",
+  "event_id": "660e53501179ad96e6e960f9b259529e",
+  "sport_key": "basketball_nba",
+  "label": "Detroit Pistons – Boston Celtics",
+  "market": "h2h",
+  "selection": "Detroit Pistons",
+  "point": null,
+  "odds_taken": 2.94,
+  "taken_at": "2026-12-05T15:31:24Z",
+  "commence_time": "2026-12-06T00:40:00Z"
  }
 ]
