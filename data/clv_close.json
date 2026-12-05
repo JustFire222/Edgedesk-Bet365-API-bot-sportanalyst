@@ -822,5 +822,14 @@
   "snap_at": "2026-12-05T16:31:52Z",
   "clv": 7.0,
   "status": "closed"
+ },
+ "e3a813853d3bc601c54daeac901744ae|h2h|Gabriel Santos|None": {
+  "status": "no_close"
+ },
+ "0dcfd414fb7809d77d819533c745f917|h2h|Ion Cutelaba|None": {
+  "status": "no_close"
+ },
+ "4914872293b1b203fb676485c34930f1|h2h|Robert Bryczek|None": {
+  "status": "no_close"
  }
 }
