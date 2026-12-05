@@ -801,5 +801,10 @@
   "snap_at": "2026-12-05T13:34:27Z",
   "clv": 5.37,
   "status": "closed"
+ },
+ "5af4b390dfa63048a155aebc8c0ceecc|h2h|Mehemmedeli Osmanli|None": {
+  "close_prob": 0.43797,
+  "close_odds": 2.283,
+  "snap_at": "2026-12-05T15:49:57Z"
  }
 }
