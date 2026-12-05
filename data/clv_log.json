@@ -2086,5 +2086,101 @@
   "odds_taken": 3.35,
   "taken_at": "2026-12-04T15:49:37Z",
   "commence_time": "2026-12-06T11:30:00Z"
+ },
+ {
+  "id": "c7bd9abc529347daa96b4268f0fa8c77|h2h|Sacramento Kings|None",
+  "event_id": "c7bd9abc529347daa96b4268f0fa8c77",
+  "sport_key": "basketball_nba",
+  "label": "Denver Nuggets – Sacramento Kings",
+  "market": "h2h",
+  "selection": "Sacramento Kings",
+  "point": null,
+  "odds_taken": 7.2,
+  "taken_at": "2026-12-05T08:05:38Z",
+  "commence_time": "2026-12-07T02:10:00Z"
+ },
+ {
+  "id": "028e5ee425462599c489905e1781f155|h2h|Phoenix Suns|None",
+  "event_id": "028e5ee425462599c489905e1781f155",
+  "sport_key": "basketball_nba",
+  "label": "Houston Rockets – Phoenix Suns",
+  "market": "h2h",
+  "selection": "Phoenix Suns",
+  "point": null,
+  "odds_taken": 4.5,
+  "taken_at": "2026-12-05T08:05:38Z",
+  "commence_time": "2026-12-06T20:40:00Z"
+ },
+ {
+  "id": "2f5dbee524f4b57f556d1f8f755f9fb5|h2h|Los Angeles Clippers|None",
+  "event_id": "2f5dbee524f4b57f556d1f8f755f9fb5",
+  "sport_key": "basketball_nba",
+  "label": "Minnesota Timberwolves – Los Angeles Clippers",
+  "market": "h2h",
+  "selection": "Los Angeles Clippers",
+  "point": null,
+  "odds_taken": 3.3,
+  "taken_at": "2026-12-05T08:05:38Z",
+  "commence_time": "2026-12-07T00:10:00Z"
+ },
+ {
+  "id": "0db4646c964ecdff19957373fe707546|h2h|Dallas Cowboys|None",
+  "event_id": "0db4646c964ecdff19957373fe707546",
+  "sport_key": "americanfootball_nfl",
+  "label": "Seattle Seahawks – Dallas Cowboys",
+  "market": "h2h",
+  "selection": "Dallas Cowboys",
+  "point": null,
+  "odds_taken": 3.75,
+  "taken_at": "2026-12-05T08:05:38Z",
+  "commence_time": "2026-12-08T01:15:00Z"
+ },
+ {
+  "id": "e14f8c52d44db0f33abb0c108145fb09|h2h|Cagliari|None",
+  "event_id": "e14f8c52d44db0f33abb0c108145fb09",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Fiorentina – Cagliari",
+  "market": "h2h",
+  "selection": "Cagliari",
+  "point": null,
+  "odds_taken": 5.6,
+  "taken_at": "2026-12-05T08:05:38Z",
+  "commence_time": "2026-12-07T19:45:00Z"
+ },
+ {
+  "id": "158c893daf73ec4d5242e91852ab660f|h2h|Modestino Rodrigues|None",
+  "event_id": "158c893daf73ec4d5242e91852ab660f",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Matthieu Duclos – Modestino Rodrigues",
+  "market": "h2h",
+  "selection": "Modestino Rodrigues",
+  "point": null,
+  "odds_taken": 2.14,
+  "taken_at": "2026-12-05T08:05:38Z",
+  "commence_time": "2026-12-05T16:40:00Z"
+ },
+ {
+  "id": "882987ed4060bb57d0b0e2304d93d5fd|h2h|Washington Wizards|None",
+  "event_id": "882987ed4060bb57d0b0e2304d93d5fd",
+  "sport_key": "basketball_nba",
+  "label": "New York Knicks – Washington Wizards",
+  "market": "h2h",
+  "selection": "Washington Wizards",
+  "point": null,
+  "odds_taken": 5.25,
+  "taken_at": "2026-12-05T08:05:38Z",
+  "commence_time": "2026-12-06T23:10:00Z"
+ },
+ {
+  "id": "5af4b390dfa63048a155aebc8c0ceecc|h2h|Mehemmedeli Osmanli|None",
+  "event_id": "5af4b390dfa63048a155aebc8c0ceecc",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Mehemmedeli Osmanli – Pavel Andrusca",
+  "market": "h2h",
+  "selection": "Mehemmedeli Osmanli",
+  "point": null,
+  "odds_taken": 2.2,
+  "taken_at": "2026-12-05T08:05:38Z",
+  "commence_time": "2026-12-05T15:55:00Z"
  }
 ]
