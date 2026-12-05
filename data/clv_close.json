@@ -835,6 +835,8 @@
  "a9bfd20752c6309195c13f973b8871fe|h2h|Levan Chokheli|None": {
   "close_prob": 0.40695,
   "close_odds": 2.457,
-  "snap_at": "2026-12-05T18:55:29Z"
+  "snap_at": "2026-12-05T18:55:29Z",
+  "clv": 0.92,
+  "status": "closed"
  }
 }
