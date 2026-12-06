@@ -875,5 +875,10 @@
   "snap_at": "2026-12-06T13:48:26Z",
   "clv": -8.4,
   "status": "closed"
+ },
+ "7c5bfc26c8bcf7406d9ef8aa7dda19f1|h2h|Draw|None": {
+  "close_prob": 0.22591,
+  "close_odds": 4.427,
+  "snap_at": "2026-12-06T16:59:14Z"
  }
 }
