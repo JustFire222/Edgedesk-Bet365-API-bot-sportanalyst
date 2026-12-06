@@ -924,5 +924,10 @@
   "snap_at": "2026-12-06T17:38:20Z",
   "clv": 1.81,
   "status": "closed"
+ },
+ "028e5ee425462599c489905e1781f155|h2h|Phoenix Suns|None": {
+  "close_prob": 0.21815,
+  "close_odds": 4.584,
+  "snap_at": "2026-12-06T20:15:17Z"
  }
 }
