@@ -928,6 +928,18 @@
  "028e5ee425462599c489905e1781f155|h2h|Phoenix Suns|None": {
   "close_prob": 0.21815,
   "close_odds": 4.584,
-  "snap_at": "2026-12-06T20:15:17Z"
+  "snap_at": "2026-12-06T20:15:17Z",
+  "clv": -1.83,
+  "status": "closed"
+ },
+ "4116dbff75ab7957b69c2152f204b74d|h2h|New England Patriots|None": {
+  "close_prob": 0.23694,
+  "close_odds": 4.22,
+  "snap_at": "2026-12-06T21:00:21Z"
+ },
+ "c186c605febd6370b292469c9151cfb3|h2h|Carolina Panthers|None": {
+  "close_prob": 0.2795,
+  "close_odds": 3.578,
+  "snap_at": "2026-12-06T21:00:21Z"
  }
 }
