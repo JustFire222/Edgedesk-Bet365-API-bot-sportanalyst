@@ -848,5 +848,13 @@
  },
  "456bfad38cecf187ca1851aa801a2d9f|h2h|Yaroslav Amosov|None": {
   "status": "no_close"
+ },
+ "660e53501179ad96e6e960f9b259529e|h2h|Detroit Pistons|None": {
+  "close_prob": 0.36493,
+  "close_odds": 2.74,
+  "snap_at": "2026-12-06T00:18:39Z"
+ },
+ "e21c50b4bf66587fcd47063550868725|h2h|Shara Magomedov|None": {
+  "status": "no_close"
  }
 }
