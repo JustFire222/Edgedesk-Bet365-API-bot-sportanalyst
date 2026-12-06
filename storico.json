@@ -1879,5 +1879,93 @@
   "p": 34.7,
   "conf": 32,
   "time": "2026-12-06T00:40:00Z"
+ },
+ {
+  "id": "c9c3058395e023c35505d79c505f7c23",
+  "ts": "2026-12-06T08:04:06.510886+00:00",
+  "match": "AS Roma – Sporting Lisbon",
+  "league": "Champions League",
+  "pick": "Sporting Lisbon",
+  "odds": 6.2,
+  "p": 17.3,
+  "conf": 29,
+  "time": "2026-12-08T20:00:00Z"
+ },
+ {
+  "id": "afc6d69dfe736e86d3cab235f91c2c27",
+  "ts": "2026-12-06T08:04:06.510886+00:00",
+  "match": "Manchester United – RB Leipzig",
+  "league": "Champions League",
+  "pick": "RB Leipzig",
+  "odds": 3.43,
+  "p": 30.3,
+  "conf": 32,
+  "time": "2026-12-08T20:00:00Z"
+ },
+ {
+  "id": "26bf8e165d2d273ed0772a355f07ab16",
+  "ts": "2026-12-06T08:04:06.510886+00:00",
+  "match": "Pittsburgh Steelers – Houston Texans",
+  "league": "NFL",
+  "pick": "Houston Texans",
+  "odds": 1.83,
+  "p": 55.8,
+  "conf": 49,
+  "time": "2026-12-07T01:20:00Z"
+ },
+ {
+  "id": "b179b898dfd55412a2e75dfe42752adc",
+  "ts": "2026-12-06T08:04:06.510886+00:00",
+  "match": "Venezia – Sassuolo",
+  "league": "Serie A",
+  "pick": "Draw",
+  "odds": 3.7,
+  "p": 27.9,
+  "conf": 29,
+  "time": "2026-12-07T17:30:00Z"
+ },
+ {
+  "id": "2f13c5da1a2d2a94e4ceb59feca66992",
+  "ts": "2026-12-06T08:04:06.510886+00:00",
+  "match": "Barcelona – Manchester City",
+  "league": "Champions League",
+  "pick": "Manchester City",
+  "odds": 3.6,
+  "p": 28.6,
+  "conf": 29,
+  "time": "2026-12-08T20:00:00Z"
+ },
+ {
+  "id": "85c1782488b30523109ebc391efbd6b0",
+  "ts": "2026-12-06T08:04:06.510886+00:00",
+  "match": "Viking FK – Feyenoord",
+  "league": "Champions League",
+  "pick": "Draw",
+  "odds": 4.2,
+  "p": 24.5,
+  "conf": 26,
+  "time": "2026-12-08T17:45:00Z"
+ },
+ {
+  "id": "1ccb61b811b7aae4270df22a67e6459f",
+  "ts": "2026-12-06T08:04:06.510886+00:00",
+  "match": "New Orleans Saints – Green Bay Packers",
+  "league": "NFL",
+  "pick": "New Orleans Saints",
+  "odds": 3.55,
+  "p": 28.9,
+  "conf": 28,
+  "time": "2026-12-06T18:00:00Z"
+ },
+ {
+  "id": "9aeb221243f84003c1857479e76c7c09",
+  "ts": "2026-12-06T08:04:06.510886+00:00",
+  "match": "AEK Athens – Galatasaray",
+  "league": "Champions League",
+  "pick": "Draw",
+  "odds": 3.9,
+  "p": 26.3,
+  "conf": 26,
+  "time": "2026-12-08T20:00:00Z"
  }
 ]

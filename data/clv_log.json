@@ -2194,5 +2194,101 @@
   "odds_taken": 2.94,
   "taken_at": "2026-12-05T15:31:24Z",
   "commence_time": "2026-12-06T00:40:00Z"
+ },
+ {
+  "id": "c9c3058395e023c35505d79c505f7c23|h2h|Sporting Lisbon|None",
+  "event_id": "c9c3058395e023c35505d79c505f7c23",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "AS Roma – Sporting Lisbon",
+  "market": "h2h",
+  "selection": "Sporting Lisbon",
+  "point": null,
+  "odds_taken": 6.2,
+  "taken_at": "2026-12-06T08:04:07Z",
+  "commence_time": "2026-12-08T20:00:00Z"
+ },
+ {
+  "id": "afc6d69dfe736e86d3cab235f91c2c27|h2h|RB Leipzig|None",
+  "event_id": "afc6d69dfe736e86d3cab235f91c2c27",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "Manchester United – RB Leipzig",
+  "market": "h2h",
+  "selection": "RB Leipzig",
+  "point": null,
+  "odds_taken": 3.43,
+  "taken_at": "2026-12-06T08:04:07Z",
+  "commence_time": "2026-12-08T20:00:00Z"
+ },
+ {
+  "id": "26bf8e165d2d273ed0772a355f07ab16|h2h|Houston Texans|None",
+  "event_id": "26bf8e165d2d273ed0772a355f07ab16",
+  "sport_key": "americanfootball_nfl",
+  "label": "Pittsburgh Steelers – Houston Texans",
+  "market": "h2h",
+  "selection": "Houston Texans",
+  "point": null,
+  "odds_taken": 1.83,
+  "taken_at": "2026-12-06T08:04:07Z",
+  "commence_time": "2026-12-07T01:20:00Z"
+ },
+ {
+  "id": "b179b898dfd55412a2e75dfe42752adc|h2h|Draw|None",
+  "event_id": "b179b898dfd55412a2e75dfe42752adc",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Venezia – Sassuolo",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 3.7,
+  "taken_at": "2026-12-06T08:04:07Z",
+  "commence_time": "2026-12-07T17:30:00Z"
+ },
+ {
+  "id": "2f13c5da1a2d2a94e4ceb59feca66992|h2h|Manchester City|None",
+  "event_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "Barcelona – Manchester City",
+  "market": "h2h",
+  "selection": "Manchester City",
+  "point": null,
+  "odds_taken": 3.6,
+  "taken_at": "2026-12-06T08:04:07Z",
+  "commence_time": "2026-12-08T20:00:00Z"
+ },
+ {
+  "id": "85c1782488b30523109ebc391efbd6b0|h2h|Draw|None",
+  "event_id": "85c1782488b30523109ebc391efbd6b0",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "Viking FK – Feyenoord",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 4.2,
+  "taken_at": "2026-12-06T08:04:07Z",
+  "commence_time": "2026-12-08T17:45:00Z"
+ },
+ {
+  "id": "1ccb61b811b7aae4270df22a67e6459f|h2h|New Orleans Saints|None",
+  "event_id": "1ccb61b811b7aae4270df22a67e6459f",
+  "sport_key": "americanfootball_nfl",
+  "label": "New Orleans Saints – Green Bay Packers",
+  "market": "h2h",
+  "selection": "New Orleans Saints",
+  "point": null,
+  "odds_taken": 3.55,
+  "taken_at": "2026-12-06T08:04:07Z",
+  "commence_time": "2026-12-06T18:00:00Z"
+ },
+ {
+  "id": "9aeb221243f84003c1857479e76c7c09|h2h|Draw|None",
+  "event_id": "9aeb221243f84003c1857479e76c7c09",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "AEK Athens – Galatasaray",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 3.9,
+  "taken_at": "2026-12-06T08:04:07Z",
+  "commence_time": "2026-12-08T20:00:00Z"
  }
 ]
