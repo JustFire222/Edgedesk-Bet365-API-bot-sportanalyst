@@ -868,5 +868,10 @@
   "snap_at": "2026-12-06T11:08:25Z",
   "clv": 5.03,
   "status": "closed"
+ },
+ "7b643abf36a551631acaae1f1a8e01f6|h2h|Atalanta BC|None": {
+  "close_prob": 0.25097,
+  "close_odds": 3.985,
+  "snap_at": "2026-12-06T13:48:26Z"
  }
 }
