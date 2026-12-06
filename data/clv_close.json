@@ -879,6 +879,38 @@
  "7c5bfc26c8bcf7406d9ef8aa7dda19f1|h2h|Draw|None": {
   "close_prob": 0.22591,
   "close_odds": 4.427,
-  "snap_at": "2026-12-06T16:59:14Z"
+  "snap_at": "2026-12-06T16:59:14Z",
+  "clv": 12.96,
+  "status": "closed"
+ },
+ "b447fab53534af892f98a74eae26c1c6|h2h|Cleveland Browns|None": {
+  "close_prob": 0.26044,
+  "close_odds": 3.84,
+  "snap_at": "2026-12-06T17:38:20Z"
+ },
+ "f8a92363386bd337975650879086cca6|h2h|Los Angeles Chargers|None": {
+  "close_prob": 0.29211,
+  "close_odds": 3.423,
+  "snap_at": "2026-12-06T17:38:20Z"
+ },
+ "c94419ba8fb818fc36a5b21b526aab75|h2h|Atlanta Falcons|None": {
+  "close_prob": 0.28392,
+  "close_odds": 3.522,
+  "snap_at": "2026-12-06T17:38:20Z"
+ },
+ "1ccb61b811b7aae4270df22a67e6459f|h2h|New Orleans Saints|None": {
+  "close_prob": 0.28392,
+  "close_odds": 3.522,
+  "snap_at": "2026-12-06T17:38:20Z"
+ },
+ "ae3429e95ee704c7fd001cade20072d0|h2h|Tennessee Titans|None": {
+  "close_prob": 0.34339,
+  "close_odds": 2.912,
+  "snap_at": "2026-12-06T17:38:20Z"
+ },
+ "0236f9aa68d65ea03bd1ca025b749c20|h2h|Jacksonville Jaguars|None": {
+  "close_prob": 0.39461,
+  "close_odds": 2.534,
+  "snap_at": "2026-12-06T17:38:20Z"
  }
 }
