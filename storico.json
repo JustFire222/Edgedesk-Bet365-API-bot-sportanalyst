@@ -2088,5 +2088,60 @@
   "p": 27.7,
   "conf": 27,
   "time": "2026-12-09T02:40:00Z"
+ },
+ {
+  "id": "be2b45def43d95fa2344420b4290e22c",
+  "ts": "2026-12-07T15:51:33.186734+00:00",
+  "match": "Napoli – Club Brugge",
+  "league": "Champions League",
+  "pick": "Club Brugge",
+  "odds": 4.26,
+  "p": 24.4,
+  "conf": 28,
+  "time": "2026-12-08T20:00:00Z"
+ },
+ {
+  "id": "c37eddcccf96c6e365db48d92361243e",
+  "ts": "2026-12-07T15:51:33.186734+00:00",
+  "match": "Aston Villa – Paris Saint Germain",
+  "league": "Champions League",
+  "pick": "Aston Villa",
+  "odds": 3.96,
+  "p": 26.2,
+  "conf": 28,
+  "time": "2026-12-08T20:00:00Z"
+ },
+ {
+  "id": "8742d72bd33f03a724809542a766f7d4",
+  "ts": "2026-12-07T15:51:33.186734+00:00",
+  "match": "Real Betis – Como",
+  "league": "Champions League",
+  "pick": "Draw",
+  "odds": 4.1,
+  "p": 25.1,
+  "conf": 26,
+  "time": "2026-12-09T17:45:00Z"
+ },
+ {
+  "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+  "ts": "2026-12-07T15:51:33.186734+00:00",
+  "match": "RC Lens – Bodø/Glimt",
+  "league": "Champions League",
+  "pick": "Bodø/Glimt",
+  "odds": 2.95,
+  "p": 34.6,
+  "conf": 32,
+  "time": "2026-12-09T20:00:00Z"
+ },
+ {
+  "id": "02ef18ded1d7ed2c53c83802f1b260a4",
+  "ts": "2026-12-07T15:51:33.186734+00:00",
+  "match": "ŠK Slovan Bratislava – Shakhtar Donetsk",
+  "league": "Champions League",
+  "pick": "ŠK Slovan Bratislava",
+  "odds": 5.5,
+  "p": 18.5,
+  "conf": 19,
+  "time": "2026-12-09T17:45:00Z"
  }
 ]

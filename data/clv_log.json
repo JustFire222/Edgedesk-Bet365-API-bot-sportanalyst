@@ -2434,5 +2434,77 @@
   "odds_taken": 3.7,
   "taken_at": "2026-12-07T08:28:04Z",
   "commence_time": "2026-12-09T02:40:00Z"
+ },
+ {
+  "id": "d4ac366d8f949adc772695474ea5487e|h2h|Porto|None",
+  "event_id": "d4ac366d8f949adc772695474ea5487e",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "Liverpool – Porto",
+  "market": "h2h",
+  "selection": "Porto",
+  "point": null,
+  "odds_taken": 6.8,
+  "taken_at": "2026-12-07T15:51:34Z",
+  "commence_time": "2026-12-09T20:00:00Z"
+ },
+ {
+  "id": "be2b45def43d95fa2344420b4290e22c|h2h|Club Brugge|None",
+  "event_id": "be2b45def43d95fa2344420b4290e22c",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "Napoli – Club Brugge",
+  "market": "h2h",
+  "selection": "Club Brugge",
+  "point": null,
+  "odds_taken": 4.26,
+  "taken_at": "2026-12-07T15:51:34Z",
+  "commence_time": "2026-12-08T20:00:00Z"
+ },
+ {
+  "id": "c37eddcccf96c6e365db48d92361243e|h2h|Aston Villa|None",
+  "event_id": "c37eddcccf96c6e365db48d92361243e",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "Aston Villa – Paris Saint Germain",
+  "market": "h2h",
+  "selection": "Aston Villa",
+  "point": null,
+  "odds_taken": 3.96,
+  "taken_at": "2026-12-07T15:51:34Z",
+  "commence_time": "2026-12-08T20:00:00Z"
+ },
+ {
+  "id": "8742d72bd33f03a724809542a766f7d4|h2h|Draw|None",
+  "event_id": "8742d72bd33f03a724809542a766f7d4",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "Real Betis – Como",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 4.1,
+  "taken_at": "2026-12-07T15:51:34Z",
+  "commence_time": "2026-12-09T17:45:00Z"
+ },
+ {
+  "id": "a0b196dc9126e2ff5b24e07f0b7cbad1|h2h|Bodø/Glimt|None",
+  "event_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "RC Lens – Bodø/Glimt",
+  "market": "h2h",
+  "selection": "Bodø/Glimt",
+  "point": null,
+  "odds_taken": 2.95,
+  "taken_at": "2026-12-07T15:51:34Z",
+  "commence_time": "2026-12-09T20:00:00Z"
+ },
+ {
+  "id": "02ef18ded1d7ed2c53c83802f1b260a4|h2h|ŠK Slovan Bratislava|None",
+  "event_id": "02ef18ded1d7ed2c53c83802f1b260a4",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "ŠK Slovan Bratislava – Shakhtar Donetsk",
+  "market": "h2h",
+  "selection": "ŠK Slovan Bratislava",
+  "point": null,
+  "odds_taken": 5.5,
+  "taken_at": "2026-12-07T15:51:34Z",
+  "commence_time": "2026-12-09T17:45:00Z"
  }
 ]
