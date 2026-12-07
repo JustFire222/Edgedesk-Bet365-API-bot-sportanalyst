@@ -963,6 +963,11 @@
  "26bf8e165d2d273ed0772a355f07ab16|h2h|Houston Texans|None": {
   "close_prob": 0.53061,
   "close_odds": 1.885,
-  "snap_at": "2026-12-07T01:15:34Z"
+  "snap_at": "2026-12-07T01:15:34Z",
+  "clv": -2.9,
+  "status": "closed"
+ },
+ "882987ed4060bb57d0b0e2304d93d5fd|h2h|Washington Wizards|None": {
+  "status": "no_close"
  }
 }
