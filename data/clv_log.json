@@ -2338,5 +2338,101 @@
   "odds_taken": 2.72,
   "taken_at": "2026-12-06T15:32:24Z",
   "commence_time": "2026-12-08T17:45:00Z"
+ },
+ {
+  "id": "30e99708798a975dc6d3c7ae8f72062f|h2h|PSV Eindhoven|None",
+  "event_id": "30e99708798a975dc6d3c7ae8f72062f",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "PSV Eindhoven – Atlético Madrid",
+  "market": "h2h",
+  "selection": "PSV Eindhoven",
+  "point": null,
+  "odds_taken": 3.6,
+  "taken_at": "2026-12-07T08:28:04Z",
+  "commence_time": "2026-12-09T20:00:00Z"
+ },
+ {
+  "id": "a7a7abf6dcc5b365e26e34e4205f08db|h2h|New Orleans Pelicans|None",
+  "event_id": "a7a7abf6dcc5b365e26e34e4205f08db",
+  "sport_key": "basketball_nba",
+  "label": "New Orleans Pelicans – Golden State Warriors",
+  "market": "h2h",
+  "selection": "New Orleans Pelicans",
+  "point": null,
+  "odds_taken": 2.37,
+  "taken_at": "2026-12-07T08:28:04Z",
+  "commence_time": "2026-12-08T01:10:00Z"
+ },
+ {
+  "id": "90941f0ac4b961cf3e119d5dce65ccfa|h2h|Real Madrid|None",
+  "event_id": "90941f0ac4b961cf3e119d5dce65ccfa",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "Arsenal – Real Madrid",
+  "market": "h2h",
+  "selection": "Real Madrid",
+  "point": null,
+  "odds_taken": 3.1,
+  "taken_at": "2026-12-07T08:28:04Z",
+  "commence_time": "2026-12-09T20:00:00Z"
+ },
+ {
+  "id": "d4ac366d8f949adc772695474ea5487e|h2h|Draw|None",
+  "event_id": "d4ac366d8f949adc772695474ea5487e",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "Liverpool – Porto",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 5.25,
+  "taken_at": "2026-12-07T08:28:04Z",
+  "commence_time": "2026-12-09T20:00:00Z"
+ },
+ {
+  "id": "59ebce97464775b69a51777d9647b2e8|h2h|Charlotte Hornets|None",
+  "event_id": "59ebce97464775b69a51777d9647b2e8",
+  "sport_key": "basketball_nba",
+  "label": "Toronto Raptors – Charlotte Hornets",
+  "market": "h2h",
+  "selection": "Charlotte Hornets",
+  "point": null,
+  "odds_taken": 3.1,
+  "taken_at": "2026-12-07T08:28:04Z",
+  "commence_time": "2026-12-08T00:40:00Z"
+ },
+ {
+  "id": "1acb765b628f5ee04071df556d5fe842|h2h|Draw|None",
+  "event_id": "1acb765b628f5ee04071df556d5fe842",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "LASK – Fenerbahce",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 4.0,
+  "taken_at": "2026-12-07T08:28:04Z",
+  "commence_time": "2026-12-09T20:00:00Z"
+ },
+ {
+  "id": "2de9daab886f1298c62e23c7439b5a81|h2h|Draw|None",
+  "event_id": "2de9daab886f1298c62e23c7439b5a81",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "VfB Stuttgart – Lille",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 4.5,
+  "taken_at": "2026-12-07T08:28:04Z",
+  "commence_time": "2026-12-09T20:00:00Z"
+ },
+ {
+  "id": "c3b57d1696c9a70238a581ec77f73205|h2h|Memphis Grizzlies|None",
+  "event_id": "c3b57d1696c9a70238a581ec77f73205",
+  "sport_key": "basketball_nba",
+  "label": "Memphis Grizzlies – San Antonio Spurs",
+  "market": "h2h",
+  "selection": "Memphis Grizzlies",
+  "point": null,
+  "odds_taken": 3.7,
+  "taken_at": "2026-12-07T08:28:04Z",
+  "commence_time": "2026-12-09T02:40:00Z"
  }
 ]
