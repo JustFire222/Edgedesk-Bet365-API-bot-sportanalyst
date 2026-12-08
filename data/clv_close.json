@@ -1005,5 +1005,26 @@
   "snap_at": "2026-12-08T17:37:32Z",
   "clv": 19.45,
   "status": "closed"
+ },
+ "c9c3058395e023c35505d79c505f7c23|h2h|Sporting Lisbon|None": {
+  "status": "no_close"
+ },
+ "afc6d69dfe736e86d3cab235f91c2c27|h2h|RB Leipzig|None": {
+  "status": "no_close"
+ },
+ "2f13c5da1a2d2a94e4ceb59feca66992|h2h|Manchester City|None": {
+  "status": "no_close"
+ },
+ "9aeb221243f84003c1857479e76c7c09|h2h|Draw|None": {
+  "status": "no_close"
+ },
+ "be2b45def43d95fa2344420b4290e22c|h2h|Club Brugge|None": {
+  "status": "no_close"
+ },
+ "c37eddcccf96c6e365db48d92361243e|h2h|Aston Villa|None": {
+  "status": "no_close"
+ },
+ "9aeb221243f84003c1857479e76c7c09|h2h|AEK Athens|None": {
+  "status": "no_close"
  }
 }
