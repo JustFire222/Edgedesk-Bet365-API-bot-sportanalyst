@@ -985,5 +985,11 @@
   "snap_at": "2026-12-08T00:29:14Z",
   "clv": 5.23,
   "status": "closed"
+ },
+ "0db4646c964ecdff19957373fe707546|h2h|Dallas Cowboys|None": {
+  "status": "no_close"
+ },
+ "a7a7abf6dcc5b365e26e34e4205f08db|h2h|New Orleans Pelicans|None": {
+  "status": "no_close"
  }
 }
