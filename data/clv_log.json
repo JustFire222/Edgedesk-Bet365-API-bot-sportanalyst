@@ -2554,5 +2554,17 @@
   "odds_taken": 4.1,
   "taken_at": "2026-12-08T08:17:26Z",
   "commence_time": "2026-12-09T20:00:00Z"
+ },
+ {
+  "id": "2de9daab886f1298c62e23c7439b5a81|h2h|Lille|None",
+  "event_id": "2de9daab886f1298c62e23c7439b5a81",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "VfB Stuttgart – Lille",
+  "market": "h2h",
+  "selection": "Lille",
+  "point": null,
+  "odds_taken": 3.98,
+  "taken_at": "2026-12-08T15:49:11Z",
+  "commence_time": "2026-12-09T20:00:00Z"
  }
 ]
