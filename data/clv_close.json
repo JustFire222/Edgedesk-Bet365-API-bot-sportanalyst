@@ -995,11 +995,15 @@
  "85c1782488b30523109ebc391efbd6b0|h2h|Draw|None": {
   "close_prob": 0.24935,
   "close_odds": 4.01,
-  "snap_at": "2026-12-08T17:37:32Z"
+  "snap_at": "2026-12-08T17:37:32Z",
+  "clv": 4.73,
+  "status": "closed"
  },
  "85c1782488b30523109ebc391efbd6b0|h2h|Viking FK|None": {
   "close_prob": 0.43917,
   "close_odds": 2.277,
-  "snap_at": "2026-12-08T17:37:32Z"
+  "snap_at": "2026-12-08T17:37:32Z",
+  "clv": 19.45,
+  "status": "closed"
  }
 }
