@@ -978,5 +978,10 @@
  },
  "e14f8c52d44db0f33abb0c108145fb09|h2h|Cagliari|None": {
   "status": "no_close"
+ },
+ "59ebce97464775b69a51777d9647b2e8|h2h|Charlotte Hornets|None": {
+  "close_prob": 0.33945,
+  "close_odds": 2.946,
+  "snap_at": "2026-12-08T00:29:14Z"
  }
 }
