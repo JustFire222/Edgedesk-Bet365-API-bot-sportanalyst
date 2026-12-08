@@ -2506,5 +2506,53 @@
   "odds_taken": 5.5,
   "taken_at": "2026-12-07T15:51:34Z",
   "commence_time": "2026-12-09T17:45:00Z"
+ },
+ {
+  "id": "9aeb221243f84003c1857479e76c7c09|h2h|AEK Athens|None",
+  "event_id": "9aeb221243f84003c1857479e76c7c09",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "AEK Athens – Galatasaray",
+  "market": "h2h",
+  "selection": "AEK Athens",
+  "point": null,
+  "odds_taken": 2.7,
+  "taken_at": "2026-12-08T08:17:26Z",
+  "commence_time": "2026-12-08T20:00:00Z"
+ },
+ {
+  "id": "8742d72bd33f03a724809542a766f7d4|h2h|Real Betis|None",
+  "event_id": "8742d72bd33f03a724809542a766f7d4",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "Real Betis – Como",
+  "market": "h2h",
+  "selection": "Real Betis",
+  "point": null,
+  "odds_taken": 2.75,
+  "taken_at": "2026-12-08T08:17:26Z",
+  "commence_time": "2026-12-09T17:45:00Z"
+ },
+ {
+  "id": "d227a4aed470de9d15141e0e5fd3191e|h2h|Atlanta Hawks|None",
+  "event_id": "d227a4aed470de9d15141e0e5fd3191e",
+  "sport_key": "basketball_nba",
+  "label": "Atlanta Hawks – Boston Celtics",
+  "market": "h2h",
+  "selection": "Atlanta Hawks",
+  "point": null,
+  "odds_taken": 2.82,
+  "taken_at": "2026-12-08T08:17:26Z",
+  "commence_time": "2026-12-09T00:10:00Z"
+ },
+ {
+  "id": "035ff956c73ea2a9700fef5aaa880268|h2h|Draw|None",
+  "event_id": "035ff956c73ea2a9700fef5aaa880268",
+  "sport_key": "soccer_uefa_champs_league",
+  "label": "Borussia Dortmund – Inter Milan",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 4.1,
+  "taken_at": "2026-12-08T08:17:26Z",
+  "commence_time": "2026-12-09T20:00:00Z"
  }
 ]

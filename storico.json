@@ -2143,5 +2143,27 @@
   "p": 18.5,
   "conf": 19,
   "time": "2026-12-09T17:45:00Z"
+ },
+ {
+  "id": "d227a4aed470de9d15141e0e5fd3191e",
+  "ts": "2026-12-08T08:17:24.651486+00:00",
+  "match": "Atlanta Hawks – Boston Celtics",
+  "league": "NBA",
+  "pick": "Atlanta Hawks",
+  "odds": 2.82,
+  "p": 36.2,
+  "conf": 33,
+  "time": "2026-12-09T00:10:00Z"
+ },
+ {
+  "id": "035ff956c73ea2a9700fef5aaa880268",
+  "ts": "2026-12-08T08:17:24.651486+00:00",
+  "match": "Borussia Dortmund – Inter Milan",
+  "league": "Champions League",
+  "pick": "Draw",
+  "odds": 4.1,
+  "p": 25.0,
+  "conf": 25,
+  "time": "2026-12-09T20:00:00Z"
  }
 ]
