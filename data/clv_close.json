@@ -982,6 +982,8 @@
  "59ebce97464775b69a51777d9647b2e8|h2h|Charlotte Hornets|None": {
   "close_prob": 0.33945,
   "close_odds": 2.946,
-  "snap_at": "2026-12-08T00:29:14Z"
+  "snap_at": "2026-12-08T00:29:14Z",
+  "clv": 5.23,
+  "status": "closed"
  }
 }
