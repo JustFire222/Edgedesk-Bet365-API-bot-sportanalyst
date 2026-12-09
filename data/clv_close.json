@@ -1032,5 +1032,20 @@
  },
  "c3b57d1696c9a70238a581ec77f73205|h2h|Memphis Grizzlies|None": {
   "status": "no_close"
+ },
+ "8742d72bd33f03a724809542a766f7d4|h2h|Draw|None": {
+  "close_prob": 0.26573,
+  "close_odds": 3.763,
+  "snap_at": "2026-12-09T17:17:41Z"
+ },
+ "02ef18ded1d7ed2c53c83802f1b260a4|h2h|ŠK Slovan Bratislava|None": {
+  "close_prob": 0.15387,
+  "close_odds": 6.499,
+  "snap_at": "2026-12-09T17:17:41Z"
+ },
+ "8742d72bd33f03a724809542a766f7d4|h2h|Real Betis|None": {
+  "close_prob": 0.34985,
+  "close_odds": 2.858,
+  "snap_at": "2026-12-09T17:17:41Z"
  }
 }
