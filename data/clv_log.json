@@ -2566,5 +2566,29 @@
   "odds_taken": 3.98,
   "taken_at": "2026-12-08T15:49:11Z",
   "commence_time": "2026-12-09T20:00:00Z"
+ },
+ {
+  "id": "1b63a3566be0565c98f62582f98a34e3|h2h|Udinese|None",
+  "event_id": "1b63a3566be0565c98f62582f98a34e3",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Udinese – Frosinone",
+  "market": "h2h",
+  "selection": "Udinese",
+  "point": null,
+  "odds_taken": 3.4,
+  "taken_at": "2026-12-09T08:54:46Z",
+  "commence_time": "2026-12-11T19:45:00Z"
+ },
+ {
+  "id": "34ff61dda661c447d568b9cfa765c26d|h2h|Los Angeles Clippers|None",
+  "event_id": "34ff61dda661c447d568b9cfa765c26d",
+  "sport_key": "basketball_nba",
+  "label": "Los Angeles Clippers – Houston Rockets",
+  "market": "h2h",
+  "selection": "Los Angeles Clippers",
+  "point": null,
+  "odds_taken": 4.4,
+  "taken_at": "2026-12-09T08:54:46Z",
+  "commence_time": "2026-12-11T03:40:00Z"
  }
 ]

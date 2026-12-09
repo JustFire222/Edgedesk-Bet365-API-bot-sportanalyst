@@ -2165,5 +2165,27 @@
   "p": 25.0,
   "conf": 25,
   "time": "2026-12-09T20:00:00Z"
+ },
+ {
+  "id": "1b63a3566be0565c98f62582f98a34e3",
+  "ts": "2026-12-09T08:54:45.703481+00:00",
+  "match": "Udinese – Frosinone",
+  "league": "Serie A",
+  "pick": "Udinese",
+  "odds": 3.4,
+  "p": 30.6,
+  "conf": 33,
+  "time": "2026-12-11T19:45:00Z"
+ },
+ {
+  "id": "34ff61dda661c447d568b9cfa765c26d",
+  "ts": "2026-12-09T08:54:45.703481+00:00",
+  "match": "Los Angeles Clippers – Houston Rockets",
+  "league": "NBA",
+  "pick": "Los Angeles Clippers",
+  "odds": 4.4,
+  "p": 23.8,
+  "conf": 28,
+  "time": "2026-12-11T03:40:00Z"
  }
 ]
