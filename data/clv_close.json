@@ -1057,46 +1057,64 @@
  "30e99708798a975dc6d3c7ae8f72062f|h2h|PSV Eindhoven|None": {
   "close_prob": 0.2443,
   "close_odds": 4.093,
-  "snap_at": "2026-12-09T19:43:26Z"
+  "snap_at": "2026-12-09T19:43:26Z",
+  "clv": -12.05,
+  "status": "closed"
  },
  "90941f0ac4b961cf3e119d5dce65ccfa|h2h|Real Madrid|None": {
   "close_prob": 0.31707,
   "close_odds": 3.154,
-  "snap_at": "2026-12-09T19:43:26Z"
+  "snap_at": "2026-12-09T19:43:26Z",
+  "clv": -1.71,
+  "status": "closed"
  },
  "d4ac366d8f949adc772695474ea5487e|h2h|Draw|None": {
   "close_prob": 0.23774,
   "close_odds": 4.206,
-  "snap_at": "2026-12-09T19:43:26Z"
+  "snap_at": "2026-12-09T19:43:26Z",
+  "clv": 24.81,
+  "status": "closed"
  },
  "1acb765b628f5ee04071df556d5fe842|h2h|Draw|None": {
   "close_prob": 0.25051,
   "close_odds": 3.992,
-  "snap_at": "2026-12-09T19:43:26Z"
+  "snap_at": "2026-12-09T19:43:26Z",
+  "clv": 0.2,
+  "status": "closed"
  },
  "2de9daab886f1298c62e23c7439b5a81|h2h|Draw|None": {
   "close_prob": 0.24987,
   "close_odds": 4.002,
-  "snap_at": "2026-12-09T19:43:26Z"
+  "snap_at": "2026-12-09T19:43:26Z",
+  "clv": 12.44,
+  "status": "closed"
  },
  "d4ac366d8f949adc772695474ea5487e|h2h|Porto|None": {
   "close_prob": 0.19169,
   "close_odds": 5.217,
-  "snap_at": "2026-12-09T19:43:26Z"
+  "snap_at": "2026-12-09T19:43:26Z",
+  "clv": 30.35,
+  "status": "closed"
  },
  "a0b196dc9126e2ff5b24e07f0b7cbad1|h2h|Bodø/Glimt|None": {
   "close_prob": 0.35138,
   "close_odds": 2.846,
-  "snap_at": "2026-12-09T19:43:26Z"
+  "snap_at": "2026-12-09T19:43:26Z",
+  "clv": 3.66,
+  "status": "closed"
  },
  "035ff956c73ea2a9700fef5aaa880268|h2h|Draw|None": {
   "close_prob": 0.25087,
   "close_odds": 3.986,
-  "snap_at": "2026-12-09T19:43:26Z"
+  "snap_at": "2026-12-09T19:43:26Z",
+  "clv": 2.86,
+  "status": "closed"
  },
  "2de9daab886f1298c62e23c7439b5a81|h2h|Lille|None": {
   "close_prob": 0.26772,
   "close_odds": 3.735,
-  "snap_at": "2026-12-09T19:43:26Z"
+  "snap_at": "2026-12-09T19:43:26Z",
+  "clv": 6.55,
+  "status": "closed"
  }
 }
