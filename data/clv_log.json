@@ -2590,5 +2590,17 @@
   "odds_taken": 4.4,
   "taken_at": "2026-12-09T08:54:46Z",
   "commence_time": "2026-12-11T03:40:00Z"
+ },
+ {
+  "id": "e7d99229906cb5415e41b96f3e1319bc|h2h|Draw|None",
+  "event_id": "e7d99229906cb5415e41b96f3e1319bc",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Cagliari – Venezia",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 3.5,
+  "taken_at": "2026-12-09T16:27:04Z",
+  "commence_time": "2026-12-12T14:00:00Z"
  }
 ]
