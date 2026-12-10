@@ -2275,5 +2275,49 @@
   "p": 35.9,
   "conf": 33,
   "time": "2026-12-11T00:10:00Z"
+ },
+ {
+  "id": "88c22bc043ecfdd25c812ef826078964",
+  "ts": "2026-12-10T16:26:03.062242+00:00",
+  "match": "Phoenix Suns – Oklahoma City Thunder",
+  "league": "NBA",
+  "pick": "Phoenix Suns",
+  "odds": 2.5,
+  "p": 40.8,
+  "conf": 37,
+  "time": "2026-12-11T02:10:00Z"
+ },
+ {
+  "id": "ab300cf206757206cdec046fb0c4c002",
+  "ts": "2026-12-10T16:26:03.062242+00:00",
+  "match": "Sacramento Kings – Minnesota Timberwolves",
+  "league": "NBA",
+  "pick": "Sacramento Kings",
+  "odds": 4.5,
+  "p": 22.9,
+  "conf": 24,
+  "time": "2026-12-11T03:10:00Z"
+ },
+ {
+  "id": "478c873076947541deaa246014de6935",
+  "ts": "2026-12-10T16:26:03.062242+00:00",
+  "match": "Los Angeles Lakers – Utah Jazz",
+  "league": "NBA",
+  "pick": "Utah Jazz",
+  "odds": 3.2,
+  "p": 32.0,
+  "conf": 30,
+  "time": "2026-12-11T03:10:00Z"
+ },
+ {
+  "id": "e13b3fcbc90c658c72551d15ac24dbff",
+  "ts": "2026-12-10T16:26:03.062242+00:00",
+  "match": "Lazio – AS Roma",
+  "league": "Serie A",
+  "pick": "Lazio",
+  "odds": 3.85,
+  "p": 26.6,
+  "conf": 26,
+  "time": "2026-12-13T11:30:00Z"
  }
 ]

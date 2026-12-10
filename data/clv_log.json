@@ -2698,5 +2698,53 @@
   "odds_taken": 2.84,
   "taken_at": "2026-12-10T08:59:54Z",
   "commence_time": "2026-12-11T00:10:00Z"
+ },
+ {
+  "id": "88c22bc043ecfdd25c812ef826078964|h2h|Phoenix Suns|None",
+  "event_id": "88c22bc043ecfdd25c812ef826078964",
+  "sport_key": "basketball_nba",
+  "label": "Phoenix Suns – Oklahoma City Thunder",
+  "market": "h2h",
+  "selection": "Phoenix Suns",
+  "point": null,
+  "odds_taken": 2.5,
+  "taken_at": "2026-12-10T16:26:04Z",
+  "commence_time": "2026-12-11T02:10:00Z"
+ },
+ {
+  "id": "ab300cf206757206cdec046fb0c4c002|h2h|Sacramento Kings|None",
+  "event_id": "ab300cf206757206cdec046fb0c4c002",
+  "sport_key": "basketball_nba",
+  "label": "Sacramento Kings – Minnesota Timberwolves",
+  "market": "h2h",
+  "selection": "Sacramento Kings",
+  "point": null,
+  "odds_taken": 4.5,
+  "taken_at": "2026-12-10T16:26:04Z",
+  "commence_time": "2026-12-11T03:10:00Z"
+ },
+ {
+  "id": "478c873076947541deaa246014de6935|h2h|Utah Jazz|None",
+  "event_id": "478c873076947541deaa246014de6935",
+  "sport_key": "basketball_nba",
+  "label": "Los Angeles Lakers – Utah Jazz",
+  "market": "h2h",
+  "selection": "Utah Jazz",
+  "point": null,
+  "odds_taken": 3.2,
+  "taken_at": "2026-12-10T16:26:04Z",
+  "commence_time": "2026-12-11T03:10:00Z"
+ },
+ {
+  "id": "e13b3fcbc90c658c72551d15ac24dbff|h2h|Lazio|None",
+  "event_id": "e13b3fcbc90c658c72551d15ac24dbff",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Lazio – AS Roma",
+  "market": "h2h",
+  "selection": "Lazio",
+  "point": null,
+  "odds_taken": 3.85,
+  "taken_at": "2026-12-10T16:26:04Z",
+  "commence_time": "2026-12-13T11:30:00Z"
  }
 ]
