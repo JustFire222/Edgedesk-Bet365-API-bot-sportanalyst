@@ -2198,5 +2198,82 @@
   "p": 29.4,
   "conf": 29,
   "time": "2026-12-12T14:00:00Z"
+ },
+ {
+  "id": "2b8890e5bd604e0c0a81a306d2e26db5",
+  "ts": "2026-12-10T08:59:53.675646+00:00",
+  "match": "Como – Bologna",
+  "league": "Serie A",
+  "pick": "Bologna",
+  "odds": 6.5,
+  "p": 16.3,
+  "conf": 24,
+  "time": "2026-12-12T19:45:00Z"
+ },
+ {
+  "id": "06e286cfdb55fd3f115ba89b2a412e66",
+  "ts": "2026-12-10T08:59:53.675646+00:00",
+  "match": "Chris Gutierrez – Cody Haddon",
+  "league": "UFC",
+  "pick": "Chris Gutierrez",
+  "odds": 4.3,
+  "p": 24.3,
+  "conf": 28,
+  "time": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+  "ts": "2026-12-10T08:59:53.675646+00:00",
+  "match": "Boston Celtics – San Antonio Spurs",
+  "league": "NBA",
+  "pick": "Boston Celtics",
+  "odds": 2.4,
+  "p": 42.8,
+  "conf": 40,
+  "time": "2026-12-12T01:10:00Z"
+ },
+ {
+  "id": "947a00c94af0d88d060932f54c5feddc",
+  "ts": "2026-12-10T08:59:53.675646+00:00",
+  "match": "Dallas Mavericks – Portland Trail Blazers",
+  "league": "NBA",
+  "pick": "Portland Trail Blazers",
+  "odds": 2.06,
+  "p": 49.7,
+  "conf": 45,
+  "time": "2026-12-11T01:10:00Z"
+ },
+ {
+  "id": "1d680e1503d77447b8ab5d8513fb0af1",
+  "ts": "2026-12-10T08:59:53.675646+00:00",
+  "match": "Chris Padilla – Chase Hooper",
+  "league": "UFC",
+  "pick": "Chase Hooper",
+  "odds": 2.75,
+  "p": 37.4,
+  "conf": 35,
+  "time": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "56d607f7a2c1f59158ac8ebddcad0d49",
+  "ts": "2026-12-10T08:59:53.675646+00:00",
+  "match": "Lecce – Sassuolo",
+  "league": "Serie A",
+  "pick": "Lecce",
+  "odds": 2.78,
+  "p": 36.8,
+  "conf": 34,
+  "time": "2026-12-12T17:00:00Z"
+ },
+ {
+  "id": "0127f11f2b5ec6f56a381eb4782930f2",
+  "ts": "2026-12-10T08:59:53.675646+00:00",
+  "match": "Philadelphia 76ers – Detroit Pistons",
+  "league": "NBA",
+  "pick": "Detroit Pistons",
+  "odds": 2.84,
+  "p": 35.9,
+  "conf": 33,
+  "time": "2026-12-11T00:10:00Z"
  }
 ]

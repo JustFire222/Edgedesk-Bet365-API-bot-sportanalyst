@@ -2602,5 +2602,101 @@
   "odds_taken": 3.5,
   "taken_at": "2026-12-09T16:27:04Z",
   "commence_time": "2026-12-12T14:00:00Z"
+ },
+ {
+  "id": "2b8890e5bd604e0c0a81a306d2e26db5|h2h|Bologna|None",
+  "event_id": "2b8890e5bd604e0c0a81a306d2e26db5",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Como – Bologna",
+  "market": "h2h",
+  "selection": "Bologna",
+  "point": null,
+  "odds_taken": 6.5,
+  "taken_at": "2026-12-10T08:59:54Z",
+  "commence_time": "2026-12-12T19:45:00Z"
+ },
+ {
+  "id": "06e286cfdb55fd3f115ba89b2a412e66|h2h|Chris Gutierrez|None",
+  "event_id": "06e286cfdb55fd3f115ba89b2a412e66",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Chris Gutierrez – Cody Haddon",
+  "market": "h2h",
+  "selection": "Chris Gutierrez",
+  "point": null,
+  "odds_taken": 4.3,
+  "taken_at": "2026-12-10T08:59:54Z",
+  "commence_time": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "e7d99229906cb5415e41b96f3e1319bc|h2h|Cagliari|None",
+  "event_id": "e7d99229906cb5415e41b96f3e1319bc",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Cagliari – Venezia",
+  "market": "h2h",
+  "selection": "Cagliari",
+  "point": null,
+  "odds_taken": 2.9,
+  "taken_at": "2026-12-10T08:59:54Z",
+  "commence_time": "2026-12-12T14:00:00Z"
+ },
+ {
+  "id": "dbacd94b21acb42d8ed42a76ed0f7a73|h2h|Boston Celtics|None",
+  "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+  "sport_key": "basketball_nba",
+  "label": "Boston Celtics – San Antonio Spurs",
+  "market": "h2h",
+  "selection": "Boston Celtics",
+  "point": null,
+  "odds_taken": 2.4,
+  "taken_at": "2026-12-10T08:59:54Z",
+  "commence_time": "2026-12-12T01:10:00Z"
+ },
+ {
+  "id": "947a00c94af0d88d060932f54c5feddc|h2h|Portland Trail Blazers|None",
+  "event_id": "947a00c94af0d88d060932f54c5feddc",
+  "sport_key": "basketball_nba",
+  "label": "Dallas Mavericks – Portland Trail Blazers",
+  "market": "h2h",
+  "selection": "Portland Trail Blazers",
+  "point": null,
+  "odds_taken": 2.06,
+  "taken_at": "2026-12-10T08:59:54Z",
+  "commence_time": "2026-12-11T01:10:00Z"
+ },
+ {
+  "id": "1d680e1503d77447b8ab5d8513fb0af1|h2h|Chase Hooper|None",
+  "event_id": "1d680e1503d77447b8ab5d8513fb0af1",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Chris Padilla – Chase Hooper",
+  "market": "h2h",
+  "selection": "Chase Hooper",
+  "point": null,
+  "odds_taken": 2.75,
+  "taken_at": "2026-12-10T08:59:54Z",
+  "commence_time": "2026-12-13T00:00:00Z"
+ },
+ {
+  "id": "56d607f7a2c1f59158ac8ebddcad0d49|h2h|Lecce|None",
+  "event_id": "56d607f7a2c1f59158ac8ebddcad0d49",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Lecce – Sassuolo",
+  "market": "h2h",
+  "selection": "Lecce",
+  "point": null,
+  "odds_taken": 2.78,
+  "taken_at": "2026-12-10T08:59:54Z",
+  "commence_time": "2026-12-12T17:00:00Z"
+ },
+ {
+  "id": "0127f11f2b5ec6f56a381eb4782930f2|h2h|Detroit Pistons|None",
+  "event_id": "0127f11f2b5ec6f56a381eb4782930f2",
+  "sport_key": "basketball_nba",
+  "label": "Philadelphia 76ers – Detroit Pistons",
+  "market": "h2h",
+  "selection": "Detroit Pistons",
+  "point": null,
+  "odds_taken": 2.84,
+  "taken_at": "2026-12-10T08:59:54Z",
+  "commence_time": "2026-12-11T00:10:00Z"
  }
 ]
