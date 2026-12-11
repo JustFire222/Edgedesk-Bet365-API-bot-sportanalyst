@@ -2794,5 +2794,77 @@
   "odds_taken": 4.6,
   "taken_at": "2026-12-11T08:46:44Z",
   "commence_time": "2026-12-13T21:25:00Z"
+ },
+ {
+  "id": "e37dd907f456562bae2aedac2ca63470|h2h|Angela Hill|None",
+  "event_id": "e37dd907f456562bae2aedac2ca63470",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Angela Hill – Shanelle Dyer",
+  "market": "h2h",
+  "selection": "Angela Hill",
+  "point": null,
+  "odds_taken": 3.47,
+  "taken_at": "2026-12-11T16:18:33Z",
+  "commence_time": "2026-12-12T22:45:00Z"
+ },
+ {
+  "id": "39dfae8b536841370e74bd5579c9808b|h2h|Napoli|None",
+  "event_id": "39dfae8b536841370e74bd5579c9808b",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Napoli – AC Milan",
+  "market": "h2h",
+  "selection": "Napoli",
+  "point": null,
+  "odds_taken": 2.42,
+  "taken_at": "2026-12-11T16:18:33Z",
+  "commence_time": "2026-12-13T19:45:00Z"
+ },
+ {
+  "id": "e7d99229906cb5415e41b96f3e1319bc|h2h|Venezia|None",
+  "event_id": "e7d99229906cb5415e41b96f3e1319bc",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Cagliari – Venezia",
+  "market": "h2h",
+  "selection": "Venezia",
+  "point": null,
+  "odds_taken": 2.95,
+  "taken_at": "2026-12-11T16:18:33Z",
+  "commence_time": "2026-12-12T14:00:00Z"
+ },
+ {
+  "id": "1b63a3566be0565c98f62582f98a34e3|h2h|Draw|None",
+  "event_id": "1b63a3566be0565c98f62582f98a34e3",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Udinese – Frosinone",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 3.9,
+  "taken_at": "2026-12-11T16:18:33Z",
+  "commence_time": "2026-12-11T19:45:00Z"
+ },
+ {
+  "id": "e13b3fcbc90c658c72551d15ac24dbff|h2h|Draw|None",
+  "event_id": "e13b3fcbc90c658c72551d15ac24dbff",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Lazio – AS Roma",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 3.9,
+  "taken_at": "2026-12-11T16:18:33Z",
+  "commence_time": "2026-12-13T11:30:00Z"
+ },
+ {
+  "id": "a58eaac8980a07528ed33f8cca1c581b|h2h|Draw|None",
+  "event_id": "a58eaac8980a07528ed33f8cca1c581b",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Inter Milan – Torino",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 7.4,
+  "taken_at": "2026-12-11T16:18:33Z",
+  "commence_time": "2026-12-13T14:00:00Z"
  }
 ]

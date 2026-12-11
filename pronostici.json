@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:46:43.684472+00:00",
+ "updated": "2026-12-11T16:18:31.677957+00:00",
  "picks": [
   {
    "id": "a31f461ccd92e1072f23ccfae281ae9a",
@@ -10,22 +10,22 @@
    "match": "Detroit Lions – Tennessee Titans",
    "time": "2026-12-13T18:00:00Z",
    "pick": "Tennessee Titans",
-   "odds": 5.3,
+   "odds": 5.4,
    "book": "Matchbook",
-   "p": 21.0,
-   "conf": 37,
+   "p": 20.3,
+   "conf": 36,
    "probs": [
     [
      "Detroit Lions",
-     79
+     80
     ],
     [
      "Tennessee Titans",
-     21
+     20
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 5.30 contro probabilità stimata 21.0% (Pinnacle): EV +11.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 5.40 contro probabilità stimata 20.3% (Pinnacle): EV +9.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -142,34 +142,78 @@
    ]
   },
   {
-   "id": "2b8890e5bd604e0c0a81a306d2e26db5",
+   "id": "e37dd907f456562bae2aedac2ca63470",
    "market": "h2h",
-   "selection": "Bologna",
+   "selection": "Angela Hill",
    "point": null,
-   "league": "Serie A",
-   "match": "Como – Bologna",
-   "time": "2026-12-12T19:45:00Z",
-   "pick": "Bologna",
-   "odds": 6.4,
-   "book": "Betfair Ex Eu",
-   "p": 16.4,
-   "conf": 23,
+   "league": "UFC",
+   "match": "Angela Hill – Shanelle Dyer",
+   "time": "2026-12-12T22:45:00Z",
+   "pick": "Angela Hill",
+   "odds": 3.47,
+   "book": "Betonlineag",
+   "p": 29.7,
+   "conf": 30,
    "probs": [
     [
-     "Como",
-     60
+     "Shanelle Dyer",
+     70
     ],
     [
-     "Draw",
-     24
-    ],
-    [
-     "Bologna",
-     16
+     "Angela Hill",
+     30
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 6.40 contro probabilità stimata 16.4% (Pinnacle): EV +4.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 3.47 contro probabilità stimata 29.7% (Pinnacle): EV +2.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "UFCStats",
+     "http://ufcstats.com/"
+    ]
+   ],
+   "home": "Angela Hill",
+   "away": "Shanelle Dyer",
+   "sport_key": "mma_mixed_martial_arts",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "39dfae8b536841370e74bd5579c9808b",
+   "market": "h2h",
+   "selection": "Napoli",
+   "point": null,
+   "league": "Serie A",
+   "match": "Napoli – AC Milan",
+   "time": "2026-12-13T19:45:00Z",
+   "pick": "Napoli",
+   "odds": 2.42,
+   "book": "Betfair Ex Eu",
+   "p": 42.2,
+   "conf": 38,
+   "probs": [
+    [
+     "Napoli",
+     42
+    ],
+    [
+     "AC Milan",
+     30
+    ],
+    [
+     "Draw",
+     28
+    ]
+   ],
+   "strategy": "Solo come gamba di combo.",
+   "insight": "Quota migliore 2.42 contro probabilità stimata 42.2% (Pinnacle): EV +2.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -185,8 +229,8 @@
      "https://understat.com/league/Serie_A"
     ]
    ],
-   "home": "Como",
-   "away": "Bologna",
+   "home": "Napoli",
+   "away": "AC Milan",
    "sport_key": "soccer_italy_serie_a",
    "logos": [
     null,
@@ -196,16 +240,16 @@
   {
    "id": "e7d99229906cb5415e41b96f3e1319bc",
    "market": "h2h",
-   "selection": "Draw",
+   "selection": "Venezia",
    "point": null,
    "league": "Serie A",
    "match": "Cagliari – Venezia",
    "time": "2026-12-12T14:00:00Z",
-   "pick": "Draw",
-   "odds": 3.45,
+   "pick": "Venezia",
+   "odds": 2.95,
    "book": "Unibet Se",
-   "p": 29.9,
-   "conf": 30,
+   "p": 34.7,
+   "conf": 32,
    "probs": [
     [
      "Cagliari",
@@ -221,7 +265,7 @@
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 3.45 contro probabilità stimata 29.9% (Pinnacle): EV +3.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 2.95 contro probabilità stimata 34.7% (Pinnacle): EV +2.3%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -246,118 +290,18 @@
    ]
   },
   {
-   "id": "f7fba6b1804e02292ee0ce4738484258",
-   "market": "h2h",
-   "selection": "Atlanta Falcons",
-   "point": null,
-   "league": "NFL",
-   "match": "Cleveland Browns – Atlanta Falcons",
-   "time": "2026-12-13T18:00:00Z",
-   "pick": "Atlanta Falcons",
-   "odds": 2.58,
-   "book": "Matchbook",
-   "p": 39.7,
-   "conf": 36,
-   "probs": [
-    [
-     "Cleveland Browns",
-     60
-    ],
-    [
-     "Atlanta Falcons",
-     40
-    ]
-   ],
-   "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 2.58 contro probabilità stimata 39.7% (Pinnacle): EV +2.3%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
-   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
-   "sources": [
-    [
-     "The Odds API",
-     "https://the-odds-api.com"
-    ],
-    [
-     "Pro Football Reference",
-     "https://www.pro-football-reference.com/"
-    ],
-    [
-     "ESPN injuries",
-     "https://www.espn.com/nfl/injuries"
-    ]
-   ],
-   "home": "Cleveland Browns",
-   "away": "Atlanta Falcons",
-   "sport_key": "americanfootball_nfl",
-   "logos": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "e13b3fcbc90c658c72551d15ac24dbff",
-   "market": "h2h",
-   "selection": "Lazio",
-   "point": null,
-   "league": "Serie A",
-   "match": "Lazio – AS Roma",
-   "time": "2026-12-13T11:30:00Z",
-   "pick": "Lazio",
-   "odds": 3.85,
-   "book": "Betfair Ex Eu",
-   "p": 26.6,
-   "conf": 26,
-   "probs": [
-    [
-     "AS Roma",
-     47
-    ],
-    [
-     "Lazio",
-     27
-    ],
-    [
-     "Draw",
-     26
-    ]
-   ],
-   "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 3.85 contro probabilità stimata 26.6% (Pinnacle): EV +2.3%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
-   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
-   "sources": [
-    [
-     "The Odds API",
-     "https://the-odds-api.com"
-    ],
-    [
-     "FBref",
-     "https://fbref.com/en/comps/11/"
-    ],
-    [
-     "Understat",
-     "https://understat.com/league/Serie_A"
-    ]
-   ],
-   "home": "Lazio",
-   "away": "AS Roma",
-   "sport_key": "soccer_italy_serie_a",
-   "logos": [
-    null,
-    null
-   ]
-  },
-  {
    "id": "1b63a3566be0565c98f62582f98a34e3",
    "market": "h2h",
-   "selection": "Udinese",
+   "selection": "Draw",
    "point": null,
    "league": "Serie A",
    "match": "Udinese – Frosinone",
    "time": "2026-12-11T19:45:00Z",
-   "pick": "Udinese",
-   "odds": 3.17,
-   "book": "Onexbet",
-   "p": 32.2,
-   "conf": 30,
+   "pick": "Draw",
+   "odds": 3.9,
+   "book": "Unibet Se",
+   "p": 26.3,
+   "conf": 27,
    "probs": [
     [
      "Frosinone",
@@ -365,7 +309,7 @@
     ],
     [
      "Udinese",
-     32
+     31
     ],
     [
      "Draw",
@@ -373,7 +317,7 @@
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 3.17 contro probabilità stimata 32.2% (Pinnacle): EV +2.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 3.90 contro probabilità stimata 26.3% (Pinnacle): EV +2.8%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -391,6 +335,102 @@
    ],
    "home": "Udinese",
    "away": "Frosinone",
+   "sport_key": "soccer_italy_serie_a",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "1d680e1503d77447b8ab5d8513fb0af1",
+   "market": "h2h",
+   "selection": "Chase Hooper",
+   "point": null,
+   "league": "UFC",
+   "match": "Chris Padilla – Chase Hooper",
+   "time": "2026-12-13T00:00:00Z",
+   "pick": "Chase Hooper",
+   "odds": 2.75,
+   "book": "Coolbet",
+   "p": 37.1,
+   "conf": 34,
+   "probs": [
+    [
+     "Chris Padilla",
+     63
+    ],
+    [
+     "Chase Hooper",
+     37
+    ]
+   ],
+   "strategy": "Solo come gamba di combo.",
+   "insight": "Quota migliore 2.75 contro probabilità stimata 37.1% (Pinnacle): EV +2.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "UFCStats",
+     "http://ufcstats.com/"
+    ]
+   ],
+   "home": "Chris Padilla",
+   "away": "Chase Hooper",
+   "sport_key": "mma_mixed_martial_arts",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "e13b3fcbc90c658c72551d15ac24dbff",
+   "market": "h2h",
+   "selection": "Draw",
+   "point": null,
+   "league": "Serie A",
+   "match": "Lazio – AS Roma",
+   "time": "2026-12-13T11:30:00Z",
+   "pick": "Draw",
+   "odds": 3.9,
+   "book": "Unibet Se",
+   "p": 26.2,
+   "conf": 26,
+   "probs": [
+    [
+     "AS Roma",
+     47
+    ],
+    [
+     "Lazio",
+     26
+    ],
+    [
+     "Draw",
+     26
+    ]
+   ],
+   "strategy": "Solo come gamba di combo.",
+   "insight": "Quota migliore 3.90 contro probabilità stimata 26.2% (Pinnacle): EV +2.3%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "FBref",
+     "https://fbref.com/en/comps/11/"
+    ],
+    [
+     "Understat",
+     "https://understat.com/league/Serie_A"
+    ]
+   ],
+   "home": "Lazio",
+   "away": "AS Roma",
    "sport_key": "soccer_italy_serie_a",
    "logos": [
     null,
@@ -440,6 +480,58 @@
    "home": "Seattle Seahawks",
    "away": "New York Giants",
    "sport_key": "americanfootball_nfl",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "a58eaac8980a07528ed33f8cca1c581b",
+   "market": "h2h",
+   "selection": "Draw",
+   "point": null,
+   "league": "Serie A",
+   "match": "Inter Milan – Torino",
+   "time": "2026-12-13T14:00:00Z",
+   "pick": "Draw",
+   "odds": 7.4,
+   "book": "Betfair Ex Eu",
+   "p": 13.8,
+   "conf": 15,
+   "probs": [
+    [
+     "Inter Milan",
+     77
+    ],
+    [
+     "Draw",
+     14
+    ],
+    [
+     "Torino",
+     9
+    ]
+   ],
+   "strategy": "Solo come gamba di combo.",
+   "insight": "Quota migliore 7.40 contro probabilità stimata 13.8% (Pinnacle): EV +2.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "FBref",
+     "https://fbref.com/en/comps/11/"
+    ],
+    [
+     "Understat",
+     "https://understat.com/league/Serie_A"
+    ]
+   ],
+   "home": "Inter Milan",
+   "away": "Torino",
+   "sport_key": "soccer_italy_serie_a",
    "logos": [
     null,
     null
@@ -731,10 +823,10 @@
    "match": "Brandon Moreno – Charles Johnson",
    "time": "2026-12-13T03:15:00Z",
    "pick": "Brandon Moreno",
-   "odds": 1.44,
-   "book": "Coolbet",
+   "odds": 1.45,
+   "book": "Betfair Ex Eu",
    "p": 68.2,
-   "conf": 51,
+   "conf": 52,
    "probs": [
     [
      "Brandon Moreno",
@@ -746,7 +838,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.44 contro probabilità stimata 68.2% (Pinnacle): EV -1.8%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.45 contro probabilità stimata 68.2% (Pinnacle): EV -1.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -775,10 +867,10 @@
    "match": "King Green – Jared Gordon",
    "time": "2026-12-13T02:45:00Z",
    "pick": "King Green",
-   "odds": 1.48,
+   "odds": 1.47,
    "book": "Betfair Ex Eu",
-   "p": 66.8,
-   "conf": 51,
+   "p": 66.7,
+   "conf": 50,
    "probs": [
     [
      "King Green",
@@ -790,7 +882,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.48 contro probabilità stimata 66.8% (Pinnacle): EV -1.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.47 contro probabilità stimata 66.7% (Pinnacle): EV -1.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -863,10 +955,10 @@
    "match": "Chris Padilla – Chase Hooper",
    "time": "2026-12-13T00:00:00Z",
    "pick": "Chris Padilla",
-   "odds": 1.58,
+   "odds": 1.61,
    "book": "Betfair Ex Eu",
-   "p": 63.0,
-   "conf": 49,
+   "p": 62.9,
+   "conf": 53,
    "probs": [
     [
      "Chris Padilla",
@@ -878,7 +970,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.58 contro probabilità stimata 63.0% (Pinnacle): EV -0.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.61 contro probabilità stimata 62.9% (Pinnacle): EV +1.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -907,10 +999,10 @@
    "match": "Sergey Pavlovich – Alex Pereira",
    "time": "2026-12-13T03:45:00Z",
    "pick": "Sergey Pavlovich",
-   "odds": 1.58,
+   "odds": 1.59,
    "book": "Betfair Ex Eu",
    "p": 61.2,
-   "conf": 42,
+   "conf": 44,
    "probs": [
     [
      "Sergey Pavlovich",
@@ -922,7 +1014,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.58 contro probabilità stimata 61.2% (Pinnacle): EV -3.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.59 contro probabilità stimata 61.2% (Pinnacle): EV -2.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -943,34 +1035,30 @@
    ]
   },
   {
-   "id": "f6f4ca507cfce97686f1805091e6e4d2",
+   "id": "484c491dc1dee090d740ba077b7d9709",
    "market": "h2h",
-   "selection": "Fiorentina",
+   "selection": "Las Vegas Raiders",
    "point": null,
-   "league": "Serie A",
-   "match": "Parma – Fiorentina",
-   "time": "2026-12-13T17:00:00Z",
-   "pick": "Fiorentina",
-   "odds": 1.65,
-   "book": "Onexbet",
-   "p": 60.9,
-   "conf": 50,
+   "league": "NFL",
+   "match": "Las Vegas Raiders – Los Angeles Chargers",
+   "time": "2026-12-13T21:05:00Z",
+   "pick": "Las Vegas Raiders",
+   "odds": 1.67,
+   "book": "Gtbets",
+   "p": 60.6,
+   "conf": 51,
    "probs": [
     [
-     "Fiorentina",
+     "Las Vegas Raiders",
      61
     ],
     [
-     "Draw",
-     22
-    ],
-    [
-     "Parma",
-     17
+     "Los Angeles Chargers",
+     39
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.65 contro probabilità stimata 60.9% (Pinnacle): EV +0.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.67 contro probabilità stimata 60.6% (Pinnacle): EV +1.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -978,17 +1066,17 @@
      "https://the-odds-api.com"
     ],
     [
-     "FBref",
-     "https://fbref.com/en/comps/11/"
+     "Pro Football Reference",
+     "https://www.pro-football-reference.com/"
     ],
     [
-     "Understat",
-     "https://understat.com/league/Serie_A"
+     "ESPN injuries",
+     "https://www.espn.com/nfl/injuries"
     ]
    ],
-   "home": "Parma",
-   "away": "Fiorentina",
-   "sport_key": "soccer_italy_serie_a",
+   "home": "Las Vegas Raiders",
+   "away": "Los Angeles Chargers",
+   "sport_key": "americanfootball_nfl",
    "logos": [
     null,
     null

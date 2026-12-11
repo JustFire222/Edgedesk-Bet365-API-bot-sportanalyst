@@ -2363,5 +2363,38 @@
   "p": 22.2,
   "conf": 22,
   "time": "2026-12-13T21:25:00Z"
+ },
+ {
+  "id": "e37dd907f456562bae2aedac2ca63470",
+  "ts": "2026-12-11T16:18:31.677957+00:00",
+  "match": "Angela Hill – Shanelle Dyer",
+  "league": "UFC",
+  "pick": "Angela Hill",
+  "odds": 3.47,
+  "p": 29.7,
+  "conf": 30,
+  "time": "2026-12-12T22:45:00Z"
+ },
+ {
+  "id": "39dfae8b536841370e74bd5579c9808b",
+  "ts": "2026-12-11T16:18:31.677957+00:00",
+  "match": "Napoli – AC Milan",
+  "league": "Serie A",
+  "pick": "Napoli",
+  "odds": 2.42,
+  "p": 42.2,
+  "conf": 38,
+  "time": "2026-12-13T19:45:00Z"
+ },
+ {
+  "id": "a58eaac8980a07528ed33f8cca1c581b",
+  "ts": "2026-12-11T16:18:31.677957+00:00",
+  "match": "Inter Milan – Torino",
+  "league": "Serie A",
+  "pick": "Draw",
+  "odds": 7.4,
+  "p": 13.8,
+  "conf": 15,
+  "time": "2026-12-13T14:00:00Z"
  }
 ]
