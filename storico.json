@@ -2319,5 +2319,49 @@
   "p": 26.6,
   "conf": 26,
   "time": "2026-12-13T11:30:00Z"
+ },
+ {
+  "id": "a31f461ccd92e1072f23ccfae281ae9a",
+  "ts": "2026-12-11T08:46:43.684472+00:00",
+  "match": "Detroit Lions – Tennessee Titans",
+  "league": "NFL",
+  "pick": "Tennessee Titans",
+  "odds": 5.3,
+  "p": 21.0,
+  "conf": 37,
+  "time": "2026-12-13T18:00:00Z"
+ },
+ {
+  "id": "6174916c7e2df8d1b80a88cfbd259d44",
+  "ts": "2026-12-11T08:46:43.684472+00:00",
+  "match": "San Francisco 49ers – Los Angeles Rams",
+  "league": "NFL",
+  "pick": "Los Angeles Rams",
+  "odds": 3.4,
+  "p": 31.7,
+  "conf": 41,
+  "time": "2026-12-13T21:25:00Z"
+ },
+ {
+  "id": "f7fba6b1804e02292ee0ce4738484258",
+  "ts": "2026-12-11T08:46:43.684472+00:00",
+  "match": "Cleveland Browns – Atlanta Falcons",
+  "league": "NFL",
+  "pick": "Atlanta Falcons",
+  "odds": 2.58,
+  "p": 39.7,
+  "conf": 36,
+  "time": "2026-12-13T18:00:00Z"
+ },
+ {
+  "id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+  "ts": "2026-12-11T08:46:43.684472+00:00",
+  "match": "Seattle Seahawks – New York Giants",
+  "league": "NFL",
+  "pick": "New York Giants",
+  "odds": 4.6,
+  "p": 22.2,
+  "conf": 22,
+  "time": "2026-12-13T21:25:00Z"
  }
 ]

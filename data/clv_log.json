@@ -2746,5 +2746,53 @@
   "odds_taken": 3.85,
   "taken_at": "2026-12-10T16:26:04Z",
   "commence_time": "2026-12-13T11:30:00Z"
+ },
+ {
+  "id": "a31f461ccd92e1072f23ccfae281ae9a|h2h|Tennessee Titans|None",
+  "event_id": "a31f461ccd92e1072f23ccfae281ae9a",
+  "sport_key": "americanfootball_nfl",
+  "label": "Detroit Lions – Tennessee Titans",
+  "market": "h2h",
+  "selection": "Tennessee Titans",
+  "point": null,
+  "odds_taken": 5.3,
+  "taken_at": "2026-12-11T08:46:44Z",
+  "commence_time": "2026-12-13T18:00:00Z"
+ },
+ {
+  "id": "6174916c7e2df8d1b80a88cfbd259d44|h2h|Los Angeles Rams|None",
+  "event_id": "6174916c7e2df8d1b80a88cfbd259d44",
+  "sport_key": "americanfootball_nfl",
+  "label": "San Francisco 49ers – Los Angeles Rams",
+  "market": "h2h",
+  "selection": "Los Angeles Rams",
+  "point": null,
+  "odds_taken": 3.4,
+  "taken_at": "2026-12-11T08:46:44Z",
+  "commence_time": "2026-12-13T21:25:00Z"
+ },
+ {
+  "id": "f7fba6b1804e02292ee0ce4738484258|h2h|Atlanta Falcons|None",
+  "event_id": "f7fba6b1804e02292ee0ce4738484258",
+  "sport_key": "americanfootball_nfl",
+  "label": "Cleveland Browns – Atlanta Falcons",
+  "market": "h2h",
+  "selection": "Atlanta Falcons",
+  "point": null,
+  "odds_taken": 2.58,
+  "taken_at": "2026-12-11T08:46:44Z",
+  "commence_time": "2026-12-13T18:00:00Z"
+ },
+ {
+  "id": "f5ab9d8455daf9e2a6c4c443fe0cd19f|h2h|New York Giants|None",
+  "event_id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+  "sport_key": "americanfootball_nfl",
+  "label": "Seattle Seahawks – New York Giants",
+  "market": "h2h",
+  "selection": "New York Giants",
+  "point": null,
+  "odds_taken": 4.6,
+  "taken_at": "2026-12-11T08:46:44Z",
+  "commence_time": "2026-12-13T21:25:00Z"
  }
 ]
