@@ -1152,5 +1152,10 @@
  },
  "e7d99229906cb5415e41b96f3e1319bc|h2h|Venezia|None": {
   "status": "no_close"
+ },
+ "2b8890e5bd604e0c0a81a306d2e26db5|h2h|Bologna|None": {
+  "close_prob": 0.16903,
+  "close_odds": 5.916,
+  "snap_at": "2026-12-12T19:27:08Z"
  }
 }
