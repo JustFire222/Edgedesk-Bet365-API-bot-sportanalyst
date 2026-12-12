@@ -1169,6 +1169,13 @@
  "2bc28d93b1ed10f1fe59e33cbcff8120|h2h|Milwaukee Bucks|None": {
   "close_prob": 0.27071,
   "close_odds": 3.694,
-  "snap_at": "2026-12-12T21:43:17Z"
+  "snap_at": "2026-12-12T21:43:17Z",
+  "clv": 13.97,
+  "status": "closed"
+ },
+ "e37dd907f456562bae2aedac2ca63470|h2h|Angela Hill|None": {
+  "close_prob": 0.28452,
+  "close_odds": 3.515,
+  "snap_at": "2026-12-12T22:41:49Z"
  }
 }
