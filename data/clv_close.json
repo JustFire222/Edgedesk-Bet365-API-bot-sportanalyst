@@ -1156,6 +1156,14 @@
  "2b8890e5bd604e0c0a81a306d2e26db5|h2h|Bologna|None": {
   "close_prob": 0.16903,
   "close_odds": 5.916,
-  "snap_at": "2026-12-12T19:27:08Z"
+  "snap_at": "2026-12-12T19:27:08Z",
+  "clv": 9.87,
+  "status": "closed"
+ },
+ "56d607f7a2c1f59158ac8ebddcad0d49|h2h|Lecce|None": {
+  "status": "no_close"
+ },
+ "56d607f7a2c1f59158ac8ebddcad0d49|h2h|Draw|None": {
+  "status": "no_close"
  }
 }
