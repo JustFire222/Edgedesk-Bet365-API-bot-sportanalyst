@@ -1165,5 +1165,10 @@
  },
  "56d607f7a2c1f59158ac8ebddcad0d49|h2h|Draw|None": {
   "status": "no_close"
+ },
+ "2bc28d93b1ed10f1fe59e33cbcff8120|h2h|Milwaukee Bucks|None": {
+  "close_prob": 0.27071,
+  "close_odds": 3.694,
+  "snap_at": "2026-12-12T21:43:17Z"
  }
 }
