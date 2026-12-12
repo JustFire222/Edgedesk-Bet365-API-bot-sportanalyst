@@ -2440,5 +2440,27 @@
   "p": 28.0,
   "conf": 27,
   "time": "2026-12-15T01:15:00Z"
+ },
+ {
+  "id": "579d237070d5d36330194867176cb694",
+  "ts": "2026-12-12T15:46:14.008032+00:00",
+  "match": "Sergey Pavlovich – Alex Pereira",
+  "league": "UFC",
+  "pick": "Alex Pereira",
+  "odds": 2.6,
+  "p": 39.8,
+  "conf": 39,
+  "time": "2026-12-13T03:45:00Z"
+ },
+ {
+  "id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+  "ts": "2026-12-12T15:46:14.008032+00:00",
+  "match": "Memphis Grizzlies – Milwaukee Bucks",
+  "league": "NBA",
+  "pick": "Milwaukee Bucks",
+  "odds": 4.21,
+  "p": 24.3,
+  "conf": 24,
+  "time": "2026-12-12T22:10:00Z"
  }
 ]

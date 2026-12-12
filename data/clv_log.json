@@ -2926,5 +2926,29 @@
   "odds_taken": 3.65,
   "taken_at": "2026-12-12T08:35:19Z",
   "commence_time": "2026-12-15T01:15:00Z"
+ },
+ {
+  "id": "579d237070d5d36330194867176cb694|h2h|Alex Pereira|None",
+  "event_id": "579d237070d5d36330194867176cb694",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Sergey Pavlovich – Alex Pereira",
+  "market": "h2h",
+  "selection": "Alex Pereira",
+  "point": null,
+  "odds_taken": 2.6,
+  "taken_at": "2026-12-12T15:46:15Z",
+  "commence_time": "2026-12-13T03:45:00Z"
+ },
+ {
+  "id": "2bc28d93b1ed10f1fe59e33cbcff8120|h2h|Milwaukee Bucks|None",
+  "event_id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+  "sport_key": "basketball_nba",
+  "label": "Memphis Grizzlies – Milwaukee Bucks",
+  "market": "h2h",
+  "selection": "Milwaukee Bucks",
+  "point": null,
+  "odds_taken": 4.21,
+  "taken_at": "2026-12-12T15:46:15Z",
+  "commence_time": "2026-12-12T22:10:00Z"
  }
 ]
