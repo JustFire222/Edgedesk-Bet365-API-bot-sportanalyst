@@ -2396,5 +2396,49 @@
   "p": 13.8,
   "conf": 15,
   "time": "2026-12-13T14:00:00Z"
+ },
+ {
+  "id": "8a13fda6e93d0296138ec932e27ce4c7",
+  "ts": "2026-12-12T08:35:18.453689+00:00",
+  "match": "Phoenix Suns – Minnesota Timberwolves",
+  "league": "NBA",
+  "pick": "Phoenix Suns",
+  "odds": 2.25,
+  "p": 46.0,
+  "conf": 44,
+  "time": "2026-12-13T02:10:00Z"
+ },
+ {
+  "id": "078207b68fc79de4be76268ba3a52de1",
+  "ts": "2026-12-12T08:35:18.453689+00:00",
+  "match": "Quentin Pasley – Junior Tafa",
+  "league": "UFC",
+  "pick": "Junior Tafa",
+  "odds": 4.1,
+  "p": 25.2,
+  "conf": 27,
+  "time": "2026-12-13T00:15:00Z"
+ },
+ {
+  "id": "782e788027c3b83404872cc28710d661",
+  "ts": "2026-12-12T08:35:18.453689+00:00",
+  "match": "Atalanta BC – Genoa",
+  "league": "Serie A",
+  "pick": "Genoa",
+  "odds": 4.38,
+  "p": 23.6,
+  "conf": 26,
+  "time": "2026-12-14T17:30:00Z"
+ },
+ {
+  "id": "690e2ee2ed5f0875f7cbaecdc51373f5",
+  "ts": "2026-12-12T08:35:18.453689+00:00",
+  "match": "Jacksonville Jaguars – Pittsburgh Steelers",
+  "league": "NFL",
+  "pick": "Pittsburgh Steelers",
+  "odds": 3.65,
+  "p": 28.0,
+  "conf": 27,
+  "time": "2026-12-15T01:15:00Z"
  }
 ]

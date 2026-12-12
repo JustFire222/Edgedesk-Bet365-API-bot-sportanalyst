@@ -2866,5 +2866,65 @@
   "odds_taken": 7.4,
   "taken_at": "2026-12-11T16:18:33Z",
   "commence_time": "2026-12-13T14:00:00Z"
+ },
+ {
+  "id": "8a13fda6e93d0296138ec932e27ce4c7|h2h|Phoenix Suns|None",
+  "event_id": "8a13fda6e93d0296138ec932e27ce4c7",
+  "sport_key": "basketball_nba",
+  "label": "Phoenix Suns – Minnesota Timberwolves",
+  "market": "h2h",
+  "selection": "Phoenix Suns",
+  "point": null,
+  "odds_taken": 2.25,
+  "taken_at": "2026-12-12T08:35:19Z",
+  "commence_time": "2026-12-13T02:10:00Z"
+ },
+ {
+  "id": "56d607f7a2c1f59158ac8ebddcad0d49|h2h|Draw|None",
+  "event_id": "56d607f7a2c1f59158ac8ebddcad0d49",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Lecce – Sassuolo",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 3.6,
+  "taken_at": "2026-12-12T08:35:19Z",
+  "commence_time": "2026-12-12T17:00:00Z"
+ },
+ {
+  "id": "078207b68fc79de4be76268ba3a52de1|h2h|Junior Tafa|None",
+  "event_id": "078207b68fc79de4be76268ba3a52de1",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Quentin Pasley – Junior Tafa",
+  "market": "h2h",
+  "selection": "Junior Tafa",
+  "point": null,
+  "odds_taken": 4.1,
+  "taken_at": "2026-12-12T08:35:19Z",
+  "commence_time": "2026-12-13T00:15:00Z"
+ },
+ {
+  "id": "782e788027c3b83404872cc28710d661|h2h|Genoa|None",
+  "event_id": "782e788027c3b83404872cc28710d661",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Atalanta BC – Genoa",
+  "market": "h2h",
+  "selection": "Genoa",
+  "point": null,
+  "odds_taken": 4.38,
+  "taken_at": "2026-12-12T08:35:19Z",
+  "commence_time": "2026-12-14T17:30:00Z"
+ },
+ {
+  "id": "690e2ee2ed5f0875f7cbaecdc51373f5|h2h|Pittsburgh Steelers|None",
+  "event_id": "690e2ee2ed5f0875f7cbaecdc51373f5",
+  "sport_key": "americanfootball_nfl",
+  "label": "Jacksonville Jaguars – Pittsburgh Steelers",
+  "market": "h2h",
+  "selection": "Pittsburgh Steelers",
+  "point": null,
+  "odds_taken": 3.65,
+  "taken_at": "2026-12-12T08:35:19Z",
+  "commence_time": "2026-12-15T01:15:00Z"
  }
 ]
