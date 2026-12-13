@@ -1206,11 +1206,15 @@
  "e13b3fcbc90c658c72551d15ac24dbff|h2h|Lazio|None": {
   "close_prob": 0.28669,
   "close_odds": 3.488,
-  "snap_at": "2026-12-13T11:11:29Z"
+  "snap_at": "2026-12-13T11:11:29Z",
+  "clv": 10.38,
+  "status": "closed"
  },
  "e13b3fcbc90c658c72551d15ac24dbff|h2h|Draw|None": {
   "close_prob": 0.2801,
   "close_odds": 3.57,
-  "snap_at": "2026-12-13T11:11:29Z"
+  "snap_at": "2026-12-13T11:11:29Z",
+  "clv": 9.24,
+  "status": "closed"
  }
 }
