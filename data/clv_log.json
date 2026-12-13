@@ -2950,5 +2950,53 @@
   "odds_taken": 4.21,
   "taken_at": "2026-12-12T15:46:15Z",
   "commence_time": "2026-12-12T22:10:00Z"
+ },
+ {
+  "id": "e7d2881a1bd0c61f732933569147c0e1|h2h|Brooklyn Nets|None",
+  "event_id": "e7d2881a1bd0c61f732933569147c0e1",
+  "sport_key": "basketball_nba",
+  "label": "Brooklyn Nets – Boston Celtics",
+  "market": "h2h",
+  "selection": "Brooklyn Nets",
+  "point": null,
+  "odds_taken": 3.85,
+  "taken_at": "2026-12-13T08:50:46Z",
+  "commence_time": "2026-12-13T20:10:00Z"
+ },
+ {
+  "id": "668bd6ef9185b18eeb7e2c05a9e32f55|h2h|Chicago Bulls|None",
+  "event_id": "668bd6ef9185b18eeb7e2c05a9e32f55",
+  "sport_key": "basketball_nba",
+  "label": "Chicago Bulls – Houston Rockets",
+  "market": "h2h",
+  "selection": "Chicago Bulls",
+  "point": null,
+  "odds_taken": 4.8,
+  "taken_at": "2026-12-13T08:50:46Z",
+  "commence_time": "2026-12-13T23:10:00Z"
+ },
+ {
+  "id": "dcc7b377d3b3ec990304612bbef47d3d|h2h|New Orleans Saints|None",
+  "event_id": "dcc7b377d3b3ec990304612bbef47d3d",
+  "sport_key": "americanfootball_nfl",
+  "label": "Carolina Panthers – New Orleans Saints",
+  "market": "h2h",
+  "selection": "New Orleans Saints",
+  "point": null,
+  "odds_taken": 3.35,
+  "taken_at": "2026-12-13T08:50:46Z",
+  "commence_time": "2026-12-13T18:00:00Z"
+ },
+ {
+  "id": "f6f4ca507cfce97686f1805091e6e4d2|h2h|Draw|None",
+  "event_id": "f6f4ca507cfce97686f1805091e6e4d2",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Parma – Fiorentina",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 4.22,
+  "taken_at": "2026-12-13T08:50:46Z",
+  "commence_time": "2026-12-13T17:00:00Z"
  }
 ]
