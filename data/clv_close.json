@@ -1258,5 +1258,10 @@
   "snap_at": "2026-12-13T17:43:52Z",
   "clv": 0.68,
   "status": "closed"
+ },
+ "e7d2881a1bd0c61f732933569147c0e1|h2h|Brooklyn Nets|None": {
+  "close_prob": 0.28274,
+  "close_odds": 3.537,
+  "snap_at": "2026-12-13T19:53:22Z"
  }
 }
