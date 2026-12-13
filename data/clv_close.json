@@ -1227,6 +1227,28 @@
  "f6f4ca507cfce97686f1805091e6e4d2|h2h|Draw|None": {
   "close_prob": 0.25484,
   "close_odds": 3.924,
-  "snap_at": "2026-12-13T16:47:09Z"
+  "snap_at": "2026-12-13T16:47:09Z",
+  "clv": 7.54,
+  "status": "closed"
+ },
+ "a31f461ccd92e1072f23ccfae281ae9a|h2h|Tennessee Titans|None": {
+  "close_prob": 0.21678,
+  "close_odds": 4.613,
+  "snap_at": "2026-12-13T17:43:52Z"
+ },
+ "f7fba6b1804e02292ee0ce4738484258|h2h|Atlanta Falcons|None": {
+  "close_prob": 0.375,
+  "close_odds": 2.667,
+  "snap_at": "2026-12-13T17:43:52Z"
+ },
+ "dcc7b377d3b3ec990304612bbef47d3d|h2h|New Orleans Saints|None": {
+  "close_prob": 0.28692,
+  "close_odds": 3.485,
+  "snap_at": "2026-12-13T17:43:52Z"
+ },
+ "5185ace33aebc87d39074147940f2fa5|h2h|New York Jets|None": {
+  "close_prob": 0.39024,
+  "close_odds": 2.562,
+  "snap_at": "2026-12-13T17:43:52Z"
  }
 }
