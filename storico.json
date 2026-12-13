@@ -2506,5 +2506,16 @@
   "p": 24.2,
   "conf": 24,
   "time": "2026-12-13T17:00:00Z"
+ },
+ {
+  "id": "5185ace33aebc87d39074147940f2fa5",
+  "ts": "2026-12-13T15:51:51.487206+00:00",
+  "match": "New York Jets – Denver Broncos",
+  "league": "NFL",
+  "pick": "New York Jets",
+  "odds": 2.58,
+  "p": 39.6,
+  "conf": 36,
+  "time": "2026-12-13T18:00:00Z"
  }
 ]

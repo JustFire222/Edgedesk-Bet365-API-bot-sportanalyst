@@ -2998,5 +2998,17 @@
   "odds_taken": 4.22,
   "taken_at": "2026-12-13T08:50:46Z",
   "commence_time": "2026-12-13T17:00:00Z"
+ },
+ {
+  "id": "5185ace33aebc87d39074147940f2fa5|h2h|New York Jets|None",
+  "event_id": "5185ace33aebc87d39074147940f2fa5",
+  "sport_key": "americanfootball_nfl",
+  "label": "New York Jets – Denver Broncos",
+  "market": "h2h",
+  "selection": "New York Jets",
+  "point": null,
+  "odds_taken": 2.58,
+  "taken_at": "2026-12-13T15:51:52Z",
+  "commence_time": "2026-12-13T18:00:00Z"
  }
 ]
