@@ -1269,7 +1269,9 @@
  "668bd6ef9185b18eeb7e2c05a9e32f55|h2h|Chicago Bulls|None": {
   "close_prob": 0.22785,
   "close_odds": 4.389,
-  "snap_at": "2026-12-13T22:45:13Z"
+  "snap_at": "2026-12-13T22:45:13Z",
+  "clv": 9.37,
+  "status": "closed"
  },
  "39dfae8b536841370e74bd5579c9808b|h2h|Napoli|None": {
   "status": "no_close"
