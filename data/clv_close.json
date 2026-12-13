@@ -1220,6 +1220,8 @@
  "a58eaac8980a07528ed33f8cca1c581b|h2h|Draw|None": {
   "close_prob": 0.15295,
   "close_odds": 6.538,
-  "snap_at": "2026-12-13T13:38:48Z"
+  "snap_at": "2026-12-13T13:38:48Z",
+  "clv": 13.18,
+  "status": "closed"
  }
 }
