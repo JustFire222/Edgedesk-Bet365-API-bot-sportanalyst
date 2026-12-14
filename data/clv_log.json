@@ -3010,5 +3010,77 @@
   "odds_taken": 2.58,
   "taken_at": "2026-12-13T15:51:52Z",
   "commence_time": "2026-12-13T18:00:00Z"
+ },
+ {
+  "id": "c1a10c3775ac149135effcb2e95d48e8|h2h|Milwaukee Bucks|None",
+  "event_id": "c1a10c3775ac149135effcb2e95d48e8",
+  "sport_key": "basketball_nba",
+  "label": "Dallas Mavericks – Milwaukee Bucks",
+  "market": "h2h",
+  "selection": "Milwaukee Bucks",
+  "point": null,
+  "odds_taken": 3.5,
+  "taken_at": "2026-12-14T09:23:13Z",
+  "commence_time": "2026-12-15T01:10:00Z"
+ },
+ {
+  "id": "d046e964a12354295244efb4fedeff55|h2h|Washington Wizards|None",
+  "event_id": "d046e964a12354295244efb4fedeff55",
+  "sport_key": "basketball_nba",
+  "label": "Boston Celtics – Washington Wizards",
+  "market": "h2h",
+  "selection": "Washington Wizards",
+  "point": null,
+  "odds_taken": 4.8,
+  "taken_at": "2026-12-14T09:23:13Z",
+  "commence_time": "2026-12-15T00:40:00Z"
+ },
+ {
+  "id": "8c46b2e825f00219fbdec92b9216d252|h2h|Orlando Magic|None",
+  "event_id": "8c46b2e825f00219fbdec92b9216d252",
+  "sport_key": "basketball_nba",
+  "label": "Orlando Magic – Philadelphia 76ers",
+  "market": "h2h",
+  "selection": "Orlando Magic",
+  "point": null,
+  "odds_taken": 2.22,
+  "taken_at": "2026-12-14T09:23:13Z",
+  "commence_time": "2026-12-15T00:10:00Z"
+ },
+ {
+  "id": "ed41f375a2f17a48806f9238016f5ff9|h2h|New York Knicks|None",
+  "event_id": "ed41f375a2f17a48806f9238016f5ff9",
+  "sport_key": "basketball_nba",
+  "label": "Houston Rockets – New York Knicks",
+  "market": "h2h",
+  "selection": "New York Knicks",
+  "point": null,
+  "odds_taken": 2.6,
+  "taken_at": "2026-12-14T09:23:13Z",
+  "commence_time": "2026-12-15T01:40:00Z"
+ },
+ {
+  "id": "522e09623b9c203304b3d3d82d727fd4|h2h|Utah Jazz|None",
+  "event_id": "522e09623b9c203304b3d3d82d727fd4",
+  "sport_key": "basketball_nba",
+  "label": "Utah Jazz – Minnesota Timberwolves",
+  "market": "h2h",
+  "selection": "Utah Jazz",
+  "point": null,
+  "odds_taken": 2.76,
+  "taken_at": "2026-12-14T09:23:13Z",
+  "commence_time": "2026-12-15T02:10:00Z"
+ },
+ {
+  "id": "69e8360e54f526b39c6a48eb5082592d|h2h|Draw|None",
+  "event_id": "69e8360e54f526b39c6a48eb5082592d",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Juventus – Monza",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 5.4,
+  "taken_at": "2026-12-14T09:23:13Z",
+  "commence_time": "2026-12-14T19:45:00Z"
  }
 ]

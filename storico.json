@@ -2517,5 +2517,71 @@
   "p": 39.6,
   "conf": 36,
   "time": "2026-12-13T18:00:00Z"
+ },
+ {
+  "id": "c1a10c3775ac149135effcb2e95d48e8",
+  "ts": "2026-12-14T09:23:11.963228+00:00",
+  "match": "Dallas Mavericks – Milwaukee Bucks",
+  "league": "NBA",
+  "pick": "Milwaukee Bucks",
+  "odds": 3.5,
+  "p": 29.6,
+  "conf": 31,
+  "time": "2026-12-15T01:10:00Z"
+ },
+ {
+  "id": "d046e964a12354295244efb4fedeff55",
+  "ts": "2026-12-14T09:23:11.963228+00:00",
+  "match": "Boston Celtics – Washington Wizards",
+  "league": "NBA",
+  "pick": "Washington Wizards",
+  "odds": 4.8,
+  "p": 21.6,
+  "conf": 24,
+  "time": "2026-12-15T00:40:00Z"
+ },
+ {
+  "id": "8c46b2e825f00219fbdec92b9216d252",
+  "ts": "2026-12-14T09:23:11.963228+00:00",
+  "match": "Orlando Magic – Philadelphia 76ers",
+  "league": "NBA",
+  "pick": "Orlando Magic",
+  "odds": 2.22,
+  "p": 46.0,
+  "conf": 41,
+  "time": "2026-12-15T00:10:00Z"
+ },
+ {
+  "id": "ed41f375a2f17a48806f9238016f5ff9",
+  "ts": "2026-12-14T09:23:11.963228+00:00",
+  "match": "Houston Rockets – New York Knicks",
+  "league": "NBA",
+  "pick": "New York Knicks",
+  "odds": 2.6,
+  "p": 39.3,
+  "conf": 36,
+  "time": "2026-12-15T01:40:00Z"
+ },
+ {
+  "id": "522e09623b9c203304b3d3d82d727fd4",
+  "ts": "2026-12-14T09:23:11.963228+00:00",
+  "match": "Utah Jazz – Minnesota Timberwolves",
+  "league": "NBA",
+  "pick": "Utah Jazz",
+  "odds": 2.76,
+  "p": 37.0,
+  "conf": 34,
+  "time": "2026-12-15T02:10:00Z"
+ },
+ {
+  "id": "69e8360e54f526b39c6a48eb5082592d",
+  "ts": "2026-12-14T09:23:11.963228+00:00",
+  "match": "Juventus – Monza",
+  "league": "Serie A",
+  "pick": "Draw",
+  "odds": 5.4,
+  "p": 19.1,
+  "conf": 21,
+  "time": "2026-12-14T19:45:00Z"
  }
 ]
