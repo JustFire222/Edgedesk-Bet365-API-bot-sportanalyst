@@ -2583,5 +2583,16 @@
   "p": 19.1,
   "conf": 21,
   "time": "2026-12-14T19:45:00Z"
+ },
+ {
+  "id": "790af233087803c297861901ffa271d7",
+  "ts": "2026-12-15T11:44:35.593881+00:00",
+  "match": "Los Angeles Chargers – San Francisco 49ers",
+  "league": "NFL",
+  "pick": "Los Angeles Chargers",
+  "odds": 7.0,
+  "p": 14.8,
+  "conf": 19,
+  "time": "2026-12-18T01:15:00Z"
  }
 ]
