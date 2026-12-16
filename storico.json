@@ -2594,5 +2594,27 @@
   "p": 14.8,
   "conf": 19,
   "time": "2026-12-18T01:15:00Z"
+ },
+ {
+  "id": "17d31bfbbb6873458ab165e698b20714",
+  "ts": "2026-12-16T07:13:26.869118+00:00",
+  "match": "Oklahoma City Thunder – Sacramento Kings",
+  "league": "NBA",
+  "pick": "Sacramento Kings",
+  "odds": 7.29,
+  "p": 15.0,
+  "conf": 31,
+  "time": "2026-12-17T01:10:00Z"
+ },
+ {
+  "id": "049474ab261099ef149b8dd94d7668fa",
+  "ts": "2026-12-16T07:13:26.869118+00:00",
+  "match": "Boston Celtics – Washington Wizards",
+  "league": "NBA",
+  "pick": "Washington Wizards",
+  "odds": 5.9,
+  "p": 17.9,
+  "conf": 25,
+  "time": "2026-12-17T00:10:00Z"
  }
 ]

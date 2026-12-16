@@ -3094,5 +3094,29 @@
   "odds_taken": 7.0,
   "taken_at": "2026-12-15T11:44:36Z",
   "commence_time": "2026-12-18T01:15:00Z"
+ },
+ {
+  "id": "17d31bfbbb6873458ab165e698b20714|h2h|Sacramento Kings|None",
+  "event_id": "17d31bfbbb6873458ab165e698b20714",
+  "sport_key": "basketball_nba",
+  "label": "Oklahoma City Thunder – Sacramento Kings",
+  "market": "h2h",
+  "selection": "Sacramento Kings",
+  "point": null,
+  "odds_taken": 7.29,
+  "taken_at": "2026-12-16T07:13:28Z",
+  "commence_time": "2026-12-17T01:10:00Z"
+ },
+ {
+  "id": "049474ab261099ef149b8dd94d7668fa|h2h|Washington Wizards|None",
+  "event_id": "049474ab261099ef149b8dd94d7668fa",
+  "sport_key": "basketball_nba",
+  "label": "Boston Celtics – Washington Wizards",
+  "market": "h2h",
+  "selection": "Washington Wizards",
+  "point": null,
+  "odds_taken": 5.9,
+  "taken_at": "2026-12-16T07:13:28Z",
+  "commence_time": "2026-12-17T00:10:00Z"
  }
 ]
