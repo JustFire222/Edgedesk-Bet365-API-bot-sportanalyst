@@ -3118,5 +3118,89 @@
   "odds_taken": 5.9,
   "taken_at": "2026-12-16T07:13:28Z",
   "commence_time": "2026-12-17T00:10:00Z"
+ },
+ {
+  "id": "acd153129308ebf0636ee9f5f501fb72|h2h|Golden State Warriors|None",
+  "event_id": "acd153129308ebf0636ee9f5f501fb72",
+  "sport_key": "basketball_nba",
+  "label": "Indiana Pacers – Golden State Warriors",
+  "market": "h2h",
+  "selection": "Golden State Warriors",
+  "point": null,
+  "odds_taken": 3.3,
+  "taken_at": "2026-12-16T22:25:38Z",
+  "commence_time": "2026-12-17T00:10:00Z"
+ },
+ {
+  "id": "171aba127aaad3dcbe32a02fc194eb32|h2h|Philadelphia Eagles|None",
+  "event_id": "171aba127aaad3dcbe32a02fc194eb32",
+  "sport_key": "americanfootball_nfl",
+  "label": "Philadelphia Eagles – Seattle Seahawks",
+  "market": "h2h",
+  "selection": "Philadelphia Eagles",
+  "point": null,
+  "odds_taken": 6.6,
+  "taken_at": "2026-12-16T22:25:38Z",
+  "commence_time": "2026-12-19T22:00:00Z"
+ },
+ {
+  "id": "827c86031be3d3944d169edebacfaad0|h2h|Andreeas Binder|None",
+  "event_id": "827c86031be3d3944d169edebacfaad0",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Abdoul Abdouraguimov – Andreeas Binder",
+  "market": "h2h",
+  "selection": "Andreeas Binder",
+  "point": null,
+  "odds_taken": 4.25,
+  "taken_at": "2026-12-16T22:25:38Z",
+  "commence_time": "2026-12-19T15:00:00Z"
+ },
+ {
+  "id": "7d39b234b628dfa2dccfaac2ffe5ad2c|h2h|Ilian Bouafia|None",
+  "event_id": "7d39b234b628dfa2dccfaac2ffe5ad2c",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Fabian Edwards – Ilian Bouafia",
+  "market": "h2h",
+  "selection": "Ilian Bouafia",
+  "point": null,
+  "odds_taken": 3.11,
+  "taken_at": "2026-12-16T22:25:38Z",
+  "commence_time": "2026-12-19T15:00:00Z"
+ },
+ {
+  "id": "2d35573021ca035b35bd0414818bedd9|h2h|Phoenix Suns|None",
+  "event_id": "2d35573021ca035b35bd0414818bedd9",
+  "sport_key": "basketball_nba",
+  "label": "Detroit Pistons – Phoenix Suns",
+  "market": "h2h",
+  "selection": "Phoenix Suns",
+  "point": null,
+  "odds_taken": 2.88,
+  "taken_at": "2026-12-16T22:25:38Z",
+  "commence_time": "2026-12-17T00:10:00Z"
+ },
+ {
+  "id": "f8d29ade3d52ee1c0cf48810f2143ba7|h2h|Alex Lohore|None",
+  "event_id": "f8d29ade3d52ee1c0cf48810f2143ba7",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Oualy Tandia – Alex Lohore",
+  "market": "h2h",
+  "selection": "Alex Lohore",
+  "point": null,
+  "odds_taken": 2.86,
+  "taken_at": "2026-12-16T22:25:38Z",
+  "commence_time": "2026-12-19T15:00:00Z"
+ },
+ {
+  "id": "b857ec611e5bcede079ed808e01ddc22|h2h|Parma|None",
+  "event_id": "b857ec611e5bcede079ed808e01ddc22",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Sassuolo – Parma",
+  "market": "h2h",
+  "selection": "Parma",
+  "point": null,
+  "odds_taken": 4.53,
+  "taken_at": "2026-12-16T22:25:38Z",
+  "commence_time": "2026-12-19T14:00:00Z"
  }
 ]

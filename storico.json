@@ -2616,5 +2616,82 @@
   "p": 17.9,
   "conf": 25,
   "time": "2026-12-17T00:10:00Z"
+ },
+ {
+  "id": "acd153129308ebf0636ee9f5f501fb72",
+  "ts": "2026-12-16T22:25:37.136651+00:00",
+  "match": "Indiana Pacers – Golden State Warriors",
+  "league": "NBA",
+  "pick": "Golden State Warriors",
+  "odds": 3.3,
+  "p": 34.7,
+  "conf": 48,
+  "time": "2026-12-17T00:10:00Z"
+ },
+ {
+  "id": "171aba127aaad3dcbe32a02fc194eb32",
+  "ts": "2026-12-16T22:25:37.136651+00:00",
+  "match": "Philadelphia Eagles – Seattle Seahawks",
+  "league": "NFL",
+  "pick": "Philadelphia Eagles",
+  "odds": 6.6,
+  "p": 17.6,
+  "conf": 34,
+  "time": "2026-12-19T22:00:00Z"
+ },
+ {
+  "id": "827c86031be3d3944d169edebacfaad0",
+  "ts": "2026-12-16T22:25:37.136651+00:00",
+  "match": "Abdoul Abdouraguimov – Andreeas Binder",
+  "league": "UFC",
+  "pick": "Andreeas Binder",
+  "odds": 4.25,
+  "p": 25.9,
+  "conf": 41,
+  "time": "2026-12-19T15:00:00Z"
+ },
+ {
+  "id": "7d39b234b628dfa2dccfaac2ffe5ad2c",
+  "ts": "2026-12-16T22:25:37.136651+00:00",
+  "match": "Fabian Edwards – Ilian Bouafia",
+  "league": "UFC",
+  "pick": "Ilian Bouafia",
+  "odds": 3.11,
+  "p": 33.2,
+  "conf": 33,
+  "time": "2026-12-19T15:00:00Z"
+ },
+ {
+  "id": "2d35573021ca035b35bd0414818bedd9",
+  "ts": "2026-12-16T22:25:37.136651+00:00",
+  "match": "Detroit Pistons – Phoenix Suns",
+  "league": "NBA",
+  "pick": "Phoenix Suns",
+  "odds": 2.88,
+  "p": 35.7,
+  "conf": 34,
+  "time": "2026-12-17T00:10:00Z"
+ },
+ {
+  "id": "f8d29ade3d52ee1c0cf48810f2143ba7",
+  "ts": "2026-12-16T22:25:37.136651+00:00",
+  "match": "Oualy Tandia – Alex Lohore",
+  "league": "UFC",
+  "pick": "Alex Lohore",
+  "odds": 2.86,
+  "p": 35.8,
+  "conf": 34,
+  "time": "2026-12-19T15:00:00Z"
+ },
+ {
+  "id": "b857ec611e5bcede079ed808e01ddc22",
+  "ts": "2026-12-16T22:25:37.136651+00:00",
+  "match": "Sassuolo – Parma",
+  "league": "Serie A",
+  "pick": "Parma",
+  "odds": 4.53,
+  "p": 22.6,
+  "conf": 23,
+  "time": "2026-12-19T14:00:00Z"
  }
 ]
