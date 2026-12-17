@@ -2704,5 +2704,38 @@
   "p": 23.6,
   "conf": 27,
   "time": "2026-12-19T19:45:00Z"
+ },
+ {
+  "id": "e00b62b544ba4129ded230c9b0070d16",
+  "ts": "2026-12-17T19:26:02.270135+00:00",
+  "match": "Torino – Cagliari",
+  "league": "Serie A",
+  "pick": "Draw",
+  "odds": 3.5,
+  "p": 30.1,
+  "conf": 35,
+  "time": "2026-12-20T14:00:00Z"
+ },
+ {
+  "id": "2876473402d898662157c4c2fbf7a033",
+  "ts": "2026-12-17T19:26:02.270135+00:00",
+  "match": "Genoa – Udinese",
+  "league": "Serie A",
+  "pick": "Draw",
+  "odds": 3.31,
+  "p": 31.7,
+  "conf": 35,
+  "time": "2026-12-20T17:00:00Z"
+ },
+ {
+  "id": "a59c135ff20f24b122d68dc19653f8b5",
+  "ts": "2026-12-17T19:26:02.270135+00:00",
+  "match": "Frosinone – Lazio",
+  "league": "Serie A",
+  "pick": "Lazio",
+  "odds": 2.22,
+  "p": 46.2,
+  "conf": 42,
+  "time": "2026-12-18T17:30:00Z"
  }
 ]

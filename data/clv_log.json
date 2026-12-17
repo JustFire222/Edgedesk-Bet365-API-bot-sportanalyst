@@ -3214,5 +3214,41 @@
   "odds_taken": 4.4,
   "taken_at": "2026-12-17T13:51:43Z",
   "commence_time": "2026-12-19T19:45:00Z"
+ },
+ {
+  "id": "e00b62b544ba4129ded230c9b0070d16|h2h|Draw|None",
+  "event_id": "e00b62b544ba4129ded230c9b0070d16",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Torino – Cagliari",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 3.5,
+  "taken_at": "2026-12-17T19:26:03Z",
+  "commence_time": "2026-12-20T14:00:00Z"
+ },
+ {
+  "id": "2876473402d898662157c4c2fbf7a033|h2h|Draw|None",
+  "event_id": "2876473402d898662157c4c2fbf7a033",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Genoa – Udinese",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 3.31,
+  "taken_at": "2026-12-17T19:26:03Z",
+  "commence_time": "2026-12-20T17:00:00Z"
+ },
+ {
+  "id": "a59c135ff20f24b122d68dc19653f8b5|h2h|Lazio|None",
+  "event_id": "a59c135ff20f24b122d68dc19653f8b5",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Frosinone – Lazio",
+  "market": "h2h",
+  "selection": "Lazio",
+  "point": null,
+  "odds_taken": 2.22,
+  "taken_at": "2026-12-17T19:26:03Z",
+  "commence_time": "2026-12-18T17:30:00Z"
  }
 ]
