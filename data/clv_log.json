@@ -3202,5 +3202,17 @@
   "odds_taken": 4.53,
   "taken_at": "2026-12-16T22:25:38Z",
   "commence_time": "2026-12-19T14:00:00Z"
+ },
+ {
+  "id": "609b2e14389497dc5d19d823b8afba64|h2h|Juventus|None",
+  "event_id": "609b2e14389497dc5d19d823b8afba64",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "AS Roma – Juventus",
+  "market": "h2h",
+  "selection": "Juventus",
+  "point": null,
+  "odds_taken": 4.4,
+  "taken_at": "2026-12-17T13:51:43Z",
+  "commence_time": "2026-12-19T19:45:00Z"
  }
 ]
