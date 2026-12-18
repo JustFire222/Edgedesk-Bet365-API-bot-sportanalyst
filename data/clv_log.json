@@ -3382,5 +3382,17 @@
   "odds_taken": 6.6,
   "taken_at": "2026-12-18T13:28:15Z",
   "commence_time": "2026-12-18T19:45:00Z"
+ },
+ {
+  "id": "289f751f39fdc169b7f561f73c13c116|h2h|Memphis Grizzlies|None",
+  "event_id": "289f751f39fdc169b7f561f73c13c116",
+  "sport_key": "basketball_nba",
+  "label": "Memphis Grizzlies – Houston Rockets",
+  "market": "h2h",
+  "selection": "Memphis Grizzlies",
+  "point": null,
+  "odds_taken": 2.96,
+  "taken_at": "2026-12-18T19:20:47Z",
+  "commence_time": "2026-12-19T01:10:00Z"
  }
 ]

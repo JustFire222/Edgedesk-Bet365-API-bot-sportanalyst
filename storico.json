@@ -2858,5 +2858,16 @@
   "p": 15.6,
   "conf": 19,
   "time": "2026-12-18T19:45:00Z"
+ },
+ {
+  "id": "289f751f39fdc169b7f561f73c13c116",
+  "ts": "2026-12-18T19:20:46.074636+00:00",
+  "match": "Memphis Grizzlies – Houston Rockets",
+  "league": "NBA",
+  "pick": "Memphis Grizzlies",
+  "odds": 2.96,
+  "p": 35.0,
+  "conf": 35,
+  "time": "2026-12-19T01:10:00Z"
  }
 ]
