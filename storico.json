@@ -2737,5 +2737,126 @@
   "p": 46.2,
   "conf": 42,
   "time": "2026-12-18T17:30:00Z"
+ },
+ {
+  "id": "f8d1f260b9ff6b176b16106428da0105",
+  "ts": "2026-12-18T13:28:13.878001+00:00",
+  "match": "Boston Celtics – Utah Jazz",
+  "league": "NBA",
+  "pick": "Utah Jazz",
+  "odds": 6.4,
+  "p": 17.3,
+  "conf": 34,
+  "time": "2026-12-19T00:40:00Z"
+ },
+ {
+  "id": "29e4766ce10a58ce47c86c23243d6916",
+  "ts": "2026-12-18T13:28:13.878001+00:00",
+  "match": "San Antonio Spurs – Chicago Bulls",
+  "league": "NBA",
+  "pick": "Chicago Bulls",
+  "odds": 6.1,
+  "p": 17.7,
+  "conf": 30,
+  "time": "2026-12-19T01:10:00Z"
+ },
+ {
+  "id": "337a082604acb078e9485c194fca3c0f",
+  "ts": "2026-12-18T13:28:13.878001+00:00",
+  "match": "Miami Heat – Los Angeles Clippers",
+  "league": "NBA",
+  "pick": "Los Angeles Clippers",
+  "odds": 5.1,
+  "p": 20.7,
+  "conf": 28,
+  "time": "2026-12-19T00:10:00Z"
+ },
+ {
+  "id": "ec59d150632cfc9bad431464a3499e16",
+  "ts": "2026-12-18T13:28:13.878001+00:00",
+  "match": "New Orleans Pelicans – Sacramento Kings",
+  "league": "NBA",
+  "pick": "Sacramento Kings",
+  "odds": 3.8,
+  "p": 27.3,
+  "conf": 30,
+  "time": "2026-12-19T01:10:00Z"
+ },
+ {
+  "id": "552b63b2a82982737926242c050629ef",
+  "ts": "2026-12-18T13:28:13.878001+00:00",
+  "match": "Atalanta BC – Napoli",
+  "league": "Serie A",
+  "pick": "Atalanta BC",
+  "odds": 2.66,
+  "p": 38.7,
+  "conf": 37,
+  "time": "2026-12-20T19:45:00Z"
+ },
+ {
+  "id": "9f507007b9c0a7082c1471a5fa841336",
+  "ts": "2026-12-18T13:28:13.878001+00:00",
+  "match": "Las Vegas Raiders – Denver Broncos",
+  "league": "NFL",
+  "pick": "Las Vegas Raiders",
+  "odds": 3.8,
+  "p": 27.3,
+  "conf": 29,
+  "time": "2026-12-20T21:25:00Z"
+ },
+ {
+  "id": "3696f180e157affafd42bcf81e2e1f5f",
+  "ts": "2026-12-18T13:28:13.878001+00:00",
+  "match": "Venezia – Monza",
+  "league": "Serie A",
+  "pick": "Draw",
+  "odds": 3.62,
+  "p": 28.5,
+  "conf": 29,
+  "time": "2026-12-20T14:00:00Z"
+ },
+ {
+  "id": "ce2e98943ea5c6540da03670737b9fd1",
+  "ts": "2026-12-18T13:28:13.878001+00:00",
+  "match": "Washington Wizards – New York Knicks",
+  "league": "NBA",
+  "pick": "Washington Wizards",
+  "odds": 3.3,
+  "p": 31.2,
+  "conf": 31,
+  "time": "2026-12-19T00:10:00Z"
+ },
+ {
+  "id": "29211b6e78461220a2833184233f70e5",
+  "ts": "2026-12-18T13:28:13.878001+00:00",
+  "match": "Houston Texans – Jacksonville Jaguars",
+  "league": "NFL",
+  "pick": "Jacksonville Jaguars",
+  "odds": 2.57,
+  "p": 39.7,
+  "conf": 36,
+  "time": "2026-12-20T18:00:00Z"
+ },
+ {
+  "id": "d635602acc416b9ef25bd0c0fa032440",
+  "ts": "2026-12-18T13:28:13.878001+00:00",
+  "match": "Milwaukee Bucks – Phoenix Suns",
+  "league": "NBA",
+  "pick": "Milwaukee Bucks",
+  "odds": 3.12,
+  "p": 32.8,
+  "conf": 31,
+  "time": "2026-12-19T01:10:00Z"
+ },
+ {
+  "id": "2d1953b6e59e78fc4fa48b33501f0ed4",
+  "ts": "2026-12-18T13:28:13.878001+00:00",
+  "match": "Lecce – Inter Milan",
+  "league": "Serie A",
+  "pick": "Draw",
+  "odds": 6.6,
+  "p": 15.6,
+  "conf": 19,
+  "time": "2026-12-18T19:45:00Z"
  }
 ]
