@@ -1320,5 +1320,10 @@
  },
  "790af233087803c297861901ffa271d7|h2h|Los Angeles Chargers|None": {
   "status": "no_close"
+ },
+ "2d1953b6e59e78fc4fa48b33501f0ed4|h2h|Draw|None": {
+  "close_prob": 0.15573,
+  "close_odds": 6.421,
+  "snap_at": "2026-12-18T19:20:31Z"
  }
 }
