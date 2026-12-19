@@ -2880,5 +2880,16 @@
   "p": 44.3,
   "conf": 41,
   "time": "2026-12-20T11:30:00Z"
+ },
+ {
+  "id": "d446ded0e7fcc5949045bfe7523bdeb0",
+  "ts": "2026-12-19T18:56:21.527464+00:00",
+  "match": "Boris Mbarga Atangana – Bryan Battle",
+  "league": "UFC",
+  "pick": "Bryan Battle",
+  "odds": 2.92,
+  "p": 34.9,
+  "conf": 32,
+  "time": "2026-12-19T20:45:00Z"
  }
 ]

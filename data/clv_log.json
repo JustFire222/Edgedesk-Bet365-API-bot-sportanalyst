@@ -3418,5 +3418,29 @@
   "odds_taken": 3.9,
   "taken_at": "2026-12-19T12:50:42Z",
   "commence_time": "2026-12-19T14:00:00Z"
+ },
+ {
+  "id": "609b2e14389497dc5d19d823b8afba64|h2h|Draw|None",
+  "event_id": "609b2e14389497dc5d19d823b8afba64",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "AS Roma – Juventus",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 3.7,
+  "taken_at": "2026-12-19T18:56:23Z",
+  "commence_time": "2026-12-19T19:45:00Z"
+ },
+ {
+  "id": "d446ded0e7fcc5949045bfe7523bdeb0|h2h|Bryan Battle|None",
+  "event_id": "d446ded0e7fcc5949045bfe7523bdeb0",
+  "sport_key": "mma_mixed_martial_arts",
+  "label": "Boris Mbarga Atangana – Bryan Battle",
+  "market": "h2h",
+  "selection": "Bryan Battle",
+  "point": null,
+  "odds_taken": 2.92,
+  "taken_at": "2026-12-19T18:56:23Z",
+  "commence_time": "2026-12-19T20:45:00Z"
  }
 ]
