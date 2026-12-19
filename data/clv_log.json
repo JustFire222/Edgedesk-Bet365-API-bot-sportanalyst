@@ -3394,5 +3394,29 @@
   "odds_taken": 2.96,
   "taken_at": "2026-12-18T19:20:47Z",
   "commence_time": "2026-12-19T01:10:00Z"
+ },
+ {
+  "id": "14c4687a6704cdfd2e1fbec6e1830d9d|h2h|Fiorentina|None",
+  "event_id": "14c4687a6704cdfd2e1fbec6e1830d9d",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Fiorentina – Bologna",
+  "market": "h2h",
+  "selection": "Fiorentina",
+  "point": null,
+  "odds_taken": 2.32,
+  "taken_at": "2026-12-19T12:50:42Z",
+  "commence_time": "2026-12-20T11:30:00Z"
+ },
+ {
+  "id": "b857ec611e5bcede079ed808e01ddc22|h2h|Draw|None",
+  "event_id": "b857ec611e5bcede079ed808e01ddc22",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Sassuolo – Parma",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 3.9,
+  "taken_at": "2026-12-19T12:50:42Z",
+  "commence_time": "2026-12-19T14:00:00Z"
  }
 ]

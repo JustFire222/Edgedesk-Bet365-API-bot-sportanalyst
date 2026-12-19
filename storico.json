@@ -2869,5 +2869,16 @@
   "p": 35.0,
   "conf": 35,
   "time": "2026-12-19T01:10:00Z"
+ },
+ {
+  "id": "14c4687a6704cdfd2e1fbec6e1830d9d",
+  "ts": "2026-12-19T12:50:41.412934+00:00",
+  "match": "Fiorentina – Bologna",
+  "league": "Serie A",
+  "pick": "Fiorentina",
+  "odds": 2.32,
+  "p": 44.3,
+  "conf": 41,
+  "time": "2026-12-20T11:30:00Z"
  }
 ]
