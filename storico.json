@@ -2891,5 +2891,104 @@
   "p": 34.9,
   "conf": 32,
   "time": "2026-12-19T20:45:00Z"
+ },
+ {
+  "id": "7368856be3f6d4491e4926d982f05ff8",
+  "ts": "2026-12-20T12:56:03.151471+00:00",
+  "match": "New Orleans Pelicans – San Antonio Spurs",
+  "league": "NBA",
+  "pick": "New Orleans Pelicans",
+  "odds": 4.6,
+  "p": 24.0,
+  "conf": 39,
+  "time": "2026-12-21T00:10:00Z"
+ },
+ {
+  "id": "b1721a91fff98ad0e9ea93c9efdff72e",
+  "ts": "2026-12-20T12:56:03.151471+00:00",
+  "match": "Milwaukee Bucks – Golden State Warriors",
+  "league": "NBA",
+  "pick": "Milwaukee Bucks",
+  "odds": 2.88,
+  "p": 36.5,
+  "conf": 40,
+  "time": "2026-12-21T01:10:00Z"
+ },
+ {
+  "id": "f619028bc3348673fa24593a827e1b4f",
+  "ts": "2026-12-20T12:56:03.151471+00:00",
+  "match": "Atlanta Hawks – Oklahoma City Thunder",
+  "league": "NBA",
+  "pick": "Atlanta Hawks",
+  "odds": 2.05,
+  "p": 50.4,
+  "conf": 47,
+  "time": "2026-12-21T00:10:00Z"
+ },
+ {
+  "id": "b6dbc24afd9de9febdc6ca54794f18b1",
+  "ts": "2026-12-20T12:56:03.151471+00:00",
+  "match": "Toronto Raptors – Houston Rockets",
+  "league": "NBA",
+  "pick": "Toronto Raptors",
+  "odds": 3.55,
+  "p": 29.5,
+  "conf": 33,
+  "time": "2026-12-20T20:40:00Z"
+ },
+ {
+  "id": "4d243c3c96b31d13fc381239e6cec042",
+  "ts": "2026-12-20T12:56:03.151471+00:00",
+  "match": "Miami Heat – Sacramento Kings",
+  "league": "NBA",
+  "pick": "Sacramento Kings",
+  "odds": 6.4,
+  "p": 16.5,
+  "conf": 24,
+  "time": "2026-12-20T23:10:00Z"
+ },
+ {
+  "id": "b2759105c27a25289ea1938f290c50fd",
+  "ts": "2026-12-20T12:56:03.151471+00:00",
+  "match": "Kansas City Chiefs – New England Patriots",
+  "league": "NFL",
+  "pick": "New England Patriots",
+  "odds": 6.2,
+  "p": 16.8,
+  "conf": 22,
+  "time": "2026-12-22T01:15:00Z"
+ },
+ {
+  "id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+  "ts": "2026-12-20T12:56:03.151471+00:00",
+  "match": "Arizona Cardinals – New York Jets",
+  "league": "NFL",
+  "pick": "Arizona Cardinals",
+  "odds": 3.0,
+  "p": 34.1,
+  "conf": 32,
+  "time": "2026-12-20T21:05:00Z"
+ },
+ {
+  "id": "5931eee49f5f2656a5344e1388a68816",
+  "ts": "2026-12-20T12:56:03.151471+00:00",
+  "match": "Washington Commanders – Atlanta Falcons",
+  "league": "NFL",
+  "pick": "Atlanta Falcons",
+  "odds": 3.3,
+  "p": 31.0,
+  "conf": 29,
+  "time": "2026-12-20T18:00:00Z"
+ },
+ {
+  "id": "63710a92da97008a76f8505525594146",
+  "ts": "2026-12-20T12:56:03.151471+00:00",
+  "match": "Cleveland Cavaliers – Utah Jazz",
+  "league": "NBA",
+  "pick": "Utah Jazz",
+  "odds": 3.55,
+  "p": 28.8,
+  "conf": 28,
+  "time": "2026-12-20T23:10:00Z"
  }
 ]

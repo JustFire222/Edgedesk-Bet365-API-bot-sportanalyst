@@ -3442,5 +3442,113 @@
   "odds_taken": 2.92,
   "taken_at": "2026-12-19T18:56:23Z",
   "commence_time": "2026-12-19T20:45:00Z"
+ },
+ {
+  "id": "7368856be3f6d4491e4926d982f05ff8|h2h|New Orleans Pelicans|None",
+  "event_id": "7368856be3f6d4491e4926d982f05ff8",
+  "sport_key": "basketball_nba",
+  "label": "New Orleans Pelicans – San Antonio Spurs",
+  "market": "h2h",
+  "selection": "New Orleans Pelicans",
+  "point": null,
+  "odds_taken": 4.6,
+  "taken_at": "2026-12-20T12:56:03Z",
+  "commence_time": "2026-12-21T00:10:00Z"
+ },
+ {
+  "id": "b1721a91fff98ad0e9ea93c9efdff72e|h2h|Milwaukee Bucks|None",
+  "event_id": "b1721a91fff98ad0e9ea93c9efdff72e",
+  "sport_key": "basketball_nba",
+  "label": "Milwaukee Bucks – Golden State Warriors",
+  "market": "h2h",
+  "selection": "Milwaukee Bucks",
+  "point": null,
+  "odds_taken": 2.88,
+  "taken_at": "2026-12-20T12:56:03Z",
+  "commence_time": "2026-12-21T01:10:00Z"
+ },
+ {
+  "id": "f619028bc3348673fa24593a827e1b4f|h2h|Atlanta Hawks|None",
+  "event_id": "f619028bc3348673fa24593a827e1b4f",
+  "sport_key": "basketball_nba",
+  "label": "Atlanta Hawks – Oklahoma City Thunder",
+  "market": "h2h",
+  "selection": "Atlanta Hawks",
+  "point": null,
+  "odds_taken": 2.05,
+  "taken_at": "2026-12-20T12:56:03Z",
+  "commence_time": "2026-12-21T00:10:00Z"
+ },
+ {
+  "id": "b6dbc24afd9de9febdc6ca54794f18b1|h2h|Toronto Raptors|None",
+  "event_id": "b6dbc24afd9de9febdc6ca54794f18b1",
+  "sport_key": "basketball_nba",
+  "label": "Toronto Raptors – Houston Rockets",
+  "market": "h2h",
+  "selection": "Toronto Raptors",
+  "point": null,
+  "odds_taken": 3.55,
+  "taken_at": "2026-12-20T12:56:03Z",
+  "commence_time": "2026-12-20T20:40:00Z"
+ },
+ {
+  "id": "4d243c3c96b31d13fc381239e6cec042|h2h|Sacramento Kings|None",
+  "event_id": "4d243c3c96b31d13fc381239e6cec042",
+  "sport_key": "basketball_nba",
+  "label": "Miami Heat – Sacramento Kings",
+  "market": "h2h",
+  "selection": "Sacramento Kings",
+  "point": null,
+  "odds_taken": 6.4,
+  "taken_at": "2026-12-20T12:56:03Z",
+  "commence_time": "2026-12-20T23:10:00Z"
+ },
+ {
+  "id": "b2759105c27a25289ea1938f290c50fd|h2h|New England Patriots|None",
+  "event_id": "b2759105c27a25289ea1938f290c50fd",
+  "sport_key": "americanfootball_nfl",
+  "label": "Kansas City Chiefs – New England Patriots",
+  "market": "h2h",
+  "selection": "New England Patriots",
+  "point": null,
+  "odds_taken": 6.2,
+  "taken_at": "2026-12-20T12:56:03Z",
+  "commence_time": "2026-12-22T01:15:00Z"
+ },
+ {
+  "id": "d8cd12e7684fa2aa39f5b188ef6e62e0|h2h|Arizona Cardinals|None",
+  "event_id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+  "sport_key": "americanfootball_nfl",
+  "label": "Arizona Cardinals – New York Jets",
+  "market": "h2h",
+  "selection": "Arizona Cardinals",
+  "point": null,
+  "odds_taken": 3.0,
+  "taken_at": "2026-12-20T12:56:03Z",
+  "commence_time": "2026-12-20T21:05:00Z"
+ },
+ {
+  "id": "5931eee49f5f2656a5344e1388a68816|h2h|Atlanta Falcons|None",
+  "event_id": "5931eee49f5f2656a5344e1388a68816",
+  "sport_key": "americanfootball_nfl",
+  "label": "Washington Commanders – Atlanta Falcons",
+  "market": "h2h",
+  "selection": "Atlanta Falcons",
+  "point": null,
+  "odds_taken": 3.3,
+  "taken_at": "2026-12-20T12:56:03Z",
+  "commence_time": "2026-12-20T18:00:00Z"
+ },
+ {
+  "id": "63710a92da97008a76f8505525594146|h2h|Utah Jazz|None",
+  "event_id": "63710a92da97008a76f8505525594146",
+  "sport_key": "basketball_nba",
+  "label": "Cleveland Cavaliers – Utah Jazz",
+  "market": "h2h",
+  "selection": "Utah Jazz",
+  "point": null,
+  "odds_taken": 3.55,
+  "taken_at": "2026-12-20T12:56:03Z",
+  "commence_time": "2026-12-20T23:10:00Z"
  }
 ]
