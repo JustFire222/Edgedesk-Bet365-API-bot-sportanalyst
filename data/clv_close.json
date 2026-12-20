@@ -1382,12 +1382,16 @@
  "29211b6e78461220a2833184233f70e5|h2h|Jacksonville Jaguars|None": {
   "close_prob": 0.34571,
   "close_odds": 2.893,
-  "snap_at": "2026-12-20T17:51:45Z"
+  "snap_at": "2026-12-20T17:51:45Z",
+  "clv": -11.15,
+  "status": "closed"
  },
  "5931eee49f5f2656a5344e1388a68816|h2h|Atlanta Falcons|None": {
   "close_prob": 0.30501,
   "close_odds": 3.279,
-  "snap_at": "2026-12-20T17:51:45Z"
+  "snap_at": "2026-12-20T17:51:45Z",
+  "clv": 0.65,
+  "status": "closed"
  },
  "e00b62b544ba4129ded230c9b0070d16|h2h|Draw|None": {
   "status": "no_close"
@@ -1396,6 +1400,14 @@
   "status": "no_close"
  },
  "14c4687a6704cdfd2e1fbec6e1830d9d|h2h|Fiorentina|None": {
+  "status": "no_close"
+ },
+ "d8cd12e7684fa2aa39f5b188ef6e62e0|h2h|Arizona Cardinals|None": {
+  "close_prob": 0.34965,
+  "close_odds": 2.86,
+  "snap_at": "2026-12-20T20:49:27Z"
+ },
+ "2876473402d898662157c4c2fbf7a033|h2h|Draw|None": {
   "status": "no_close"
  }
 }
