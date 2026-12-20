@@ -3550,5 +3550,29 @@
   "odds_taken": 3.55,
   "taken_at": "2026-12-20T12:56:03Z",
   "commence_time": "2026-12-20T23:10:00Z"
+ },
+ {
+  "id": "e58faf763286daa4529f08c169a0f70a|h2h|Detroit Pistons|None",
+  "event_id": "e58faf763286daa4529f08c169a0f70a",
+  "sport_key": "basketball_nba",
+  "label": "Boston Celtics – Detroit Pistons",
+  "market": "h2h",
+  "selection": "Detroit Pistons",
+  "point": null,
+  "odds_taken": 4.2,
+  "taken_at": "2026-12-20T18:57:05Z",
+  "commence_time": "2026-12-21T01:10:00Z"
+ },
+ {
+  "id": "552b63b2a82982737926242c050629ef|h2h|Draw|None",
+  "event_id": "552b63b2a82982737926242c050629ef",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Atalanta BC – Napoli",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 4.0,
+  "taken_at": "2026-12-20T18:57:05Z",
+  "commence_time": "2026-12-20T19:45:00Z"
  }
 ]
