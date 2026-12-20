@@ -1405,9 +1405,30 @@
  "d8cd12e7684fa2aa39f5b188ef6e62e0|h2h|Arizona Cardinals|None": {
   "close_prob": 0.34965,
   "close_odds": 2.86,
-  "snap_at": "2026-12-20T20:49:27Z"
+  "snap_at": "2026-12-20T20:49:27Z",
+  "clv": 4.9,
+  "status": "closed"
  },
  "2876473402d898662157c4c2fbf7a033|h2h|Draw|None": {
+  "status": "no_close"
+ },
+ "7368856be3f6d4491e4926d982f05ff8|h2h|New Orleans Pelicans|None": {
+  "close_prob": 0.22085,
+  "close_odds": 4.528,
+  "snap_at": "2026-12-20T23:56:29Z"
+ },
+ "f619028bc3348673fa24593a827e1b4f|h2h|Atlanta Hawks|None": {
+  "close_prob": 0.50255,
+  "close_odds": 1.99,
+  "snap_at": "2026-12-20T23:56:29Z"
+ },
+ "552b63b2a82982737926242c050629ef|h2h|Atalanta BC|None": {
+  "status": "no_close"
+ },
+ "b6dbc24afd9de9febdc6ca54794f18b1|h2h|Toronto Raptors|None": {
+  "status": "no_close"
+ },
+ "552b63b2a82982737926242c050629ef|h2h|Draw|None": {
   "status": "no_close"
  }
 }
