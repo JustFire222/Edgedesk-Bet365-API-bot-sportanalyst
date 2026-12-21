@@ -1415,12 +1415,16 @@
  "7368856be3f6d4491e4926d982f05ff8|h2h|New Orleans Pelicans|None": {
   "close_prob": 0.22085,
   "close_odds": 4.528,
-  "snap_at": "2026-12-20T23:56:29Z"
+  "snap_at": "2026-12-20T23:56:29Z",
+  "clv": 1.59,
+  "status": "closed"
  },
  "f619028bc3348673fa24593a827e1b4f|h2h|Atlanta Hawks|None": {
   "close_prob": 0.50255,
   "close_odds": 1.99,
-  "snap_at": "2026-12-20T23:56:29Z"
+  "snap_at": "2026-12-20T23:56:29Z",
+  "clv": 3.02,
+  "status": "closed"
  },
  "552b63b2a82982737926242c050629ef|h2h|Atalanta BC|None": {
   "status": "no_close"
@@ -1429,6 +1433,15 @@
   "status": "no_close"
  },
  "552b63b2a82982737926242c050629ef|h2h|Draw|None": {
+  "status": "no_close"
+ },
+ "9f507007b9c0a7082c1471a5fa841336|h2h|Las Vegas Raiders|None": {
+  "status": "no_close"
+ },
+ "4d243c3c96b31d13fc381239e6cec042|h2h|Sacramento Kings|None": {
+  "status": "no_close"
+ },
+ "63710a92da97008a76f8505525594146|h2h|Utah Jazz|None": {
   "status": "no_close"
  }
 }
