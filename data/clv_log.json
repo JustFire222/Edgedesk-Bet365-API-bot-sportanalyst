@@ -3574,5 +3574,41 @@
   "odds_taken": 4.0,
   "taken_at": "2026-12-20T18:57:05Z",
   "commence_time": "2026-12-20T19:45:00Z"
+ },
+ {
+  "id": "cb8922b3ac0e004b0dbf29e5bf98509e|h2h|Sacramento Kings|None",
+  "event_id": "cb8922b3ac0e004b0dbf29e5bf98509e",
+  "sport_key": "basketball_nba",
+  "label": "Orlando Magic – Sacramento Kings",
+  "market": "h2h",
+  "selection": "Sacramento Kings",
+  "point": null,
+  "odds_taken": 5.3,
+  "taken_at": "2026-12-21T16:22:22Z",
+  "commence_time": "2026-12-22T00:10:00Z"
+ },
+ {
+  "id": "483be8704eeb3002663fd426b539bc84|h2h|Indiana Pacers|None",
+  "event_id": "483be8704eeb3002663fd426b539bc84",
+  "sport_key": "basketball_nba",
+  "label": "Los Angeles Lakers – Indiana Pacers",
+  "market": "h2h",
+  "selection": "Indiana Pacers",
+  "point": null,
+  "odds_taken": 4.6,
+  "taken_at": "2026-12-21T16:22:22Z",
+  "commence_time": "2026-12-22T03:10:00Z"
+ },
+ {
+  "id": "f5a5219eab1cc44727004fe2bbc4ea22|h2h|Phoenix Suns|None",
+  "event_id": "f5a5219eab1cc44727004fe2bbc4ea22",
+  "sport_key": "basketball_nba",
+  "label": "Minnesota Timberwolves – Phoenix Suns",
+  "market": "h2h",
+  "selection": "Phoenix Suns",
+  "point": null,
+  "odds_taken": 3.85,
+  "taken_at": "2026-12-21T16:22:22Z",
+  "commence_time": "2026-12-22T01:10:00Z"
  }
 ]

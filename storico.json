@@ -3001,5 +3001,38 @@
   "p": 24.9,
   "conf": 29,
   "time": "2026-12-21T01:10:00Z"
+ },
+ {
+  "id": "cb8922b3ac0e004b0dbf29e5bf98509e",
+  "ts": "2026-12-21T16:22:21.486557+00:00",
+  "match": "Orlando Magic – Sacramento Kings",
+  "league": "NBA",
+  "pick": "Sacramento Kings",
+  "odds": 5.3,
+  "p": 20.3,
+  "conf": 31,
+  "time": "2026-12-22T00:10:00Z"
+ },
+ {
+  "id": "483be8704eeb3002663fd426b539bc84",
+  "ts": "2026-12-21T16:22:21.486557+00:00",
+  "match": "Los Angeles Lakers – Indiana Pacers",
+  "league": "NBA",
+  "pick": "Indiana Pacers",
+  "odds": 4.6,
+  "p": 22.8,
+  "conf": 28,
+  "time": "2026-12-22T03:10:00Z"
+ },
+ {
+  "id": "f5a5219eab1cc44727004fe2bbc4ea22",
+  "ts": "2026-12-21T16:22:21.486557+00:00",
+  "match": "Minnesota Timberwolves – Phoenix Suns",
+  "league": "NBA",
+  "pick": "Phoenix Suns",
+  "odds": 3.85,
+  "p": 26.9,
+  "conf": 28,
+  "time": "2026-12-22T01:10:00Z"
  }
 ]
