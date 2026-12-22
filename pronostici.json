@@ -1,55 +1,6 @@
 {
- "updated": "2026-12-22T14:40:54.836666+00:00",
- "picks": [
-  {
-   "id": "579feb8412bfc62b1689f8f81b86796d",
-   "market": "h2h",
-   "selection": "Dallas Mavericks",
-   "point": null,
-   "league": "NBA",
-   "match": "Golden State Warriors – Dallas Mavericks",
-   "time": "2026-12-23T03:40:00Z",
-   "pick": "Dallas Mavericks",
-   "odds": 2.45,
-   "book": "Unibet Se",
-   "p": 42.1,
-   "conf": 40,
-   "probs": [
-    [
-     "Golden State Warriors",
-     58
-    ],
-    [
-     "Dallas Mavericks",
-     42
-    ]
-   ],
-   "strategy": "Singola a stake ridotto o gamba di combo.",
-   "insight": "Quota migliore 2.45 contro probabilità stimata 42.1% (Pinnacle): EV +3.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
-   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
-   "sources": [
-    [
-     "The Odds API",
-     "https://the-odds-api.com"
-    ],
-    [
-     "NBA Stats",
-     "https://www.nba.com/stats"
-    ],
-    [
-     "ESPN injuries",
-     "https://www.espn.com/nba/injuries"
-    ]
-   ],
-   "home": "Golden State Warriors",
-   "away": "Dallas Mavericks",
-   "sport_key": "basketball_nba",
-   "logos": [
-    null,
-    null
-   ]
-  }
- ],
+ "updated": "2026-12-22T20:36:41.688843+00:00",
+ "picks": [],
  "combos": [],
  "boosts": [],
  "partite": [],
@@ -65,7 +16,7 @@
    "pick": "Houston Texans",
    "odds": 1.32,
    "book": "Matchbook",
-   "p": 75.3,
+   "p": 75.4,
    "conf": 59,
    "probs": [
     [
@@ -78,7 +29,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.32 contro probabilità stimata 75.3% (Pinnacle): EV -0.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.32 contro probabilità stimata 75.4% (Pinnacle): EV -0.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -96,6 +47,102 @@
    ],
    "home": "Philadelphia Eagles",
    "away": "Houston Texans",
+   "sport_key": "americanfootball_nfl",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "d60e7fc0690e4dff121a086395e24de4",
+   "market": "h2h",
+   "selection": "Boston Celtics",
+   "point": null,
+   "league": "NBA",
+   "match": "Boston Celtics – Miami Heat",
+   "time": "2026-12-25T19:30:00Z",
+   "pick": "Boston Celtics",
+   "odds": 1.47,
+   "book": "Onexbet",
+   "p": 66.4,
+   "conf": 48,
+   "probs": [
+    [
+     "Boston Celtics",
+     66
+    ],
+    [
+     "Miami Heat",
+     34
+    ]
+   ],
+   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
+   "insight": "Quota migliore 1.47 contro probabilità stimata 66.4% (media di 14 book): EV -2.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "NBA Stats",
+     "https://www.nba.com/stats"
+    ],
+    [
+     "ESPN injuries",
+     "https://www.espn.com/nba/injuries"
+    ]
+   ],
+   "home": "Boston Celtics",
+   "away": "Miami Heat",
+   "sport_key": "basketball_nba",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "2828c07018dfafbe96aba205809cc7ac",
+   "market": "h2h",
+   "selection": "Chicago Bears",
+   "point": null,
+   "league": "NFL",
+   "match": "Chicago Bears – Green Bay Packers",
+   "time": "2026-12-25T18:00:00Z",
+   "pick": "Chicago Bears",
+   "odds": 1.54,
+   "book": "Matchbook",
+   "p": 63.9,
+   "conf": 48,
+   "probs": [
+    [
+     "Chicago Bears",
+     64
+    ],
+    [
+     "Green Bay Packers",
+     36
+    ]
+   ],
+   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
+   "insight": "Quota migliore 1.54 contro probabilità stimata 63.9% (Pinnacle): EV -1.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "Pro Football Reference",
+     "https://www.pro-football-reference.com/"
+    ],
+    [
+     "ESPN injuries",
+     "https://www.espn.com/nfl/injuries"
+    ]
+   ],
+   "home": "Chicago Bears",
+   "away": "Green Bay Packers",
    "sport_key": "americanfootball_nfl",
    "logos": [
     null,
