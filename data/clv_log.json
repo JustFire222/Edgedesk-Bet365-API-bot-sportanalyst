@@ -3610,5 +3610,17 @@
   "odds_taken": 3.85,
   "taken_at": "2026-12-21T16:22:22Z",
   "commence_time": "2026-12-22T01:10:00Z"
+ },
+ {
+  "id": "579feb8412bfc62b1689f8f81b86796d|h2h|Dallas Mavericks|None",
+  "event_id": "579feb8412bfc62b1689f8f81b86796d",
+  "sport_key": "basketball_nba",
+  "label": "Golden State Warriors – Dallas Mavericks",
+  "market": "h2h",
+  "selection": "Dallas Mavericks",
+  "point": null,
+  "odds_taken": 2.45,
+  "taken_at": "2026-12-22T14:40:55Z",
+  "commence_time": "2026-12-23T03:40:00Z"
  }
 ]
