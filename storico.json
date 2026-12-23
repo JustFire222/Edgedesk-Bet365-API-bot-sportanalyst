@@ -3111,5 +3111,60 @@
   "p": 29.2,
   "conf": 30,
   "time": "2026-12-25T22:00:00Z"
+ },
+ {
+  "id": "a215e7359254ae74596ad8c6867202ab",
+  "ts": "2026-12-23T20:16:39.456880+00:00",
+  "match": "Milwaukee Bucks – Minnesota Timberwolves",
+  "league": "NBA",
+  "pick": "Milwaukee Bucks",
+  "odds": 5.3,
+  "p": 20.9,
+  "conf": 37,
+  "time": "2026-12-24T01:10:00Z"
+ },
+ {
+  "id": "d60e7fc0690e4dff121a086395e24de4",
+  "ts": "2026-12-23T20:16:39.456880+00:00",
+  "match": "Boston Celtics – Miami Heat",
+  "league": "NBA",
+  "pick": "Miami Heat",
+  "odds": 3.16,
+  "p": 33.3,
+  "conf": 37,
+  "time": "2026-12-25T19:30:00Z"
+ },
+ {
+  "id": "7ad4333a30fe80a84de777d5dd36bf15",
+  "ts": "2026-12-23T20:16:39.456880+00:00",
+  "match": "Sacramento Kings – Dallas Mavericks",
+  "league": "NBA",
+  "pick": "Sacramento Kings",
+  "odds": 3.6,
+  "p": 28.9,
+  "conf": 31,
+  "time": "2026-12-24T03:10:00Z"
+ },
+ {
+  "id": "69f628aec5d6e8c8d01f3ed078188c6e",
+  "ts": "2026-12-23T20:16:39.456880+00:00",
+  "match": "Boston Celtics – Portland Trail Blazers",
+  "league": "NBA",
+  "pick": "Portland Trail Blazers",
+  "odds": 4.9,
+  "p": 21.1,
+  "conf": 24,
+  "time": "2026-12-24T00:40:00Z"
+ },
+ {
+  "id": "f566c9b3cf70295263ff224411c34bfb",
+  "ts": "2026-12-23T20:16:39.456880+00:00",
+  "match": "Memphis Grizzlies – Toronto Raptors",
+  "league": "NBA",
+  "pick": "Toronto Raptors",
+  "odds": 3.2,
+  "p": 31.9,
+  "conf": 30,
+  "time": "2026-12-24T01:10:00Z"
  }
 ]
