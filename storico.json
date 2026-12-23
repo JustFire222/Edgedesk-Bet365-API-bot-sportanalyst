@@ -3045,5 +3045,71 @@
   "p": 42.1,
   "conf": 40,
   "time": "2026-12-23T03:40:00Z"
+ },
+ {
+  "id": "b1e9a52f3e419403923222a22a6927ad",
+  "ts": "2026-12-23T14:27:50.648796+00:00",
+  "match": "Brooklyn Nets – San Antonio Spurs",
+  "league": "NBA",
+  "pick": "Brooklyn Nets",
+  "odds": 5.6,
+  "p": 19.7,
+  "conf": 36,
+  "time": "2026-12-24T00:40:00Z"
+ },
+ {
+  "id": "eb98535bebbe883e46240dc1f45a5edb",
+  "ts": "2026-12-23T14:27:50.648796+00:00",
+  "match": "Washington Wizards – Cleveland Cavaliers",
+  "league": "NBA",
+  "pick": "Washington Wizards",
+  "odds": 3.6,
+  "p": 29.0,
+  "conf": 32,
+  "time": "2026-12-24T00:10:00Z"
+ },
+ {
+  "id": "affeb76a197c29ca2f630ff87615cc1b",
+  "ts": "2026-12-23T14:27:50.648796+00:00",
+  "match": "Miami Heat – Chicago Bulls",
+  "league": "NBA",
+  "pick": "Chicago Bulls",
+  "odds": 4.12,
+  "p": 25.4,
+  "conf": 30,
+  "time": "2026-12-24T00:40:00Z"
+ },
+ {
+  "id": "338167cb668384462a7a143b13009b8f",
+  "ts": "2026-12-23T14:27:50.648796+00:00",
+  "match": "Orlando Magic – Charlotte Hornets",
+  "league": "NBA",
+  "pick": "Charlotte Hornets",
+  "odds": 2.5,
+  "p": 41.2,
+  "conf": 39,
+  "time": "2026-12-24T00:10:00Z"
+ },
+ {
+  "id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
+  "ts": "2026-12-23T14:27:50.648796+00:00",
+  "match": "New York Knicks – Utah Jazz",
+  "league": "NBA",
+  "pick": "Utah Jazz",
+  "odds": 3.35,
+  "p": 30.9,
+  "conf": 31,
+  "time": "2026-12-24T00:40:00Z"
+ },
+ {
+  "id": "dfd908bad3a3bfcae9e08bf128273b18",
+  "ts": "2026-12-23T14:27:50.648796+00:00",
+  "match": "Los Angeles Lakers – Philadelphia 76ers",
+  "league": "NBA",
+  "pick": "Philadelphia 76ers",
+  "odds": 3.54,
+  "p": 29.2,
+  "conf": 30,
+  "time": "2026-12-25T22:00:00Z"
  }
 ]

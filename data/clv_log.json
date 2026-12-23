@@ -3622,5 +3622,77 @@
   "odds_taken": 2.45,
   "taken_at": "2026-12-22T14:40:55Z",
   "commence_time": "2026-12-23T03:40:00Z"
+ },
+ {
+  "id": "b1e9a52f3e419403923222a22a6927ad|h2h|Brooklyn Nets|None",
+  "event_id": "b1e9a52f3e419403923222a22a6927ad",
+  "sport_key": "basketball_nba",
+  "label": "Brooklyn Nets – San Antonio Spurs",
+  "market": "h2h",
+  "selection": "Brooklyn Nets",
+  "point": null,
+  "odds_taken": 5.6,
+  "taken_at": "2026-12-23T14:27:52Z",
+  "commence_time": "2026-12-24T00:40:00Z"
+ },
+ {
+  "id": "eb98535bebbe883e46240dc1f45a5edb|h2h|Washington Wizards|None",
+  "event_id": "eb98535bebbe883e46240dc1f45a5edb",
+  "sport_key": "basketball_nba",
+  "label": "Washington Wizards – Cleveland Cavaliers",
+  "market": "h2h",
+  "selection": "Washington Wizards",
+  "point": null,
+  "odds_taken": 3.6,
+  "taken_at": "2026-12-23T14:27:52Z",
+  "commence_time": "2026-12-24T00:10:00Z"
+ },
+ {
+  "id": "affeb76a197c29ca2f630ff87615cc1b|h2h|Chicago Bulls|None",
+  "event_id": "affeb76a197c29ca2f630ff87615cc1b",
+  "sport_key": "basketball_nba",
+  "label": "Miami Heat – Chicago Bulls",
+  "market": "h2h",
+  "selection": "Chicago Bulls",
+  "point": null,
+  "odds_taken": 4.12,
+  "taken_at": "2026-12-23T14:27:52Z",
+  "commence_time": "2026-12-24T00:40:00Z"
+ },
+ {
+  "id": "338167cb668384462a7a143b13009b8f|h2h|Charlotte Hornets|None",
+  "event_id": "338167cb668384462a7a143b13009b8f",
+  "sport_key": "basketball_nba",
+  "label": "Orlando Magic – Charlotte Hornets",
+  "market": "h2h",
+  "selection": "Charlotte Hornets",
+  "point": null,
+  "odds_taken": 2.5,
+  "taken_at": "2026-12-23T14:27:52Z",
+  "commence_time": "2026-12-24T00:10:00Z"
+ },
+ {
+  "id": "f1da6293477b9faa2c3a31ffa5fbf3f4|h2h|Utah Jazz|None",
+  "event_id": "f1da6293477b9faa2c3a31ffa5fbf3f4",
+  "sport_key": "basketball_nba",
+  "label": "New York Knicks – Utah Jazz",
+  "market": "h2h",
+  "selection": "Utah Jazz",
+  "point": null,
+  "odds_taken": 3.35,
+  "taken_at": "2026-12-23T14:27:52Z",
+  "commence_time": "2026-12-24T00:40:00Z"
+ },
+ {
+  "id": "dfd908bad3a3bfcae9e08bf128273b18|h2h|Philadelphia 76ers|None",
+  "event_id": "dfd908bad3a3bfcae9e08bf128273b18",
+  "sport_key": "basketball_nba",
+  "label": "Los Angeles Lakers – Philadelphia 76ers",
+  "market": "h2h",
+  "selection": "Philadelphia 76ers",
+  "point": null,
+  "odds_taken": 3.54,
+  "taken_at": "2026-12-23T14:27:52Z",
+  "commence_time": "2026-12-25T22:00:00Z"
  }
 ]
