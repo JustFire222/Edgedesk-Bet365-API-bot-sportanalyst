@@ -3166,5 +3166,71 @@
   "p": 31.9,
   "conf": 30,
   "time": "2026-12-24T01:10:00Z"
+ },
+ {
+  "id": "85a2379bc49135f2759709e55af0c4c6",
+  "ts": "2026-12-24T14:28:53.033891+00:00",
+  "match": "Golden State Warriors – Denver Nuggets",
+  "league": "NBA",
+  "pick": "Golden State Warriors",
+  "odds": 2.61,
+  "p": 40.8,
+  "conf": 46,
+  "time": "2026-12-26T03:30:00Z"
+ },
+ {
+  "id": "ca8982dccb6c3ae01525800317287f02",
+  "ts": "2026-12-24T14:28:53.033891+00:00",
+  "match": "Indianapolis Colts – Cincinnati Bengals",
+  "league": "NFL",
+  "pick": "Indianapolis Colts",
+  "odds": 4.4,
+  "p": 23.9,
+  "conf": 30,
+  "time": "2026-12-26T21:30:00Z"
+ },
+ {
+  "id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+  "ts": "2026-12-24T14:28:53.033891+00:00",
+  "match": "Seattle Seahawks – Los Angeles Rams",
+  "league": "NFL",
+  "pick": "Los Angeles Rams",
+  "odds": 2.82,
+  "p": 36.6,
+  "conf": 36,
+  "time": "2026-12-26T01:15:00Z"
+ },
+ {
+  "id": "2b7218aa25cf98318a40e6f2469a5c5d",
+  "ts": "2026-12-24T14:28:53.033891+00:00",
+  "match": "Minnesota Timberwolves – Oklahoma City Thunder",
+  "league": "NBA",
+  "pick": "Oklahoma City Thunder",
+  "odds": 2.88,
+  "p": 35.5,
+  "conf": 33,
+  "time": "2026-12-26T01:00:00Z"
+ },
+ {
+  "id": "3f226ec5402c6ec4d84a59be80c2fa67",
+  "ts": "2026-12-24T14:28:53.033891+00:00",
+  "match": "Philadelphia Eagles – Houston Texans",
+  "league": "NFL",
+  "pick": "Philadelphia Eagles",
+  "odds": 4.0,
+  "p": 25.7,
+  "conf": 26,
+  "time": "2026-12-25T01:15:00Z"
+ },
+ {
+  "id": "cf5cefa5556bcd0156bd394171ef6c8e",
+  "ts": "2026-12-24T14:28:53.033891+00:00",
+  "match": "Minnesota Vikings – Washington Commanders",
+  "league": "NFL",
+  "pick": "Washington Commanders",
+  "odds": 4.0,
+  "p": 25.5,
+  "conf": 25,
+  "time": "2026-12-27T01:00:00Z"
  }
 ]

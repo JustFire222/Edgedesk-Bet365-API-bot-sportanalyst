@@ -3754,5 +3754,77 @@
   "odds_taken": 3.2,
   "taken_at": "2026-12-23T20:16:40Z",
   "commence_time": "2026-12-24T01:10:00Z"
+ },
+ {
+  "id": "85a2379bc49135f2759709e55af0c4c6|h2h|Golden State Warriors|None",
+  "event_id": "85a2379bc49135f2759709e55af0c4c6",
+  "sport_key": "basketball_nba",
+  "label": "Golden State Warriors – Denver Nuggets",
+  "market": "h2h",
+  "selection": "Golden State Warriors",
+  "point": null,
+  "odds_taken": 2.61,
+  "taken_at": "2026-12-24T14:28:54Z",
+  "commence_time": "2026-12-26T03:30:00Z"
+ },
+ {
+  "id": "ca8982dccb6c3ae01525800317287f02|h2h|Indianapolis Colts|None",
+  "event_id": "ca8982dccb6c3ae01525800317287f02",
+  "sport_key": "americanfootball_nfl",
+  "label": "Indianapolis Colts – Cincinnati Bengals",
+  "market": "h2h",
+  "selection": "Indianapolis Colts",
+  "point": null,
+  "odds_taken": 4.4,
+  "taken_at": "2026-12-24T14:28:54Z",
+  "commence_time": "2026-12-26T21:30:00Z"
+ },
+ {
+  "id": "f1af9705dbd2bbe4f1555f080ad06ba2|h2h|Los Angeles Rams|None",
+  "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+  "sport_key": "americanfootball_nfl",
+  "label": "Seattle Seahawks – Los Angeles Rams",
+  "market": "h2h",
+  "selection": "Los Angeles Rams",
+  "point": null,
+  "odds_taken": 2.82,
+  "taken_at": "2026-12-24T14:28:54Z",
+  "commence_time": "2026-12-26T01:15:00Z"
+ },
+ {
+  "id": "2b7218aa25cf98318a40e6f2469a5c5d|h2h|Oklahoma City Thunder|None",
+  "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
+  "sport_key": "basketball_nba",
+  "label": "Minnesota Timberwolves – Oklahoma City Thunder",
+  "market": "h2h",
+  "selection": "Oklahoma City Thunder",
+  "point": null,
+  "odds_taken": 2.88,
+  "taken_at": "2026-12-24T14:28:54Z",
+  "commence_time": "2026-12-26T01:00:00Z"
+ },
+ {
+  "id": "3f226ec5402c6ec4d84a59be80c2fa67|h2h|Philadelphia Eagles|None",
+  "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+  "sport_key": "americanfootball_nfl",
+  "label": "Philadelphia Eagles – Houston Texans",
+  "market": "h2h",
+  "selection": "Philadelphia Eagles",
+  "point": null,
+  "odds_taken": 4.0,
+  "taken_at": "2026-12-24T14:28:54Z",
+  "commence_time": "2026-12-25T01:15:00Z"
+ },
+ {
+  "id": "cf5cefa5556bcd0156bd394171ef6c8e|h2h|Washington Commanders|None",
+  "event_id": "cf5cefa5556bcd0156bd394171ef6c8e",
+  "sport_key": "americanfootball_nfl",
+  "label": "Minnesota Vikings – Washington Commanders",
+  "market": "h2h",
+  "selection": "Washington Commanders",
+  "point": null,
+  "odds_taken": 4.0,
+  "taken_at": "2026-12-24T14:28:54Z",
+  "commence_time": "2026-12-27T01:00:00Z"
  }
 ]
