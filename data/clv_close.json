@@ -1464,5 +1464,25 @@
  },
  "579feb8412bfc62b1689f8f81b86796d|h2h|Dallas Mavericks|None": {
   "status": "no_close"
+ },
+ "b1e9a52f3e419403923222a22a6927ad|h2h|Brooklyn Nets|None": {
+  "close_prob": 0.19707,
+  "close_odds": 5.074,
+  "snap_at": "2026-12-24T00:24:17Z"
+ },
+ "affeb76a197c29ca2f630ff87615cc1b|h2h|Chicago Bulls|None": {
+  "close_prob": 0.26506,
+  "close_odds": 3.773,
+  "snap_at": "2026-12-24T00:24:17Z"
+ },
+ "f1da6293477b9faa2c3a31ffa5fbf3f4|h2h|Utah Jazz|None": {
+  "close_prob": 0.26923,
+  "close_odds": 3.714,
+  "snap_at": "2026-12-24T00:24:17Z"
+ },
+ "69f628aec5d6e8c8d01f3ed078188c6e|h2h|Portland Trail Blazers|None": {
+  "close_prob": 0.20573,
+  "close_odds": 4.861,
+  "snap_at": "2026-12-24T00:24:17Z"
  }
 }
