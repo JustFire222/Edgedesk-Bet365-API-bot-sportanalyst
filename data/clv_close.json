@@ -1468,21 +1468,44 @@
  "b1e9a52f3e419403923222a22a6927ad|h2h|Brooklyn Nets|None": {
   "close_prob": 0.19707,
   "close_odds": 5.074,
-  "snap_at": "2026-12-24T00:24:17Z"
+  "snap_at": "2026-12-24T00:24:17Z",
+  "clv": 10.36,
+  "status": "closed"
  },
  "affeb76a197c29ca2f630ff87615cc1b|h2h|Chicago Bulls|None": {
   "close_prob": 0.26506,
   "close_odds": 3.773,
-  "snap_at": "2026-12-24T00:24:17Z"
+  "snap_at": "2026-12-24T00:24:17Z",
+  "clv": 9.2,
+  "status": "closed"
  },
  "f1da6293477b9faa2c3a31ffa5fbf3f4|h2h|Utah Jazz|None": {
   "close_prob": 0.26923,
   "close_odds": 3.714,
-  "snap_at": "2026-12-24T00:24:17Z"
+  "snap_at": "2026-12-24T00:24:17Z",
+  "clv": -9.81,
+  "status": "closed"
  },
  "69f628aec5d6e8c8d01f3ed078188c6e|h2h|Portland Trail Blazers|None": {
   "close_prob": 0.20573,
   "close_odds": 4.861,
-  "snap_at": "2026-12-24T00:24:17Z"
+  "snap_at": "2026-12-24T00:24:17Z",
+  "clv": 0.81,
+  "status": "closed"
+ },
+ "eb98535bebbe883e46240dc1f45a5edb|h2h|Washington Wizards|None": {
+  "status": "no_close"
+ },
+ "338167cb668384462a7a143b13009b8f|h2h|Charlotte Hornets|None": {
+  "status": "no_close"
+ },
+ "a215e7359254ae74596ad8c6867202ab|h2h|Milwaukee Bucks|None": {
+  "status": "no_close"
+ },
+ "7ad4333a30fe80a84de777d5dd36bf15|h2h|Sacramento Kings|None": {
+  "status": "no_close"
+ },
+ "f566c9b3cf70295263ff224411c34bfb|h2h|Toronto Raptors|None": {
+  "status": "no_close"
  }
 }
