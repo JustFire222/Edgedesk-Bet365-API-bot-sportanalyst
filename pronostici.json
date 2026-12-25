@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-24T20:20:52.176167+00:00",
+ "updated": "2026-12-25T14:22:15.886994+00:00",
  "picks": [
   {
-   "id": "85a2379bc49135f2759709e55af0c4c6",
+   "id": "a6555e8b7252dfb32f1817fc8c59ad83",
    "market": "h2h",
-   "selection": "Golden State Warriors",
+   "selection": "New York Knicks",
    "point": null,
    "league": "NBA",
-   "match": "Golden State Warriors – Denver Nuggets",
-   "time": "2026-12-26T03:30:00Z",
-   "pick": "Golden State Warriors",
-   "odds": 2.58,
-   "book": "Onexbet",
-   "p": 40.8,
-   "conf": 43,
+   "match": "New York Knicks – San Antonio Spurs",
+   "time": "2026-12-25T17:00:00Z",
+   "pick": "New York Knicks",
+   "odds": 2.92,
+   "book": "Matchbook",
+   "p": 35.9,
+   "conf": 38,
    "probs": [
     [
-     "Denver Nuggets",
-     59
+     "San Antonio Spurs",
+     64
     ],
     [
-     "Golden State Warriors",
-     41
+     "New York Knicks",
+     36
     ]
    ],
-   "strategy": "Singola a stake ridotto o gamba di combo.",
-   "insight": "Quota migliore 2.58 contro probabilità stimata 40.8% (Pinnacle): EV +5.3%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "strategy": "Solo come gamba di combo.",
+   "insight": "Quota migliore 2.92 contro probabilità stimata 35.9% (Pinnacle): EV +4.7%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -41,8 +41,8 @@
      "https://www.espn.com/nba/injuries"
     ]
    ],
-   "home": "Golden State Warriors",
-   "away": "Denver Nuggets",
+   "home": "New York Knicks",
+   "away": "San Antonio Spurs",
    "sport_key": "basketball_nba",
    "logos": [
     null,
@@ -58,22 +58,22 @@
    "match": "Indianapolis Colts – Cincinnati Bengals",
    "time": "2026-12-26T21:30:00Z",
    "pick": "Indianapolis Colts",
-   "odds": 4.4,
+   "odds": 4.5,
    "book": "Matchbook",
-   "p": 23.9,
-   "conf": 30,
+   "p": 23.3,
+   "conf": 29,
    "probs": [
     [
      "Cincinnati Bengals",
-     76
+     77
     ],
     [
      "Indianapolis Colts",
-     24
+     23
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 4.40 contro probabilità stimata 23.9% (Pinnacle): EV +5.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 4.50 contro probabilità stimata 23.3% (Pinnacle): EV +5.0%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -98,30 +98,30 @@
    ]
   },
   {
-   "id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "id": "8fd00347b6d77ce384d83cba814430d7",
    "market": "h2h",
-   "selection": "Los Angeles Rams",
+   "selection": "Arizona Cardinals",
    "point": null,
    "league": "NFL",
-   "match": "Seattle Seahawks – Los Angeles Rams",
-   "time": "2026-12-26T01:15:00Z",
-   "pick": "Los Angeles Rams",
-   "odds": 2.8,
-   "book": "Matchbook",
-   "p": 36.5,
-   "conf": 34,
+   "match": "New Orleans Saints – Arizona Cardinals",
+   "time": "2026-12-27T18:00:00Z",
+   "pick": "Arizona Cardinals",
+   "odds": 3.55,
+   "book": "Betfair Ex Eu",
+   "p": 29.4,
+   "conf": 32,
    "probs": [
     [
-     "Seattle Seahawks",
-     63
+     "New Orleans Saints",
+     71
     ],
     [
-     "Los Angeles Rams",
-     37
+     "Arizona Cardinals",
+     29
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 2.80 contro probabilità stimata 36.5% (Pinnacle): EV +2.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 3.55 contro probabilità stimata 29.4% (Pinnacle): EV +4.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -137,8 +137,8 @@
      "https://www.espn.com/nfl/injuries"
     ]
    ],
-   "home": "Seattle Seahawks",
-   "away": "Los Angeles Rams",
+   "home": "New Orleans Saints",
+   "away": "Arizona Cardinals",
    "sport_key": "americanfootball_nfl",
    "logos": [
     null,
@@ -146,30 +146,30 @@
    ]
   },
   {
-   "id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "id": "85a2379bc49135f2759709e55af0c4c6",
    "market": "h2h",
-   "selection": "Philadelphia Eagles",
+   "selection": "Golden State Warriors",
    "point": null,
-   "league": "NFL",
-   "match": "Philadelphia Eagles – Houston Texans",
-   "time": "2026-12-25T01:15:00Z",
-   "pick": "Philadelphia Eagles",
-   "odds": 3.65,
-   "book": "Unibet Se",
-   "p": 28.0,
-   "conf": 26,
+   "league": "NBA",
+   "match": "Golden State Warriors – Denver Nuggets",
+   "time": "2026-12-26T03:30:00Z",
+   "pick": "Golden State Warriors",
+   "odds": 2.83,
+   "book": "Onexbet",
+   "p": 36.3,
+   "conf": 34,
    "probs": [
     [
-     "Houston Texans",
-     72
+     "Denver Nuggets",
+     64
     ],
     [
-     "Philadelphia Eagles",
-     28
+     "Golden State Warriors",
+     36
     ]
    ],
    "strategy": "Solo come gamba di combo.",
-   "insight": "Quota migliore 3.65 contro probabilità stimata 28.0% (Pinnacle): EV +2.0%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 2.83 contro probabilità stimata 36.3% (Pinnacle): EV +2.7%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -177,17 +177,17 @@
      "https://the-odds-api.com"
     ],
     [
-     "Pro Football Reference",
-     "https://www.pro-football-reference.com/"
+     "NBA Stats",
+     "https://www.nba.com/stats"
     ],
     [
      "ESPN injuries",
-     "https://www.espn.com/nfl/injuries"
+     "https://www.espn.com/nba/injuries"
     ]
    ],
-   "home": "Philadelphia Eagles",
-   "away": "Houston Texans",
-   "sport_key": "americanfootball_nfl",
+   "home": "Golden State Warriors",
+   "away": "Denver Nuggets",
+   "sport_key": "basketball_nba",
    "logos": [
     null,
     null
@@ -295,54 +295,6 @@
    ]
   },
   {
-   "id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "market": "h2h",
-   "selection": "Houston Texans",
-   "point": null,
-   "league": "NFL",
-   "match": "Philadelphia Eagles – Houston Texans",
-   "time": "2026-12-25T01:15:00Z",
-   "pick": "Houston Texans",
-   "odds": 1.37,
-   "book": "Matchbook",
-   "p": 72.0,
-   "conf": 55,
-   "probs": [
-    [
-     "Houston Texans",
-     72
-    ],
-    [
-     "Philadelphia Eagles",
-     28
-    ]
-   ],
-   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.37 contro probabilità stimata 72.0% (Pinnacle): EV -1.3%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
-   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
-   "sources": [
-    [
-     "The Odds API",
-     "https://the-odds-api.com"
-    ],
-    [
-     "Pro Football Reference",
-     "https://www.pro-football-reference.com/"
-    ],
-    [
-     "ESPN injuries",
-     "https://www.espn.com/nfl/injuries"
-    ]
-   ],
-   "home": "Philadelphia Eagles",
-   "away": "Houston Texans",
-   "sport_key": "americanfootball_nfl",
-   "logos": [
-    null,
-    null
-   ]
-  },
-  {
    "id": "8fd00347b6d77ce384d83cba814430d7",
    "market": "h2h",
    "selection": "New Orleans Saints",
@@ -351,10 +303,10 @@
    "match": "New Orleans Saints – Arizona Cardinals",
    "time": "2026-12-27T18:00:00Z",
    "pick": "New Orleans Saints",
-   "odds": 1.39,
-   "book": "Betfair Ex Eu",
+   "odds": 1.38,
+   "book": "Unibet Se",
    "p": 70.6,
-   "conf": 53,
+   "conf": 51,
    "probs": [
     [
      "New Orleans Saints",
@@ -366,7 +318,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.39 contro probabilità stimata 70.6% (Pinnacle): EV -1.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.38 contro probabilità stimata 70.6% (Pinnacle): EV -2.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -385,54 +337,6 @@
    "home": "New Orleans Saints",
    "away": "Arizona Cardinals",
    "sport_key": "americanfootball_nfl",
-   "logos": [
-    null,
-    null
-   ]
-  },
-  {
-   "id": "d60e7fc0690e4dff121a086395e24de4",
-   "market": "h2h",
-   "selection": "Boston Celtics",
-   "point": null,
-   "league": "NBA",
-   "match": "Boston Celtics – Miami Heat",
-   "time": "2026-12-25T19:30:00Z",
-   "pick": "Boston Celtics",
-   "odds": 1.47,
-   "book": "Betfair Ex Eu",
-   "p": 67.1,
-   "conf": 51,
-   "probs": [
-    [
-     "Boston Celtics",
-     67
-    ],
-    [
-     "Miami Heat",
-     33
-    ]
-   ],
-   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.47 contro probabilità stimata 67.1% (Pinnacle): EV -1.3%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
-   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
-   "sources": [
-    [
-     "The Odds API",
-     "https://the-odds-api.com"
-    ],
-    [
-     "NBA Stats",
-     "https://www.nba.com/stats"
-    ],
-    [
-     "ESPN injuries",
-     "https://www.espn.com/nba/injuries"
-    ]
-   ],
-   "home": "Boston Celtics",
-   "away": "Miami Heat",
-   "sport_key": "basketball_nba",
    "logos": [
     null,
     null
@@ -487,30 +391,30 @@
    ]
   },
   {
-   "id": "2b7218aa25cf98318a40e6f2469a5c5d",
+   "id": "d60e7fc0690e4dff121a086395e24de4",
    "market": "h2h",
-   "selection": "Minnesota Timberwolves",
+   "selection": "Boston Celtics",
    "point": null,
    "league": "NBA",
-   "match": "Minnesota Timberwolves – Oklahoma City Thunder",
-   "time": "2026-12-26T01:00:00Z",
-   "pick": "Minnesota Timberwolves",
-   "odds": 1.51,
-   "book": "Unibet Se",
-   "p": 66.0,
-   "conf": 52,
+   "match": "Boston Celtics – Miami Heat",
+   "time": "2026-12-25T19:30:00Z",
+   "pick": "Boston Celtics",
+   "odds": 1.48,
+   "book": "Betfair Ex Eu",
+   "p": 66.7,
+   "conf": 51,
    "probs": [
     [
-     "Minnesota Timberwolves",
-     66
+     "Boston Celtics",
+     67
     ],
     [
-     "Oklahoma City Thunder",
-     34
+     "Miami Heat",
+     33
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.51 contro probabilità stimata 66.0% (Pinnacle): EV -0.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.48 contro probabilità stimata 66.7% (Pinnacle): EV -1.2%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -526,9 +430,57 @@
      "https://www.espn.com/nba/injuries"
     ]
    ],
-   "home": "Minnesota Timberwolves",
-   "away": "Oklahoma City Thunder",
+   "home": "Boston Celtics",
+   "away": "Miami Heat",
    "sport_key": "basketball_nba",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "b1c4ec04c3398a9efa25492000858384",
+   "market": "h2h",
+   "selection": "Jacksonville Jaguars",
+   "point": null,
+   "league": "NFL",
+   "match": "Dallas Cowboys – Jacksonville Jaguars",
+   "time": "2026-12-28T01:20:00Z",
+   "pick": "Jacksonville Jaguars",
+   "odds": 1.54,
+   "book": "Betfair Ex Eu",
+   "p": 64.7,
+   "conf": 51,
+   "probs": [
+    [
+     "Jacksonville Jaguars",
+     65
+    ],
+    [
+     "Dallas Cowboys",
+     35
+    ]
+   ],
+   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
+   "insight": "Quota migliore 1.54 contro probabilità stimata 64.7% (Pinnacle): EV -0.4%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "Pro Football Reference",
+     "https://www.pro-football-reference.com/"
+    ],
+    [
+     "ESPN injuries",
+     "https://www.espn.com/nfl/injuries"
+    ]
+   ],
+   "home": "Dallas Cowboys",
+   "away": "Jacksonville Jaguars",
+   "sport_key": "americanfootball_nfl",
    "logos": [
     null,
     null
@@ -543,10 +495,10 @@
    "match": "New York Knicks – San Antonio Spurs",
    "time": "2026-12-25T17:00:00Z",
    "pick": "San Antonio Spurs",
-   "odds": 1.55,
-   "book": "Betfair Ex Eu",
-   "p": 63.9,
-   "conf": 49,
+   "odds": 1.53,
+   "book": "Onexbet",
+   "p": 64.1,
+   "conf": 48,
    "probs": [
     [
      "San Antonio Spurs",
@@ -558,7 +510,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.55 contro probabilità stimata 63.9% (Pinnacle): EV -1.0%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.53 contro probabilità stimata 64.1% (Pinnacle): EV -1.9%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -583,6 +535,54 @@
    ]
   },
   {
+   "id": "85a2379bc49135f2759709e55af0c4c6",
+   "market": "h2h",
+   "selection": "Denver Nuggets",
+   "point": null,
+   "league": "NBA",
+   "match": "Golden State Warriors – Denver Nuggets",
+   "time": "2026-12-26T03:30:00Z",
+   "pick": "Denver Nuggets",
+   "odds": 1.56,
+   "book": "Betfair Ex Eu",
+   "p": 63.7,
+   "conf": 50,
+   "probs": [
+    [
+     "Denver Nuggets",
+     64
+    ],
+    [
+     "Golden State Warriors",
+     36
+    ]
+   ],
+   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
+   "insight": "Quota migliore 1.56 contro probabilità stimata 63.7% (Pinnacle): EV -0.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "NBA Stats",
+     "https://www.nba.com/stats"
+    ],
+    [
+     "ESPN injuries",
+     "https://www.espn.com/nba/injuries"
+    ]
+   ],
+   "home": "Golden State Warriors",
+   "away": "Denver Nuggets",
+   "sport_key": "basketball_nba",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
    "id": "f1af9705dbd2bbe4f1555f080ad06ba2",
    "market": "h2h",
    "selection": "Seattle Seahawks",
@@ -593,20 +593,20 @@
    "pick": "Seattle Seahawks",
    "odds": 1.55,
    "book": "Matchbook",
-   "p": 63.5,
+   "p": 63.6,
    "conf": 48,
    "probs": [
     [
      "Seattle Seahawks",
-     63
+     64
     ],
     [
      "Los Angeles Rams",
-     37
+     36
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.55 contro probabilità stimata 63.5% (Pinnacle): EV -1.6%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.55 contro probabilità stimata 63.6% (Pinnacle): EV -1.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -639,9 +639,9 @@
    "match": "Chicago Bears – Green Bay Packers",
    "time": "2026-12-25T18:00:00Z",
    "pick": "Chicago Bears",
-   "odds": 1.58,
+   "odds": 1.57,
    "book": "Matchbook",
-   "p": 63.0,
+   "p": 63.2,
    "conf": 49,
    "probs": [
     [
@@ -654,7 +654,7 @@
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.58 contro probabilità stimata 63.0% (Pinnacle): EV -0.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.57 contro probabilità stimata 63.2% (Pinnacle): EV -0.7%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -679,30 +679,30 @@
    ]
   },
   {
-   "id": "126f27c71e8130ef87de0d137e833d9b",
+   "id": "2b7218aa25cf98318a40e6f2469a5c5d",
    "market": "h2h",
-   "selection": "Buffalo Bills",
+   "selection": "Minnesota Timberwolves",
    "point": null,
-   "league": "NFL",
-   "match": "Denver Broncos – Buffalo Bills",
-   "time": "2026-12-25T21:30:00Z",
-   "pick": "Buffalo Bills",
-   "odds": 1.6,
-   "book": "Matchbook",
-   "p": 61.5,
-   "conf": 46,
+   "league": "NBA",
+   "match": "Minnesota Timberwolves – Oklahoma City Thunder",
+   "time": "2026-12-26T01:00:00Z",
+   "pick": "Minnesota Timberwolves",
+   "odds": 1.58,
+   "book": "Betfair Ex Eu",
+   "p": 62.3,
+   "conf": 47,
    "probs": [
     [
-     "Buffalo Bills",
-     61
+     "Minnesota Timberwolves",
+     62
     ],
     [
-     "Denver Broncos",
-     39
+     "Oklahoma City Thunder",
+     38
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.60 contro probabilità stimata 61.5% (Pinnacle): EV -1.7%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.58 contro probabilità stimata 62.3% (Pinnacle): EV -1.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -710,17 +710,17 @@
      "https://the-odds-api.com"
     ],
     [
-     "Pro Football Reference",
-     "https://www.pro-football-reference.com/"
+     "NBA Stats",
+     "https://www.nba.com/stats"
     ],
     [
      "ESPN injuries",
-     "https://www.espn.com/nfl/injuries"
+     "https://www.espn.com/nba/injuries"
     ]
    ],
-   "home": "Denver Broncos",
-   "away": "Buffalo Bills",
-   "sport_key": "americanfootball_nfl",
+   "home": "Minnesota Timberwolves",
+   "away": "Oklahoma City Thunder",
+   "sport_key": "basketball_nba",
    "logos": [
     null,
     null
@@ -735,22 +735,22 @@
    "match": "Baltimore Ravens – Cleveland Browns",
    "time": "2026-12-27T18:00:00Z",
    "pick": "Baltimore Ravens",
-   "odds": 1.66,
+   "odds": 1.63,
    "book": "Unibet Se",
-   "p": 61.0,
-   "conf": 51,
+   "p": 62.0,
+   "conf": 52,
    "probs": [
     [
      "Baltimore Ravens",
-     61
+     62
     ],
     [
      "Cleveland Browns",
-     39
+     38
     ]
    ],
    "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
-   "insight": "Quota migliore 1.66 contro probabilità stimata 61.0% (Pinnacle): EV +1.3%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "insight": "Quota migliore 1.63 contro probabilità stimata 62.0% (Pinnacle): EV +1.1%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
    "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
    "sources": [
     [
@@ -768,6 +768,54 @@
    ],
    "home": "Baltimore Ravens",
    "away": "Cleveland Browns",
+   "sport_key": "americanfootball_nfl",
+   "logos": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "126f27c71e8130ef87de0d137e833d9b",
+   "market": "h2h",
+   "selection": "Buffalo Bills",
+   "point": null,
+   "league": "NFL",
+   "match": "Denver Broncos – Buffalo Bills",
+   "time": "2026-12-25T21:30:00Z",
+   "pick": "Buffalo Bills",
+   "odds": 1.6,
+   "book": "Matchbook",
+   "p": 61.6,
+   "conf": 46,
+   "probs": [
+    [
+     "Buffalo Bills",
+     62
+    ],
+    [
+     "Denver Broncos",
+     38
+    ]
+   ],
+   "strategy": "Favorito probabile, non per forza di valore: usalo come gamba di combo.",
+   "insight": "Quota migliore 1.60 contro probabilità stimata 61.6% (Pinnacle): EV -1.5%. Confidenza = 80% della probabilità + bonus EV (max 20 punti).",
+   "risk": "Il modello usa solo gol e quote, non gli infortuni: controlla infortuni dell'ultima ora, meteo e riposo. Una quota isolata può essere un prezzo non aggiornato.",
+   "sources": [
+    [
+     "The Odds API",
+     "https://the-odds-api.com"
+    ],
+    [
+     "Pro Football Reference",
+     "https://www.pro-football-reference.com/"
+    ],
+    [
+     "ESPN injuries",
+     "https://www.espn.com/nfl/injuries"
+    ]
+   ],
+   "home": "Denver Broncos",
+   "away": "Buffalo Bills",
    "sport_key": "americanfootball_nfl",
    "logos": [
     null,

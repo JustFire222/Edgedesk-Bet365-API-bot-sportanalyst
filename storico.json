@@ -3232,5 +3232,27 @@
   "p": 25.5,
   "conf": 25,
   "time": "2026-12-27T01:00:00Z"
+ },
+ {
+  "id": "a6555e8b7252dfb32f1817fc8c59ad83",
+  "ts": "2026-12-25T14:22:15.886994+00:00",
+  "match": "New York Knicks – San Antonio Spurs",
+  "league": "NBA",
+  "pick": "New York Knicks",
+  "odds": 2.92,
+  "p": 35.9,
+  "conf": 38,
+  "time": "2026-12-25T17:00:00Z"
+ },
+ {
+  "id": "8fd00347b6d77ce384d83cba814430d7",
+  "ts": "2026-12-25T14:22:15.886994+00:00",
+  "match": "New Orleans Saints – Arizona Cardinals",
+  "league": "NFL",
+  "pick": "Arizona Cardinals",
+  "odds": 3.55,
+  "p": 29.4,
+  "conf": 32,
+  "time": "2026-12-27T18:00:00Z"
  }
 ]
