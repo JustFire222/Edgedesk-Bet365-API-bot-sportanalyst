@@ -3254,5 +3254,16 @@
   "p": 29.4,
   "conf": 32,
   "time": "2026-12-27T18:00:00Z"
+ },
+ {
+  "id": "fc7cce3ae7c73cc7151357829e11b6d5",
+  "ts": "2026-12-25T20:17:57.028768+00:00",
+  "match": "Kansas City Chiefs – San Francisco 49ers",
+  "league": "NFL",
+  "pick": "Kansas City Chiefs",
+  "odds": 2.58,
+  "p": 39.7,
+  "conf": 36,
+  "time": "2026-12-27T21:25:00Z"
  }
 ]

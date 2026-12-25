@@ -3850,5 +3850,17 @@
   "odds_taken": 3.55,
   "taken_at": "2026-12-25T14:22:16Z",
   "commence_time": "2026-12-27T18:00:00Z"
+ },
+ {
+  "id": "fc7cce3ae7c73cc7151357829e11b6d5|h2h|Kansas City Chiefs|None",
+  "event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+  "sport_key": "americanfootball_nfl",
+  "label": "Kansas City Chiefs – San Francisco 49ers",
+  "market": "h2h",
+  "selection": "Kansas City Chiefs",
+  "point": null,
+  "odds_taken": 2.58,
+  "taken_at": "2026-12-25T20:17:57Z",
+  "commence_time": "2026-12-27T21:25:00Z"
  }
 ]
