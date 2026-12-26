@@ -3265,5 +3265,16 @@
   "p": 39.7,
   "conf": 36,
   "time": "2026-12-27T21:25:00Z"
+ },
+ {
+  "id": "ab2c8ee57af001c27ae4db05e15e3b00",
+  "ts": "2026-12-26T19:09:56.819720+00:00",
+  "match": "Los Angeles Clippers – Memphis Grizzlies",
+  "league": "NBA",
+  "pick": "Los Angeles Clippers",
+  "odds": 4.2,
+  "p": 24.6,
+  "conf": 26,
+  "time": "2026-12-27T03:40:00Z"
  }
 ]

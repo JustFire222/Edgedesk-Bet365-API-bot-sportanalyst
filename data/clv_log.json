@@ -3862,5 +3862,17 @@
   "odds_taken": 2.58,
   "taken_at": "2026-12-25T20:17:57Z",
   "commence_time": "2026-12-27T21:25:00Z"
+ },
+ {
+  "id": "ab2c8ee57af001c27ae4db05e15e3b00|h2h|Los Angeles Clippers|None",
+  "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
+  "sport_key": "basketball_nba",
+  "label": "Los Angeles Clippers – Memphis Grizzlies",
+  "market": "h2h",
+  "selection": "Los Angeles Clippers",
+  "point": null,
+  "odds_taken": 4.2,
+  "taken_at": "2026-12-26T19:09:57Z",
+  "commence_time": "2026-12-27T03:40:00Z"
  }
 ]
