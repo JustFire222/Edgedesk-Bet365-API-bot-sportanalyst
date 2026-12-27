@@ -3922,5 +3922,65 @@
   "odds_taken": 3.05,
   "taken_at": "2026-12-27T14:04:23Z",
   "commence_time": "2026-12-28T00:10:00Z"
+ },
+ {
+  "id": "6096ed1bf26268622d4bc6f3da0f0c7d|h2h|Charlotte Hornets|None",
+  "event_id": "6096ed1bf26268622d4bc6f3da0f0c7d",
+  "sport_key": "basketball_nba",
+  "label": "Miami Heat – Charlotte Hornets",
+  "market": "h2h",
+  "selection": "Charlotte Hornets",
+  "point": null,
+  "odds_taken": 4.7,
+  "taken_at": "2026-12-27T19:15:16Z",
+  "commence_time": "2026-12-27T23:10:00Z"
+ },
+ {
+  "id": "ca92c191ebf7361ea56f9bbc09a5f51b|h2h|New York Giants|None",
+  "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+  "sport_key": "americanfootball_nfl",
+  "label": "Detroit Lions – New York Giants",
+  "market": "h2h",
+  "selection": "New York Giants",
+  "point": null,
+  "odds_taken": 3.6,
+  "taken_at": "2026-12-27T19:15:16Z",
+  "commence_time": "2026-12-29T01:15:00Z"
+ },
+ {
+  "id": "0c4be7559b2ad55500930c8d4fb66a9f|h2h|Golden State Warriors|None",
+  "event_id": "0c4be7559b2ad55500930c8d4fb66a9f",
+  "sport_key": "basketball_nba",
+  "label": "Golden State Warriors – Minnesota Timberwolves",
+  "market": "h2h",
+  "selection": "Golden State Warriors",
+  "point": null,
+  "odds_taken": 2.07,
+  "taken_at": "2026-12-27T19:15:16Z",
+  "commence_time": "2026-12-28T01:40:00Z"
+ },
+ {
+  "id": "5629844b64f516e3ac845e724ab277ff|h2h|Milwaukee Bucks|None",
+  "event_id": "5629844b64f516e3ac845e724ab277ff",
+  "sport_key": "basketball_nba",
+  "label": "Orlando Magic – Milwaukee Bucks",
+  "market": "h2h",
+  "selection": "Milwaukee Bucks",
+  "point": null,
+  "odds_taken": 3.95,
+  "taken_at": "2026-12-27T19:15:16Z",
+  "commence_time": "2026-12-27T23:10:00Z"
+ },
+ {
+  "id": "169054107e05e46cd457492d878e90fe|h2h|Indiana Pacers|None",
+  "event_id": "169054107e05e46cd457492d878e90fe",
+  "sport_key": "basketball_nba",
+  "label": "Denver Nuggets – Indiana Pacers",
+  "market": "h2h",
+  "selection": "Indiana Pacers",
+  "point": null,
+  "odds_taken": 4.8,
+  "taken_at": "2026-12-27T19:15:17Z",
+  "commence_time": "2026-12-28T01:10:00Z"
  }
 ]

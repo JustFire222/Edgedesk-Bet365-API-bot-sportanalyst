@@ -3320,5 +3320,60 @@
   "p": 34.2,
   "conf": 36,
   "time": "2026-12-28T00:10:00Z"
+ },
+ {
+  "id": "6096ed1bf26268622d4bc6f3da0f0c7d",
+  "ts": "2026-12-27T19:15:16.000317+00:00",
+  "match": "Miami Heat – Charlotte Hornets",
+  "league": "NBA",
+  "pick": "Charlotte Hornets",
+  "odds": 4.7,
+  "p": 23.5,
+  "conf": 39,
+  "time": "2026-12-27T23:10:00Z"
+ },
+ {
+  "id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+  "ts": "2026-12-27T19:15:16.000317+00:00",
+  "match": "Detroit Lions – New York Giants",
+  "league": "NFL",
+  "pick": "New York Giants",
+  "odds": 3.6,
+  "p": 29.5,
+  "conf": 36,
+  "time": "2026-12-29T01:15:00Z"
+ },
+ {
+  "id": "0c4be7559b2ad55500930c8d4fb66a9f",
+  "ts": "2026-12-27T19:15:16.000317+00:00",
+  "match": "Golden State Warriors – Minnesota Timberwolves",
+  "league": "NBA",
+  "pick": "Golden State Warriors",
+  "odds": 2.07,
+  "p": 49.7,
+  "conf": 46,
+  "time": "2026-12-28T01:40:00Z"
+ },
+ {
+  "id": "5629844b64f516e3ac845e724ab277ff",
+  "ts": "2026-12-27T19:15:16.000317+00:00",
+  "match": "Orlando Magic – Milwaukee Bucks",
+  "league": "NBA",
+  "pick": "Milwaukee Bucks",
+  "odds": 3.95,
+  "p": 26.3,
+  "conf": 29,
+  "time": "2026-12-27T23:10:00Z"
+ },
+ {
+  "id": "169054107e05e46cd457492d878e90fe",
+  "ts": "2026-12-27T19:15:16.000317+00:00",
+  "match": "Denver Nuggets – Indiana Pacers",
+  "league": "NBA",
+  "pick": "Indiana Pacers",
+  "odds": 4.8,
+  "p": 21.6,
+  "conf": 25,
+  "time": "2026-12-28T01:10:00Z"
  }
 ]
