@@ -3874,5 +3874,53 @@
   "odds_taken": 4.2,
   "taken_at": "2026-12-26T19:09:57Z",
   "commence_time": "2026-12-27T03:40:00Z"
+ },
+ {
+  "id": "0bc6f06ce733090aebc162502efa0d7d|h2h|Brooklyn Nets|None",
+  "event_id": "0bc6f06ce733090aebc162502efa0d7d",
+  "sport_key": "basketball_nba",
+  "label": "New York Knicks – Brooklyn Nets",
+  "market": "h2h",
+  "selection": "Brooklyn Nets",
+  "point": null,
+  "odds_taken": 6.66,
+  "taken_at": "2026-12-27T14:04:23Z",
+  "commence_time": "2026-12-27T23:10:00Z"
+ },
+ {
+  "id": "c5c7e995033853dc33d3f59eec77f0d5|h2h|Washington Wizards|None",
+  "event_id": "c5c7e995033853dc33d3f59eec77f0d5",
+  "sport_key": "basketball_nba",
+  "label": "Cleveland Cavaliers – Washington Wizards",
+  "market": "h2h",
+  "selection": "Washington Wizards",
+  "point": null,
+  "odds_taken": 5.6,
+  "taken_at": "2026-12-27T14:04:23Z",
+  "commence_time": "2026-12-27T23:10:00Z"
+ },
+ {
+  "id": "905903cb978f25e3d19378be9f4d166a|h2h|Los Angeles Clippers|None",
+  "event_id": "905903cb978f25e3d19378be9f4d166a",
+  "sport_key": "basketball_nba",
+  "label": "Los Angeles Clippers – Philadelphia 76ers",
+  "market": "h2h",
+  "selection": "Los Angeles Clippers",
+  "point": null,
+  "odds_taken": 4.1,
+  "taken_at": "2026-12-27T14:04:23Z",
+  "commence_time": "2026-12-28T02:10:00Z"
+ },
+ {
+  "id": "f6dae664b09deb354075b57032fdf18c|h2h|Atlanta Hawks|None",
+  "event_id": "f6dae664b09deb354075b57032fdf18c",
+  "sport_key": "basketball_nba",
+  "label": "San Antonio Spurs – Atlanta Hawks",
+  "market": "h2h",
+  "selection": "Atlanta Hawks",
+  "point": null,
+  "odds_taken": 3.05,
+  "taken_at": "2026-12-27T14:04:23Z",
+  "commence_time": "2026-12-28T00:10:00Z"
  }
 ]

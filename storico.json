@@ -3276,5 +3276,49 @@
   "p": 24.6,
   "conf": 26,
   "time": "2026-12-27T03:40:00Z"
+ },
+ {
+  "id": "0bc6f06ce733090aebc162502efa0d7d",
+  "ts": "2026-12-27T14:04:22.791067+00:00",
+  "match": "New York Knicks – Brooklyn Nets",
+  "league": "NBA",
+  "pick": "Brooklyn Nets",
+  "odds": 6.66,
+  "p": 19.8,
+  "conf": 36,
+  "time": "2026-12-27T23:10:00Z"
+ },
+ {
+  "id": "c5c7e995033853dc33d3f59eec77f0d5",
+  "ts": "2026-12-27T14:04:22.791067+00:00",
+  "match": "Cleveland Cavaliers – Washington Wizards",
+  "league": "NBA",
+  "pick": "Washington Wizards",
+  "odds": 5.6,
+  "p": 19.8,
+  "conf": 36,
+  "time": "2026-12-27T23:10:00Z"
+ },
+ {
+  "id": "905903cb978f25e3d19378be9f4d166a",
+  "ts": "2026-12-27T14:04:22.791067+00:00",
+  "match": "Los Angeles Clippers – Philadelphia 76ers",
+  "league": "NBA",
+  "pick": "Los Angeles Clippers",
+  "odds": 4.1,
+  "p": 25.8,
+  "conf": 33,
+  "time": "2026-12-28T02:10:00Z"
+ },
+ {
+  "id": "f6dae664b09deb354075b57032fdf18c",
+  "ts": "2026-12-27T14:04:22.791067+00:00",
+  "match": "San Antonio Spurs – Atlanta Hawks",
+  "league": "NBA",
+  "pick": "Atlanta Hawks",
+  "odds": 3.05,
+  "p": 34.2,
+  "conf": 36,
+  "time": "2026-12-28T00:10:00Z"
  }
 ]
