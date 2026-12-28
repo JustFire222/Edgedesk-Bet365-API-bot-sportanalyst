@@ -3375,5 +3375,38 @@
   "p": 21.6,
   "conf": 25,
   "time": "2026-12-28T01:10:00Z"
+ },
+ {
+  "id": "ceaad85f17bd8cb38c3d891b53f18dc7",
+  "ts": "2026-12-28T17:19:50.466391+00:00",
+  "match": "Toronto Raptors – New Orleans Pelicans",
+  "league": "NBA",
+  "pick": "New Orleans Pelicans",
+  "odds": 2.6,
+  "p": 40.1,
+  "conf": 41,
+  "time": "2026-12-29T00:40:00Z"
+ },
+ {
+  "id": "c8af0d9a043ca46ba977a5446546b950",
+  "ts": "2026-12-28T17:19:50.466391+00:00",
+  "match": "Boston Celtics – Cleveland Cavaliers",
+  "league": "NBA",
+  "pick": "Cleveland Cavaliers",
+  "odds": 4.6,
+  "p": 22.6,
+  "conf": 26,
+  "time": "2026-12-29T01:10:00Z"
+ },
+ {
+  "id": "df23cf6e2b3e81783be2f4e3a763b484",
+  "ts": "2026-12-28T17:19:50.466391+00:00",
+  "match": "Phoenix Suns – Golden State Warriors",
+  "league": "NBA",
+  "pick": "Golden State Warriors",
+  "odds": 4.2,
+  "p": 24.6,
+  "conf": 26,
+  "time": "2026-12-29T02:10:00Z"
  }
 ]
