@@ -4018,5 +4018,53 @@
   "odds_taken": 4.2,
   "taken_at": "2026-12-28T17:19:51Z",
   "commence_time": "2026-12-29T02:10:00Z"
+ },
+ {
+  "id": "0e023bf1f7ff2a61820cef4bd15c82ba|h2h|Milwaukee Bucks|None",
+  "event_id": "0e023bf1f7ff2a61820cef4bd15c82ba",
+  "sport_key": "basketball_nba",
+  "label": "Oklahoma City Thunder – Milwaukee Bucks",
+  "market": "h2h",
+  "selection": "Milwaukee Bucks",
+  "point": null,
+  "odds_taken": 6.2,
+  "taken_at": "2026-12-29T15:29:36Z",
+  "commence_time": "2026-12-30T01:10:00Z"
+ },
+ {
+  "id": "be268ce293cf4fad1c0c867a3ca4c257|h2h|Baltimore Ravens|None",
+  "event_id": "be268ce293cf4fad1c0c867a3ca4c257",
+  "sport_key": "americanfootball_nfl",
+  "label": "Cincinnati Bengals – Baltimore Ravens",
+  "market": "h2h",
+  "selection": "Baltimore Ravens",
+  "point": null,
+  "odds_taken": 4.7,
+  "taken_at": "2026-12-29T15:29:36Z",
+  "commence_time": "2027-01-01T01:15:00Z"
+ },
+ {
+  "id": "0fbfb5212bfa372cab98c23f8177d015|h2h|Memphis Grizzlies|None",
+  "event_id": "0fbfb5212bfa372cab98c23f8177d015",
+  "sport_key": "basketball_nba",
+  "label": "Memphis Grizzlies – San Antonio Spurs",
+  "market": "h2h",
+  "selection": "Memphis Grizzlies",
+  "point": null,
+  "odds_taken": 2.7,
+  "taken_at": "2026-12-29T15:29:36Z",
+  "commence_time": "2026-12-30T01:10:00Z"
+ },
+ {
+  "id": "0282962cfa784857a9b7ca32edb5a172|h2h|Los Angeles Clippers|None",
+  "event_id": "0282962cfa784857a9b7ca32edb5a172",
+  "sport_key": "basketball_nba",
+  "label": "Indiana Pacers – Los Angeles Clippers",
+  "market": "h2h",
+  "selection": "Los Angeles Clippers",
+  "point": null,
+  "odds_taken": 3.5,
+  "taken_at": "2026-12-29T15:29:36Z",
+  "commence_time": "2026-12-30T00:10:00Z"
  }
 ]
