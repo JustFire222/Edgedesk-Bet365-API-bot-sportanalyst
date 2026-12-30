@@ -3518,5 +3518,16 @@
   "p": 47.6,
   "conf": 43,
   "time": "2027-01-02T14:00:00Z"
+ },
+ {
+  "id": "548e3a827dcbe0ca258fc8b87c6cf651",
+  "ts": "2026-12-30T20:56:53.643339+00:00",
+  "match": "AS Roma – Frosinone",
+  "league": "Serie A",
+  "pick": "Frosinone",
+  "odds": 6.4,
+  "p": 16.7,
+  "conf": 28,
+  "time": "2027-01-02T17:00:00Z"
  }
 ]

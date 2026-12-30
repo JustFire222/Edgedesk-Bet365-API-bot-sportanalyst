@@ -4138,5 +4138,17 @@
   "odds_taken": 2.15,
   "taken_at": "2026-12-30T14:45:43Z",
   "commence_time": "2027-01-02T14:00:00Z"
+ },
+ {
+  "id": "548e3a827dcbe0ca258fc8b87c6cf651|h2h|Frosinone|None",
+  "event_id": "548e3a827dcbe0ca258fc8b87c6cf651",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "AS Roma – Frosinone",
+  "market": "h2h",
+  "selection": "Frosinone",
+  "point": null,
+  "odds_taken": 6.4,
+  "taken_at": "2026-12-30T20:56:54Z",
+  "commence_time": "2027-01-02T17:00:00Z"
  }
 ]
