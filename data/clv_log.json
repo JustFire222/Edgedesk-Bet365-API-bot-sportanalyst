@@ -4066,5 +4066,77 @@
   "odds_taken": 3.5,
   "taken_at": "2026-12-29T15:29:36Z",
   "commence_time": "2026-12-30T00:10:00Z"
+ },
+ {
+  "id": "79a6bc9f88e9fe5c3bd2da5b741ff0b6|h2h|Chicago Bulls|None",
+  "event_id": "79a6bc9f88e9fe5c3bd2da5b741ff0b6",
+  "sport_key": "basketball_nba",
+  "label": "Chicago Bulls – Boston Celtics",
+  "market": "h2h",
+  "selection": "Chicago Bulls",
+  "point": null,
+  "odds_taken": 5.8,
+  "taken_at": "2026-12-30T14:45:43Z",
+  "commence_time": "2026-12-31T01:10:00Z"
+ },
+ {
+  "id": "4e10de9a396f152d6bb6b718c7a30d2f|h2h|Washington Wizards|None",
+  "event_id": "4e10de9a396f152d6bb6b718c7a30d2f",
+  "sport_key": "basketball_nba",
+  "label": "Toronto Raptors – Washington Wizards",
+  "market": "h2h",
+  "selection": "Washington Wizards",
+  "point": null,
+  "odds_taken": 3.8,
+  "taken_at": "2026-12-30T14:45:43Z",
+  "commence_time": "2026-12-31T00:40:00Z"
+ },
+ {
+  "id": "9a72878e17a23550f37b45ef493181a6|h2h|New Orleans Pelicans|None",
+  "event_id": "9a72878e17a23550f37b45ef493181a6",
+  "sport_key": "basketball_nba",
+  "label": "Detroit Pistons – New Orleans Pelicans",
+  "market": "h2h",
+  "selection": "New Orleans Pelicans",
+  "point": null,
+  "odds_taken": 4.2,
+  "taken_at": "2026-12-30T14:45:43Z",
+  "commence_time": "2026-12-31T00:10:00Z"
+ },
+ {
+  "id": "9391e1cfef8d16e9f36568a37301f825|h2h|Golden State Warriors|None",
+  "event_id": "9391e1cfef8d16e9f36568a37301f825",
+  "sport_key": "basketball_nba",
+  "label": "Golden State Warriors – Houston Rockets",
+  "market": "h2h",
+  "selection": "Golden State Warriors",
+  "point": null,
+  "odds_taken": 3.55,
+  "taken_at": "2026-12-30T14:45:43Z",
+  "commence_time": "2026-12-31T03:10:00Z"
+ },
+ {
+  "id": "2067f17f6f4960ab53cebd83111bac60|h2h|Phoenix Suns|None",
+  "event_id": "2067f17f6f4960ab53cebd83111bac60",
+  "sport_key": "basketball_nba",
+  "label": "Phoenix Suns – Philadelphia 76ers",
+  "market": "h2h",
+  "selection": "Phoenix Suns",
+  "point": null,
+  "odds_taken": 1.72,
+  "taken_at": "2026-12-30T14:45:43Z",
+  "commence_time": "2026-12-31T02:10:00Z"
+ },
+ {
+  "id": "19cd4e77eb4b0ccc0a46af26273d2cc6|h2h|Lazio|None",
+  "event_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Fiorentina – Lazio",
+  "market": "h2h",
+  "selection": "Lazio",
+  "point": null,
+  "odds_taken": 2.15,
+  "taken_at": "2026-12-30T14:45:43Z",
+  "commence_time": "2027-01-02T14:00:00Z"
  }
 ]

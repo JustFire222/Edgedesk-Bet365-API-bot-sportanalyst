@@ -3452,5 +3452,71 @@
   "p": 29.5,
   "conf": 30,
   "time": "2026-12-30T00:10:00Z"
+ },
+ {
+  "id": "79a6bc9f88e9fe5c3bd2da5b741ff0b6",
+  "ts": "2026-12-30T14:45:42.854409+00:00",
+  "match": "Chicago Bulls – Boston Celtics",
+  "league": "NBA",
+  "pick": "Chicago Bulls",
+  "odds": 5.8,
+  "p": 18.6,
+  "conf": 31,
+  "time": "2026-12-31T01:10:00Z"
+ },
+ {
+  "id": "4e10de9a396f152d6bb6b718c7a30d2f",
+  "ts": "2026-12-30T14:45:42.854409+00:00",
+  "match": "Toronto Raptors – Washington Wizards",
+  "league": "NBA",
+  "pick": "Washington Wizards",
+  "odds": 3.8,
+  "p": 27.9,
+  "conf": 35,
+  "time": "2026-12-31T00:40:00Z"
+ },
+ {
+  "id": "9a72878e17a23550f37b45ef493181a6",
+  "ts": "2026-12-30T14:45:42.854409+00:00",
+  "match": "Detroit Pistons – New Orleans Pelicans",
+  "league": "NBA",
+  "pick": "New Orleans Pelicans",
+  "odds": 4.2,
+  "p": 25.2,
+  "conf": 32,
+  "time": "2026-12-31T00:10:00Z"
+ },
+ {
+  "id": "9391e1cfef8d16e9f36568a37301f825",
+  "ts": "2026-12-30T14:45:42.854409+00:00",
+  "match": "Golden State Warriors – Houston Rockets",
+  "league": "NBA",
+  "pick": "Golden State Warriors",
+  "odds": 3.55,
+  "p": 29.5,
+  "conf": 33,
+  "time": "2026-12-31T03:10:00Z"
+ },
+ {
+  "id": "2067f17f6f4960ab53cebd83111bac60",
+  "ts": "2026-12-30T14:45:42.854409+00:00",
+  "match": "Phoenix Suns – Philadelphia 76ers",
+  "league": "NBA",
+  "pick": "Phoenix Suns",
+  "odds": 1.72,
+  "p": 59.8,
+  "conf": 54,
+  "time": "2026-12-31T02:10:00Z"
+ },
+ {
+  "id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+  "ts": "2026-12-30T14:45:42.854409+00:00",
+  "match": "Fiorentina – Lazio",
+  "league": "Serie A",
+  "pick": "Lazio",
+  "odds": 2.15,
+  "p": 47.6,
+  "conf": 43,
+  "time": "2027-01-02T14:00:00Z"
  }
 ]
