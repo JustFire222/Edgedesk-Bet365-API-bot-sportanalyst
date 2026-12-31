@@ -4150,5 +4150,77 @@
   "odds_taken": 6.4,
   "taken_at": "2026-12-30T20:56:54Z",
   "commence_time": "2027-01-02T17:00:00Z"
+ },
+ {
+  "id": "66abf40b523ff6a4121e1f6b3576635e|h2h|Los Angeles Clippers|None",
+  "event_id": "66abf40b523ff6a4121e1f6b3576635e",
+  "sport_key": "basketball_nba",
+  "label": "Cleveland Cavaliers – Los Angeles Clippers",
+  "market": "h2h",
+  "selection": "Los Angeles Clippers",
+  "point": null,
+  "odds_taken": 5.7,
+  "taken_at": "2026-12-31T14:57:41Z",
+  "commence_time": "2026-12-31T20:10:00Z"
+ },
+ {
+  "id": "676fea61db81a60da331758e3f6c434b|h2h|New Orleans Pelicans|None",
+  "event_id": "676fea61db81a60da331758e3f6c434b",
+  "sport_key": "basketball_nba",
+  "label": "New Orleans Pelicans – Los Angeles Lakers",
+  "market": "h2h",
+  "selection": "New Orleans Pelicans",
+  "point": null,
+  "odds_taken": 6.6,
+  "taken_at": "2026-12-31T14:57:41Z",
+  "commence_time": "2027-01-01T01:10:00Z"
+ },
+ {
+  "id": "1cb16ad5e5d0dd34d9655220b5be52a7|h2h|Milwaukee Bucks|None",
+  "event_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
+  "sport_key": "basketball_nba",
+  "label": "Atlanta Hawks – Milwaukee Bucks",
+  "market": "h2h",
+  "selection": "Milwaukee Bucks",
+  "point": null,
+  "odds_taken": 4.9,
+  "taken_at": "2026-12-31T14:57:41Z",
+  "commence_time": "2026-12-31T20:10:00Z"
+ },
+ {
+  "id": "c56867f3f674ea9250a42bfb53903091|h2h|Monza|None",
+  "event_id": "c56867f3f674ea9250a42bfb53903091",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Monza – AC Milan",
+  "market": "h2h",
+  "selection": "Monza",
+  "point": null,
+  "odds_taken": 5.1,
+  "taken_at": "2026-12-31T14:57:41Z",
+  "commence_time": "2027-01-02T19:45:00Z"
+ },
+ {
+  "id": "19cd4e77eb4b0ccc0a46af26273d2cc6|h2h|Fiorentina|None",
+  "event_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Fiorentina – Lazio",
+  "market": "h2h",
+  "selection": "Fiorentina",
+  "point": null,
+  "odds_taken": 3.75,
+  "taken_at": "2026-12-31T14:57:41Z",
+  "commence_time": "2027-01-02T14:00:00Z"
+ },
+ {
+  "id": "387a0bb14c3c956ac5d8064d804c8442|h2h|Charlotte Hornets|None",
+  "event_id": "387a0bb14c3c956ac5d8064d804c8442",
+  "sport_key": "basketball_nba",
+  "label": "Charlotte Hornets – San Antonio Spurs",
+  "market": "h2h",
+  "selection": "Charlotte Hornets",
+  "point": null,
+  "odds_taken": 4.2,
+  "taken_at": "2026-12-31T14:57:41Z",
+  "commence_time": "2026-12-31T18:10:00Z"
  }
 ]

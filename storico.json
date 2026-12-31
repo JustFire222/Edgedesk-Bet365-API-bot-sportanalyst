@@ -3529,5 +3529,60 @@
   "p": 16.7,
   "conf": 28,
   "time": "2027-01-02T17:00:00Z"
+ },
+ {
+  "id": "66abf40b523ff6a4121e1f6b3576635e",
+  "ts": "2026-12-31T14:57:40.000133+00:00",
+  "match": "Cleveland Cavaliers – Los Angeles Clippers",
+  "league": "NBA",
+  "pick": "Los Angeles Clippers",
+  "odds": 5.7,
+  "p": 19.9,
+  "conf": 36,
+  "time": "2026-12-31T20:10:00Z"
+ },
+ {
+  "id": "676fea61db81a60da331758e3f6c434b",
+  "ts": "2026-12-31T14:57:40.000133+00:00",
+  "match": "New Orleans Pelicans – Los Angeles Lakers",
+  "league": "NBA",
+  "pick": "New Orleans Pelicans",
+  "odds": 6.6,
+  "p": 16.9,
+  "conf": 34,
+  "time": "2027-01-01T01:10:00Z"
+ },
+ {
+  "id": "1cb16ad5e5d0dd34d9655220b5be52a7",
+  "ts": "2026-12-31T14:57:40.000133+00:00",
+  "match": "Atlanta Hawks – Milwaukee Bucks",
+  "league": "NBA",
+  "pick": "Milwaukee Bucks",
+  "odds": 4.9,
+  "p": 22.5,
+  "conf": 38,
+  "time": "2026-12-31T20:10:00Z"
+ },
+ {
+  "id": "c56867f3f674ea9250a42bfb53903091",
+  "ts": "2026-12-31T14:57:40.000133+00:00",
+  "match": "Monza – AC Milan",
+  "league": "Serie A",
+  "pick": "Monza",
+  "odds": 5.1,
+  "p": 20.5,
+  "conf": 25,
+  "time": "2027-01-02T19:45:00Z"
+ },
+ {
+  "id": "387a0bb14c3c956ac5d8064d804c8442",
+  "ts": "2026-12-31T14:57:40.000133+00:00",
+  "match": "Charlotte Hornets – San Antonio Spurs",
+  "league": "NBA",
+  "pick": "Charlotte Hornets",
+  "odds": 4.2,
+  "p": 24.3,
+  "conf": 24,
+  "time": "2026-12-31T18:10:00Z"
  }
 ]
