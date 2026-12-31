@@ -3584,5 +3584,38 @@
   "p": 24.3,
   "conf": 24,
   "time": "2026-12-31T18:10:00Z"
+ },
+ {
+  "id": "b009f04b4f61b264a5163157c3439dc1",
+  "ts": "2026-12-31T21:09:24.223855+00:00",
+  "match": "Carolina Panthers – Seattle Seahawks",
+  "league": "NFL",
+  "pick": "Carolina Panthers",
+  "odds": 2.92,
+  "p": 35.3,
+  "conf": 34,
+  "time": "2027-01-03T18:01:00Z"
+ },
+ {
+  "id": "67d842cb73300ef923959105698b63bb",
+  "ts": "2026-12-31T21:09:24.223855+00:00",
+  "match": "Los Angeles Chargers – Kansas City Chiefs",
+  "league": "NFL",
+  "pick": "Los Angeles Chargers",
+  "odds": 4.3,
+  "p": 24.1,
+  "conf": 26,
+  "time": "2027-01-03T01:01:00Z"
+ },
+ {
+  "id": "b55726d50de69aed81b7f557d280e5fe",
+  "ts": "2026-12-31T21:09:24.223855+00:00",
+  "match": "Bologna – Juventus",
+  "league": "Serie A",
+  "pick": "Draw",
+  "odds": 3.65,
+  "p": 28.1,
+  "conf": 27,
+  "time": "2027-01-03T19:45:00Z"
  }
 ]

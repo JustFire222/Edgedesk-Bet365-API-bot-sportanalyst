@@ -4222,5 +4222,41 @@
   "odds_taken": 4.2,
   "taken_at": "2026-12-31T14:57:41Z",
   "commence_time": "2026-12-31T18:10:00Z"
+ },
+ {
+  "id": "b009f04b4f61b264a5163157c3439dc1|h2h|Carolina Panthers|None",
+  "event_id": "b009f04b4f61b264a5163157c3439dc1",
+  "sport_key": "americanfootball_nfl",
+  "label": "Carolina Panthers – Seattle Seahawks",
+  "market": "h2h",
+  "selection": "Carolina Panthers",
+  "point": null,
+  "odds_taken": 2.92,
+  "taken_at": "2026-12-31T21:09:24Z",
+  "commence_time": "2027-01-03T18:01:00Z"
+ },
+ {
+  "id": "67d842cb73300ef923959105698b63bb|h2h|Los Angeles Chargers|None",
+  "event_id": "67d842cb73300ef923959105698b63bb",
+  "sport_key": "americanfootball_nfl",
+  "label": "Los Angeles Chargers – Kansas City Chiefs",
+  "market": "h2h",
+  "selection": "Los Angeles Chargers",
+  "point": null,
+  "odds_taken": 4.3,
+  "taken_at": "2026-12-31T21:09:24Z",
+  "commence_time": "2027-01-03T01:01:00Z"
+ },
+ {
+  "id": "b55726d50de69aed81b7f557d280e5fe|h2h|Draw|None",
+  "event_id": "b55726d50de69aed81b7f557d280e5fe",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Bologna – Juventus",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 3.65,
+  "taken_at": "2026-12-31T21:09:24Z",
+  "commence_time": "2027-01-03T19:45:00Z"
  }
 ]
