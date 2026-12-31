@@ -1588,5 +1588,10 @@
  },
  "0282962cfa784857a9b7ca32edb5a172|h2h|Los Angeles Clippers|None": {
   "status": "no_close"
+ },
+ "2067f17f6f4960ab53cebd83111bac60|h2h|Phoenix Suns|None": {
+  "close_prob": 0.59705,
+  "close_odds": 1.675,
+  "snap_at": "2026-12-31T01:47:17Z"
  }
 }
