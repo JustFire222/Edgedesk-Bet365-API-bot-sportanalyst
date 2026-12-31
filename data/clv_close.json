@@ -1592,6 +1592,20 @@
  "2067f17f6f4960ab53cebd83111bac60|h2h|Phoenix Suns|None": {
   "close_prob": 0.59705,
   "close_odds": 1.675,
-  "snap_at": "2026-12-31T01:47:17Z"
+  "snap_at": "2026-12-31T01:47:17Z",
+  "clv": 2.69,
+  "status": "closed"
+ },
+ "79a6bc9f88e9fe5c3bd2da5b741ff0b6|h2h|Chicago Bulls|None": {
+  "status": "no_close"
+ },
+ "4e10de9a396f152d6bb6b718c7a30d2f|h2h|Washington Wizards|None": {
+  "status": "no_close"
+ },
+ "9a72878e17a23550f37b45ef493181a6|h2h|New Orleans Pelicans|None": {
+  "status": "no_close"
+ },
+ "9391e1cfef8d16e9f36568a37301f825|h2h|Golden State Warriors|None": {
+  "status": "no_close"
  }
 }
