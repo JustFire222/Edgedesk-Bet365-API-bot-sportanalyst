@@ -3617,5 +3617,93 @@
   "p": 28.1,
   "conf": 27,
   "time": "2027-01-03T19:45:00Z"
+ },
+ {
+  "id": "73848306120bddb1683f27c1ce84357a",
+  "ts": "2027-01-01T15:27:02.681095+00:00",
+  "match": "Houston Rockets – Dallas Mavericks",
+  "league": "NBA",
+  "pick": "Dallas Mavericks",
+  "odds": 7.5,
+  "p": 15.5,
+  "conf": 32,
+  "time": "2027-01-02T01:40:00Z"
+ },
+ {
+  "id": "6aaf2faa33b42f9639075b084d480ddb",
+  "ts": "2027-01-01T15:27:02.681095+00:00",
+  "match": "Washington Wizards – San Antonio Spurs",
+  "league": "NBA",
+  "pick": "Washington Wizards",
+  "odds": 6.4,
+  "p": 17.4,
+  "conf": 34,
+  "time": "2027-01-01T22:10:00Z"
+ },
+ {
+  "id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+  "ts": "2027-01-01T15:27:02.681095+00:00",
+  "match": "Toronto Raptors – Los Angeles Clippers",
+  "league": "NBA",
+  "pick": "Los Angeles Clippers",
+  "odds": 4.4,
+  "p": 24.1,
+  "conf": 31,
+  "time": "2027-01-02T00:40:00Z"
+ },
+ {
+  "id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+  "ts": "2027-01-01T15:27:02.681095+00:00",
+  "match": "Milwaukee Bucks – Philadelphia 76ers",
+  "league": "NBA",
+  "pick": "Milwaukee Bucks",
+  "odds": 6.4,
+  "p": 16.5,
+  "conf": 24,
+  "time": "2027-01-02T01:10:00Z"
+ },
+ {
+  "id": "1ab2241c43e97bc22420e000a1521e9e",
+  "ts": "2027-01-01T15:27:02.681095+00:00",
+  "match": "Utah Jazz – Boston Celtics",
+  "league": "NBA",
+  "pick": "Utah Jazz",
+  "odds": 4.2,
+  "p": 24.8,
+  "conf": 28,
+  "time": "2027-01-02T02:40:00Z"
+ },
+ {
+  "id": "08abdb683fcb6d77f66baed136f47283",
+  "ts": "2027-01-01T15:27:02.681095+00:00",
+  "match": "Arizona Cardinals – Las Vegas Raiders",
+  "league": "NFL",
+  "pick": "Arizona Cardinals",
+  "odds": 3.25,
+  "p": 31.5,
+  "conf": 30,
+  "time": "2027-01-03T21:06:00Z"
+ },
+ {
+  "id": "cfbcaad691a9bb0dd489b71b3e36af54",
+  "ts": "2027-01-01T15:27:02.681095+00:00",
+  "match": "Torino – Venezia",
+  "league": "Serie A",
+  "pick": "Draw",
+  "odds": 3.45,
+  "p": 29.7,
+  "conf": 28,
+  "time": "2027-01-02T14:00:00Z"
+ },
+ {
+  "id": "e38c9cf0c412a729c225fa2b844f4ee4",
+  "ts": "2027-01-01T15:27:02.681095+00:00",
+  "match": "Como – Lecce",
+  "league": "Serie A",
+  "pick": "Draw",
+  "odds": 7.0,
+  "p": 14.6,
+  "conf": 16,
+  "time": "2027-01-03T14:00:00Z"
  }
 ]

@@ -4258,5 +4258,101 @@
   "odds_taken": 3.65,
   "taken_at": "2026-12-31T21:09:24Z",
   "commence_time": "2027-01-03T19:45:00Z"
+ },
+ {
+  "id": "73848306120bddb1683f27c1ce84357a|h2h|Dallas Mavericks|None",
+  "event_id": "73848306120bddb1683f27c1ce84357a",
+  "sport_key": "basketball_nba",
+  "label": "Houston Rockets – Dallas Mavericks",
+  "market": "h2h",
+  "selection": "Dallas Mavericks",
+  "point": null,
+  "odds_taken": 7.5,
+  "taken_at": "2027-01-01T15:27:03Z",
+  "commence_time": "2027-01-02T01:40:00Z"
+ },
+ {
+  "id": "6aaf2faa33b42f9639075b084d480ddb|h2h|Washington Wizards|None",
+  "event_id": "6aaf2faa33b42f9639075b084d480ddb",
+  "sport_key": "basketball_nba",
+  "label": "Washington Wizards – San Antonio Spurs",
+  "market": "h2h",
+  "selection": "Washington Wizards",
+  "point": null,
+  "odds_taken": 6.4,
+  "taken_at": "2027-01-01T15:27:03Z",
+  "commence_time": "2027-01-01T22:10:00Z"
+ },
+ {
+  "id": "4bf3ad85e25b0ca7e0a5a6931312fc6c|h2h|Los Angeles Clippers|None",
+  "event_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+  "sport_key": "basketball_nba",
+  "label": "Toronto Raptors – Los Angeles Clippers",
+  "market": "h2h",
+  "selection": "Los Angeles Clippers",
+  "point": null,
+  "odds_taken": 4.4,
+  "taken_at": "2027-01-01T15:27:03Z",
+  "commence_time": "2027-01-02T00:40:00Z"
+ },
+ {
+  "id": "8e77ce35933c6111ecd32e5cfd7bf93f|h2h|Milwaukee Bucks|None",
+  "event_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+  "sport_key": "basketball_nba",
+  "label": "Milwaukee Bucks – Philadelphia 76ers",
+  "market": "h2h",
+  "selection": "Milwaukee Bucks",
+  "point": null,
+  "odds_taken": 6.4,
+  "taken_at": "2027-01-01T15:27:03Z",
+  "commence_time": "2027-01-02T01:10:00Z"
+ },
+ {
+  "id": "1ab2241c43e97bc22420e000a1521e9e|h2h|Utah Jazz|None",
+  "event_id": "1ab2241c43e97bc22420e000a1521e9e",
+  "sport_key": "basketball_nba",
+  "label": "Utah Jazz – Boston Celtics",
+  "market": "h2h",
+  "selection": "Utah Jazz",
+  "point": null,
+  "odds_taken": 4.2,
+  "taken_at": "2027-01-01T15:27:03Z",
+  "commence_time": "2027-01-02T02:40:00Z"
+ },
+ {
+  "id": "08abdb683fcb6d77f66baed136f47283|h2h|Arizona Cardinals|None",
+  "event_id": "08abdb683fcb6d77f66baed136f47283",
+  "sport_key": "americanfootball_nfl",
+  "label": "Arizona Cardinals – Las Vegas Raiders",
+  "market": "h2h",
+  "selection": "Arizona Cardinals",
+  "point": null,
+  "odds_taken": 3.25,
+  "taken_at": "2027-01-01T15:27:03Z",
+  "commence_time": "2027-01-03T21:06:00Z"
+ },
+ {
+  "id": "cfbcaad691a9bb0dd489b71b3e36af54|h2h|Draw|None",
+  "event_id": "cfbcaad691a9bb0dd489b71b3e36af54",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Torino – Venezia",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 3.45,
+  "taken_at": "2027-01-01T15:27:03Z",
+  "commence_time": "2027-01-02T14:00:00Z"
+ },
+ {
+  "id": "e38c9cf0c412a729c225fa2b844f4ee4|h2h|Draw|None",
+  "event_id": "e38c9cf0c412a729c225fa2b844f4ee4",
+  "sport_key": "soccer_italy_serie_a",
+  "label": "Como – Lecce",
+  "market": "h2h",
+  "selection": "Draw",
+  "point": null,
+  "odds_taken": 7.0,
+  "taken_at": "2027-01-01T15:27:03Z",
+  "commence_time": "2027-01-03T14:00:00Z"
  }
 ]
